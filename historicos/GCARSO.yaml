@@ -1,0 +1,78 @@
+# Grupo Carso, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: GCARSO
+nombre: Grupo Carso, S.A.B. de C.V.
+serie: A1
+simbolo: GCARSOA1.MX
+sector: industriales
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 34
+    difiere: 6
+    sin_dato: 41
+    renglones_que_difieren:
+      d_and_a: [2022, 2023, 2024, 2025]
+      capex: [2022, 2024]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [121578.4, 177423.8, 189937.7, 193740.0, 184616.3]
+  ebitda: [13443.4, 24099.5, 27670.1, 27082.5, 20938.5]
+  d_and_a: [3097.2, 4656.2, 4974.2, 5496.7, 5773.8]
+  net_interest_expense: [750.7, 3149.0, 5996.9, 1325.2, 5911.5]
+  other_income: [5336.9, 7825.2, 3233.5, 3369.8, 5407.2]
+  tax: [2604.5, 3686.0, 6047.2, 6902.2, 2389.8]
+  minority_net_income: [1045.9, 1371.7, 365.9, 2271.3, 3496.1]
+  net_income: [11282.0, 19061.9, 13519.4, 14457.0, 8774.6]
+  dps: [0.96, 1.0, 1.2, 1.5, 1.5]
+  capex: [1431.8, 5236.1, 5550.8, 6476.0, 8163.3]
+  cash: [11197.6, 12294.6, 16347.0, 16241.7, 23596.7]
+  total_debt: [30694.4, 49315.8, 51479.5, 54155.2, 42710.4]
+  net_working_capital: [null, null, null, null, 45201.0]
+  net_ppe: [38137.6, 67731.5, 65278.6, 78596.9, 76527.8]
+  minority_equity: [9060.5, 13965.9, 15699.2, 19674.2, 21606.5]
+  equity: [105014.1, 120888.4, 128456.5, 142342.0, 145380.4]
+  shares: [2255.249, 2248.991, 2257.128, 2255.312, 2253.534]
+notas:
+  revenue: '[D] consolidado 124,572.8 / 181,538.7 / 193,414.4 / 198,034.8 / 191,626.6 [R] - Carso Energy - Zamajal (Elementia consolida desde mayo de 2022; Zamajal es segmento desde 2024)'
+  ebitda: '[D] consolidado 15,723.7 / 27,478.3 (sin 3,520.3 de partidas extraordinarias) / 30,674.4 / 30,333.6 / 26,588.9 [R] - Carso Energy - Zamajal; 2025 sin la utilidad por la venta de Giant'
+  d_and_a: '[D] consolidado 3,476.3 / 5,033.3 / 5,307.6 / 6,827.1 / 7,074.4 [R] - Carso Energy - Zamajal'
+  net_interest_expense: '[R]/[D] RIF neto consolidado (costos - ingresos financieros + cambiaria neta + derivados)'
+  other_income: '[D] cuadre con la utilidad antes de impuestos; asociadas (2,826.1 / 1,303.4 / 1,267.7 / 1,307.6 / 1,463.0 [R]) + EBIT de Carso Energy y Zamajal + otros + discontinuas (-688.7 / 117.6 / 754.5 [R]) + Giant 2025'
+  net_income: '[R] utilidad neta controladora (2022 incluye partidas extraordinarias por la toma de control de Elementia)'
+  dps: '[R] dividendos pagados por acción'
+  capex: '[R] adquisición de PPE consolidada'
+  total_debt: '[R]/[D] préstamos + porción circulante + deuda LP + arrendamientos'
+  net_working_capital: '[D] perímetro del motor 2025 (clientes + inventarios - proveedores de Sanborns, Condumex, CICSA y Elementia, segmentos); 2021-2024 [DATO PENDIENTE] (sin balance por segmento comparable)'
+  net_ppe: '[R] PPE + derechos de uso'
+  equity: '[R] capital contable controladora'
+  shares: '[R] acciones en circulación al cierre (nota de capital)'
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [45382.0, 45129.6, 46978.7, 56249.7, 43135.3, 45394.7, 44119.5, 51966.7, 40579.3, 44218.2, 43933.9]
+  utilidad_bruta: [11582.5, 11149.8, 10995.5, 13283.1, 10155.8, 10727.0, 10079.8, 11886.6, 9587.4, 10733.4, 10432.6]
+  ebitda: [6425.4, 6471.1, 6156.2, 8029.7, 4835.6, 5447.8, 4782.5, 5872.5, 4170.8, 4983.6, 4849.5]
+  ebit: [5024.9, 5223.7, 4763.0, 6574.0, 3498.5, 3932.6, 3321.4, 4412.1, 2835.8, 3668.8, 3550.0]
+  utilidad_neta: [3017.0, 4646.3, 3011.4, 3782.3, 1630.9, 2679.0, 650.7, 3814.1, 1523.7, 2964.0, 2558.3]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1554814_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/constrim/constrim_1597886_2026-03_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1522273_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1524681_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1544024_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1556026_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1557614_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1574846_1.zip
+- https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1592115_1.pdf
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1597885_2026-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ofertcap/ofertcap_1175481_1.pdf
+- https://www.bmv.com.mx/docs-pub/ofertcap/ofertcap_1240983_1.pdf
+- https://www.bmv.com.mx/docs-pub/ofertcap/ofertcap_1497624_1.pdf
+- https://www.carso.com.mx/wp-content/uploads/2020/01/Reporte-anual-2016.pdf
+- https://www.carso.com.mx/wp-content/uploads/2025/01/Reporte-4o-Trimestre-2024-GCARSO-Dictaminado.pdf
+- https://www.carso.com.mx/wp-content/uploads/2025/05/Reporte-1er-Trimestre-2025-GCARSO.pdf

@@ -1,0 +1,96 @@
+# Cemex, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: CEMEX
+nombre: Cemex, S.A.B. de C.V.
+serie: CPO
+simbolo: CEMEXCPO.MX
+sector: materiales
+tipo: corporativo
+moneda: USD
+unidades: millones
+ronda: A1
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 25
+    difiere: 15
+    sin_dato: 40
+    renglones_que_difieren:
+      net_income: [2022, 2023, 2024, 2025]
+      capex: [2022, 2023, 2024, 2025]
+      total_debt: [2023, 2024, 2025]
+      shares: [2022, 2023, 2024, 2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [14379, 14706, 16404, 16063, 16132]
+  ebitda: [2839, 2433, 3119, 3057, 3080]
+  d_and_a: [1120, 1072, 1173, 1234, 1291]
+  net_interest_expense: [554, 480, 492, 509, 406]
+  other_income: [-274, 121, -170, -430, -127]
+  tax: [137, 168, 1205, 67, 385]
+  minority_net_income: [25, 27, 17, 21, 10]
+  net_income: [729, 807, 62, 796, 861]
+  dps: [null, null, null, null, null]
+  capex: [1195, 1202, 1400, 1573, 1404]
+  cash: [613, 495, 624, 864, 1822]
+  total_debt: [9157, 8825, 8164, 7358, 7460]
+  net_working_capital: [20, 347, 431, -23, 205]
+  net_ppe: [21085, 20577, 21996, 20601, 21328]
+  minority_equity: [444, 408, 352, 301, 308]
+  equity: [9827, 10501, 11764, 12176, 13330]
+  shares: [14678, 14518, 14444, 14424, 14480]
+notas:
+  net_interest_expense: gasto financiero - ingreso financiero
+  minority_net_income: participación no controladora
+  net_income: UN controladora - cupones de perpetuas (24, 51, 120, 143, 99) = UN al común
+  dps: 'dividendos decretados en USD totales:'
+  total_debt: deuda + arrendamientos + bursatilización
+  equity: capital controlador (incluye las notas subordinadas, como lo reporta la empresa)
+  shares: CPO promedio ponderado básico (UN controladora / UPA por CPO del 20-F)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [3905.6, 4321.7, 4055.0, 3780.5, 3614.2, 4092.5, 4245.4, 4179.7, 4019.1, 4593.4, 4590.4]
+  utilidad_bruta: [1319.1, 1540.2, 1332.9, 1215.9, 1124.0, 1398.2, 1425.6, 1362.7, 1320.2, 1618.0, 1628.4]
+  ebitda: [724.7, 914.7, 742.6, 675.4, 595.0, 821.8, 882.2, 781.1, 794.3, 1017.6, 990.2]
+  ebit: [419.0, 603.5, 427.6, 373.1, 290.3, 494.5, 547.3, 457.1, 452.7, 680.6, 652.0]
+  utilidad_neta: [228.7, 184.6, 380.0, 2.5, 708.0, 289.0, 219.7, -355.4, 165.7, 331.6, 371.5]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1458187_2025-01_1.zip):'
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1481289_2025-02_1.zip):'
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1502214_2025-03_1.zip):'
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1544769_2025-04d_1.zip):'
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1550619_2026-01_1.zip):'
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1576207_2026-02_1.zip):'
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1597617_2026-03_1.zip
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1597617_2026-03_1.zip):'
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1598120_2026-03_1.zip
+- https://www.bmv.com.mx/en/issuers/standard-xbrl-files
+- https://www.bmv.com.mx/es/emisoras/informacionfinanciera/GCC-5394-CGEN_CAPIT
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312522133730/d305933d20f.htm
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312523128248/d401501d20f.htm
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312524119054/d702816d20f.htm
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312525097693/d905381d20f.htm
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312525098252/d126459dex2.htm
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312525163755/d22025dex992.htm
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312525252140/d873920dex992.htm
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312526038378/d86596dex2.htm
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312526077246/
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312526102954/
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312526129025/
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312526171726/
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312526171726/d147626dex2.htm
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312526177605/d120395d20f.htm
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312526245551/
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312526249559/
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312526254489/
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312526267837/
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312526309325/
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312526313194/
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312526313194/d46310dex2.htm
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312526390664/
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312526416002/
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312526430975/
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312526430975/d110472dex2.htm
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312526430975/d110472dex3.htm
+- https://www.sec.gov/Archives/edgar/data/1076378/000119312526488374/d174901d6k.htm

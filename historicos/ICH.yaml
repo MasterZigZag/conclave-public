@@ -1,0 +1,93 @@
+# Industrias CH, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: ICH
+nombre: Industrias CH, S.A.B. de C.V.
+serie: B
+simbolo: ICHB.MX
+sector: materiales
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 36
+    difiere: 4
+    sin_dato: 45
+    renglones_que_difieren:
+      shares: [2022, 2023, 2024, 2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [62039.6, 61638.9, 46652.0, 38384.2, 32992.7]
+  ebitda: [16691.1, 15543.3, 10424.7, 7299.7, 6091.2]
+  d_and_a: [1335.2, 1273.6, 1187.0, 1216.1, 1228.5]
+  net_interest_expense: [-269.8, 1320.9, 2313.4, -7702.1, 2875.4]
+  other_income: [-79.5, 87.8, -116.2, 276.2, 533.8]
+  tax: [4785.0, 3821.2, 1980.0, 2254.7, 1308.8]
+  minority_net_income: [2179.9, 1778.2, 988.7, 2420.7, 345.4]
+  net_income: [8581.3, 7437.2, 3839.3, 9386.6, 867.0]
+  dps: [0, 0, 0, 0, 0]
+  capex: [1075.1, 1702.9, 2494.3, 2129.4, 2982.9]
+  cash: [17773.0, 23309.8, 25651.7, 31374.1, 31149.3]
+  total_debt: [6.2, 5.8, 5.1, 6.2, 5.4]
+  net_working_capital: [13386.6, 12047.6, 10124.7, 13346.2, 12269.7]
+  net_ppe: [20610.7, 21243.4, 22236.8, 23732.4, 25146.5]
+  minority_equity: [9455.2, 10848.4, 11269.5, 13446.8, 13444.0]
+  equity: [41313.4, 47256.0, 48892.9, 57324.0, 56640.7]
+  shares: [410.57, 409.515, 408.489, 407.659, 405.441]
+notas:
+  ebitda: 26.9% / 25.2% / 22.3% / 19.0% / 18.5%
+  net_interest_expense: 'neto con fluctuación cambiaria (FX: +315, -894, -3,141, +6,011, -4,020)'
+  net_income: utilidad neta controladora
+  dps: sin dividendos desde marzo de 2020
+  net_working_capital: 21.6% / 19.5% / 21.7% / 34.8% / 37.2% de ventas
+  shares: en circulación al cierre (suscritas - tesorería)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [8840.4, 9530.6, 9521.2, 10491.9, 8562.6, 7577.1, 8146.9, 8706.2, 8947.4, 8944.5, 9123.4]
+  utilidad_bruta: [2415.0, 2365.3, 2385.5, 1907.3, 2231.0, 1803.7, 1827.7, 2233.7, 2443.3, 2237.3, 1871.3]
+  ebitda: [2007.3, 1969.5, 1942.7, 1380.2, 1806.3, 1341.8, 1353.1, 1589.9, 1973.5, 1784.7, 1513.2]
+  ebit: [1721.7, 1684.0, 1652.6, 1025.3, 1504.0, 1045.3, 1032.9, 1280.5, 1647.8, 1446.9, 1144.6]
+  utilidad_neta: [1381.7, 3869.5, 3026.9, 1108.5, 1151.2, -937.0, 288.5, 364.3, 1582.9, 534.7, 1572.8]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/acueextr/acueextr_1461795_1.pdf
+- https://www.bmv.com.mx/docs-pub/acueextr/acueextr_1461803_1.pdf
+- https://www.bmv.com.mx/docs-pub/acueorda/acueorda_1461793_1.pdf
+- https://www.bmv.com.mx/docs-pub/acueorda/acueorda_1555299_1.pdf
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1185234_2021_1.zip
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1275329_2022_1.zip
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1370167_2023_1.zip
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1460668_2024_1.zip
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1554810_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1554845_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1302769_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1602829_1.pdf
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1187195_2021-04d_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1273876_2022-04d_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1367589_2024-01_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1372605_2023-04d_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1393192_2024-02_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1415274_2024-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1460596_2024-04d_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1460634_2025-01_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1481924_2025-02_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1502248_2025-03_1.zip
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1554500_2026-01_1.zip):'
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1556568_2025-04d_1.zip
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1556568_2025-04d_1.zip):'
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1577469_2026-02_1.zip):'
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1598844_2026-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1598973_2026-03_1.zip
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1598973_2026-03_1.zip):'
+- https://www.bmv.com.mx/docs-pub/recompra/recompra_1610254_1.pdf
+- https://www.bmv.com.mx/en/issuers/standard-xbrl-files
+- https://www.bmv.com.mx/es/emisoras/estadisticas/ICH-5477
+- https://www.bmv.com.mx/es/emisoras/eventosrelevantes/ICH-5477-CGEN_CAPIT
+- https://www.bmv.com.mx/es/emisoras/informacionmatenimiento/ICH-5477-CGEN_CAPIT
+- https://www.bmv.com.mx/es/emisoras/perfil/ICH-5477
+- https://www.industriasch.com.mx/Reportes_anual/infoanual2011.pdf
+- https://www.industriasch.com.mx/Reportes_trimestrales/2013/4t13.pdf
+- https://www.industriasch.com.mx/noticias.php
+- https://www.industriasch.com.mx/reporte-anual.php
+- https://www.industriasch.com.mx/reportes-trimestrales.php

@@ -1,0 +1,99 @@
+# Fibra Shop (Fideicomiso F/6206, Banco Actinver). Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: FSHOP
+nombre: Fibra Shop (Fideicomiso F/6206, Banco Actinver)
+serie: '13'
+simbolo: FSHOP13.MX
+sector: fibras
+tipo: fibra
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 8
+    difiere: 8
+    sin_dato: 109
+    renglones_que_difieren:
+      cash: [2022, 2023, 2024, 2025]
+      cbfis: [2022, 2023, 2024, 2025]
+anos: [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+anual:
+  gla_m2: [null, 530.5, 537.5, 540.5, 543.4, 543.4, 559.5, 552.5, 702.2, 698.6]
+  occupancy: [null, 0.953, 0.9581, 0.9599, 0.9257, 0.9241, 0.936, 0.9331, 0.9325, 0.9436]
+  total_revenue: [1005.5, 1133.8, 1377.2, 1484.2, 1346.1, 1426.2, 1670.9, 2259.8, 2424.2, 2605.9]
+  noi: [716.5, 813.2, 1000.9, 1079.9, 967.0, 1090.7, 1291.9, 1783.3, 1874.6, 1969.7]
+  ebitda: [657.5, 745.2, 948.0, 1023.2, 916.7, 1037.6, 1246.7, 1718.5, 1802.5, 1895.3]
+  net_interest_expense: [141.3, 260.4, 494.2, 554.4, 659.6, 523.6, 776.1, 1213.4, 1176.3, 1127.4]
+  minority_ffo: [null, null, null, null, null, null, null, 12.6, 37.3, 68.4]
+  distribution_per_cbfi: [null, null, null, null, null, null, 0.0, 0.3067, 0.5452, 0.6749]
+  investment_properties: [11254.8, 15892.3, 16713.6, 17867.4, 16981.7, 17786.6, 24235.8, 24082.7, 28833.4, 30618.0]
+  cash: [291.5, 321.7, 288.6, 101.4, 115.6, 194.0, 527.9, 431.3, 578.9, 468.3]
+  total_debt: [3500, 6605, 7895, 8187, 8573, 9354, 12011, 11773, 12345, 12497]
+  equity: [9106.1, 10554.7, 10602.8, 11865.5, 10185.9, 10929.5, 12368.6, 13727.3, 16550.1, 18009.3]
+  minority_equity: [0, 0, 0, 0, 621.5, 566.0, 2017.6, 1074.8, 1270.5, 1117.4]
+  cbfis: [484.097879, 503.736281, 502.76, 444.99, 457.418116, 457.418116, 451.07, 437.500058, 637.115444, 637.115444]
+notas:
+  gla_m2: miles de m² propiedad de FSHOP (desde 2024 con coinversiones)
+  occupancy: '2022: portafolio estabilizado (sin La Perla)'
+  distribution_per_cbfi: por trimestre de resultados (2022 sin distribución)
+  total_debt: pasivos con costo (UDIs a valor de cierre)
+  equity: controladora
+  cbfis: con derechos económicos
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [559.47, 591.28, 626.6, 646.8, 625.04, 650.25, 656.32, 674.25, 670.53, 684.37, 704.45]
+  noi: [430.41, 457.04, 488.17, 498.93, 470.64, 493.18, 496.24, 509.63, 505.13, 508.2, 524.44]
+  ebitda: [414.25, 439.66, 470.0, 478.57, 453.03, 474.75, 477.71, 489.82, 486.84, 488.83, 504.44]
+  ffo: [116.52, 138.55, 159.3, 174.49, 156.29, 176.84, 170.14, 196.2, 194.28, 204.41, 209.15]
+  affo: [null, null, null, null, null, null, null, null, 159.98, 169.55, 173.19]
+fuentes:
+- http://fibrashop.mx/wp-content/uploads/2025/06/FSHOP-Programa-2025-Suplemento-Segunda-Emision-FSHOP-25U.pdf
+- http://fibrashop.mx/wp-content/uploads/2025/10/FSHOP-13-Actualizacion-RNV-Aviso-con-Fines-Informativos-Sustitucion-Fiduciaria-1.pdf
+- https://fibrashop.mx/download/
+- https://fibrashop.mx/download/1t-resultados-consolidados-12/
+- https://fibrashop.mx/download/2pager-investor-1q2026/
+- https://fibrashop.mx/download/2pager-investor-2t2026/
+- https://fibrashop.mx/download/2pager-investor-3t2026/
+- https://fibrashop.mx/download/2pager-investor-4q2025/
+- https://fibrashop.mx/download/3t-2025/
+- https://fibrashop.mx/download/4t-resultados-consolidados-10/
+- https://fibrashop.mx/download/4t-resultados-consolidados-11/
+- https://fibrashop.mx/download/4t-resultados-consolidados-5/
+- https://fibrashop.mx/download/4t-resultados-consolidados-6/
+- https://fibrashop.mx/download/4t-resultados-consolidados-7/
+- https://fibrashop.mx/download/4t-resultados-consolidados-8/
+- https://fibrashop.mx/download/4t-resultados-consolidados-9/
+- https://fibrashop.mx/download/fibrashop-2025-4t2025/
+- 'https://fibrashop.mx/download/fibrashop-2025-4t2025/):'
+- https://fibrashop.mx/download/reporte-anual-fshop-2025/
+- https://fibrashop.mx/download/reporte-de-resultados-2t-2025/
+- https://fibrashop.mx/download/reporte-financiero-1t2026/
+- https://fibrashop.mx/download/reporte-trimestral-3t2026/
+- 'https://fibrashop.mx/download/reporte-trimestral-3t2026/):'
+- https://fibrashop.mx/download/resultado-anual-2024/
+- https://fibrashop.mx/download/resultados-anuales-2016/
+- https://fibrashop.mx/download/resultados-anuales-2017/
+- https://fibrashop.mx/download/resultados-anuales-2018/
+- https://fibrashop.mx/download/resultados-anuales-2019/
+- https://fibrashop.mx/download/resultados-anuales-2020/
+- https://fibrashop.mx/download/resultados-anuales-2021/
+- https://fibrashop.mx/download/resultados-anuales-2022/
+- https://fibrashop.mx/download/resultados-anuales-2023/
+- https://www.bmv.com.mx/docs-pub/eventfid/
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1413726_f00854_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1442201_f00854_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1442201_f00854_1.pdf):'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1458414_f00854_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1480998_f00854_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1516857_f6206_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1534625_f6206_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1535827_f6206_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1537941_f6206_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1568850_f6206_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1596421_f6206_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1596421_f6206_1.pdf):'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1607648_f6206_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1610355_f6206_1.pdf
+- https://www.bmv.com.mx/docs-pub/fibderec/fibderec_1536642_1.pdf

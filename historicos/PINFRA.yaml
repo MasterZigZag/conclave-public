@@ -1,0 +1,69 @@
+# Promotora y Operadora de Infraestructura, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: PINFRA
+nombre: Promotora y Operadora de Infraestructura, S.A.B. de C.V.
+serie: '*'
+simbolo: PINFRA.MX
+sector: industriales
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 30
+    difiere: 10
+    sin_dato: 45
+    renglones_que_difieren:
+      d_and_a: [2025]
+      capex: [2022]
+      cash: [2022, 2023, 2024, 2025]
+      total_debt: [2022, 2023, 2024, 2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [10722.7, 12669.1, 14277.7, 15299.7, 15507.9]
+  ebitda: [7602.0, 9263.6, 10719.9, 11945.6, 12184.7]
+  d_and_a: [1077.7, 1219.8, 1058.6, 1103.2, 948.1]
+  net_interest_expense: [-158.6, 855.6, 577.1, -2783.0, 1598.2]
+  other_income: [245.8, 289.6, 216.6, 229.6, 11980.0]
+  tax: [424.4, 1209.4, 1989.3, 3075.6, 5309.8]
+  minority_net_income: [899.1, 992.6, 1274.2, 1591.5, 1665.3]
+  net_income: [5605.2, 5275.9, 6037.3, 9188.0, 14643.3]
+  dps: [4.82, 7.83, 5.32, 5.33, 7.77]
+  capex: [2886.0, 2274.2, 1348.8, 4451.7, 3910.8]
+  cash: [27155.7, 23046.0, 25625.9, 28811.4, 39472.5]
+  total_debt: [16145.5, 15698.9, 14539.5, 12262.2, 11125.7]
+  net_working_capital: [364.7, 220.3, 513.0, 54.7, -89.4]
+  net_ppe: [41396.7, 42447.9, 42792.6, 44567.8, 47319.4]
+  minority_equity: [7708.2, 7570.7, 7741.9, 8372.4, 8928.4]
+  equity: [48143.6, 46105.2, 49445.1, 57017.5, 69471.7]
+  shares: [411.096, 377.672, 375.921, 375.062, 374.856]
+notas:
+  revenue: '[D] ingresos totales - construcción [R] (autopistas 9,074.2/11,012.3/12,470.5/13,523.8/14,463.7 + puerto 1,072.4/1,300.7/1,455.2/1,520.7/742.8 + materiales 576.1/356.1/352.0/255.3/301.4)'
+  ebitda: '[D] UAFIDA total 7,784.6/9,435.2/10,834.4/12,033.3/24,052.6 [R] - UAFIDA construcción 182.7/171.6/114.5/87.8/136.0 [R] - utilidad venta IPM 2025 11,731.9 [D] (UAFIDA 3T25 14,492.4 - 2,760.5 sin la venta [R])'
+  d_and_a: '[R] depreciación y amortización operativa'
+  net_interest_expense: '[D] gastos financieros - ingresos financieros [R] (incluye cambiaria)'
+  other_income: '[D] UAFIDA construcción + asociadas + venta de IPM (2025)'
+  net_income: '[R] utilidad neta participación controladora (2025 incluye la venta de IPM)'
+  dps: '[R] dividendos pagados por acción en el año (2025: MXN 1,000 mn ene + MXN 1,000 mn may + USD 50 mn dic = 7.772)'
+  capex: '[D] compras de activos intangibles (concesiones) + propiedades, planta y equipo [R]'
+  cash: '[R] efectivo y equivalentes (incluye efectivo restringido de fideicomisos: 10,322/8,985/8,585/9,923/10,215)'
+  total_debt: '[D] otros pasivos financieros CP + LP (bursatilizaciones y créditos) + arrendamientos [R]'
+  net_working_capital: '[D] clientes + inventarios - proveedores [R]'
+  net_ppe: '[D] inversión en concesiones (intangibles) + propiedades, planta y equipo [R]'
+  equity: '[R] participación controladora'
+  shares: '[D] 429.540 mn emitidas - recompradas (18.443/51.868/53.619/54.477/54.683) [R]'
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [3741.9, 3751.3, 3850.4, 3956.2, 3829.4, 3974.8, 3730.3, 3973.5, 3874.1, 4239.6, 4255.7]
+  utilidad_bruta: [2648.9, 2676.3, 2839.5, 2803.8, 2891.0, 2959.7, 2456.5, 3071.5, 2925.4, 3131.9, 2995.5]
+  ebitda: [2827.2, 2835.9, 3084.6, 3197.9, 3044.1, 3118.8, 2843.1, 3178.8, 3052.7, 3347.5, 3141.1]
+  ebit: [2570.0, 2575.6, 2809.0, 2887.9, 2809.1, 2870.1, 2545.4, 3012.2, 2810.3, 3072.0, 2890.4]
+  utilidad_neta: [1763.3, 1988.1, 2253.2, 3183.4, 1622.4, 2138.1, 9606.2, 1276.7, 2212.3, 1765.9, 3001.3]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/acueordi/acueordi_1570933_1.pdf
+- https://www.bmv.com.mx/docs-pub/derechos/derechos_1554334_1.pdf
+- https://www.bmv.com.mx/docs-pub/derechos/derechos_1602264_1.pdf
+- https://www.bmv.com.mx/docs-pub/fibderec/fibderec_1570915_1.pdf
+- https://www.bmv.com.mx/docs-pub/fibderec/fibderec_1575038_1.pdf

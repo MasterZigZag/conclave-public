@@ -1,0 +1,81 @@
+# Fomento Económico Mexicano, S.A.B. de C.V. (FEMSA). Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: FEMSA
+nombre: Fomento Económico Mexicano, S.A.B. de C.V. (FEMSA)
+serie: UBD
+simbolo: FEMSAUBD.MX
+sector: consumo
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: A2
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 35
+    difiere: 4
+    sin_dato: 37
+    renglones_que_difieren:
+      d_and_a: [2023, 2024, 2025]
+      shares: [2024]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [505460, 597008, 702692, 781585, 840954]
+  ebitda: [null, 94491, 95864, 115599, 125288]
+  d_and_a: [null, 30621, 36879, 44932, 51317]
+  net_interest_expense: [15142, 12084, -2693, 8092, 13641]
+  other_income: [null, -5098, -3627, 4166, -7110]
+  tax: [13566, 13275, 12971, 25433, 19860]
+  minority_net_income: [9183, 10834, 10988, 13501, 13622]
+  net_income: [28495, 23909, 65689, 26735, 19431]
+  dps: [2.3001, 3.4, 3.6643, 5.6081, 12.8876]
+  capex: [19484, 31472, 38120, 47313, 42047]
+  cash: [121822, 83490, 191840, 183046, 128022]
+  total_debt: [null, 285058, 232897, 256299, 257557]
+  net_working_capital: [null, 29351, 15567, 13744, 24083]
+  net_ppe: [330279, 408739, 372689, 421807, 434721]
+  minority_equity: [null, 75197, 74509, 83629, 84370]
+  equity: [null, 262604, 303860, 297502, 244982]
+  shares: [null, null, 3577.85, 3476.03, 3432.23]
+notas:
+  ebitda: EBITDA ajustado. 2021 sin perímetro comparable [DATO PENDIENTE]
+  d_and_a: depreciación + amortización y otros cargos virtuales (EBITDA - utilidad de operación)
+  net_interest_expense: gasto por intereses - producto financiero
+  other_income: cambiaria, otros financieros y otros no operativos (antes de impuestos)
+  tax: operaciones continuas
+  net_income: UN controladora reportada (2023 incluye ganancia por venta de Heineken en discontinuadas)
+  dps: por unidad BD, pagado en el año calendario (ordinario + extraordinario)
+  capex: compra de activo fijo + intangibles (estado de flujos 20-F); sin altas de derechos de uso
+  net_working_capital: clientes + inventarios - proveedores
+  net_ppe: activo fijo + derechos de uso + intangibles (incl. crédito mercantil)
+  shares: unidades en circulación al cierre (20-F 2023 portada; comunicados 4T24 y 4T25)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [176334, 198744, 196771, 208310, 195819, 211364, 214638, 220091, 207784, 231002, 235609]
+  utilidad_bruta: [68178, 82440, 79372, 91003, 78918, 85922, 85709, 91422, 84094, 92611, 94050]
+  ebitda: [23254, 28614, 28956, 34567, 25302, 29588, 30843, 39731, 28127, 33340, 34833]
+  ebit: [12936, 17626, 17374, 22633, 13564, 17831, 18126, 24546, 14314, 19110, 19918]
+  utilidad_neta: [2871, 12590, 5897, 5336, 5804, 2710, 2415, 8524, 2875, 5536, 6810]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1537686_1.pdf
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1597620_2026-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1598706_2026-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1600144_2026-03_1.zip
+- https://www.sec.gov/Archives/edgar/data/1061736/000110465923025013/tm237770d1_ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/1061736/000110465924026846/tm247094d2_ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/1061736/000110465924052543/tm2412805d1_ex99-1.htm
+- 'https://www.sec.gov/Archives/edgar/data/1061736/000110465924052543/tm2412805d1_ex99-1.htm):'
+- https://www.sec.gov/Archives/edgar/data/1061736/000110465924082172/tm2420082d1_ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/1061736/000110465924111644/tm2426942d1_ex99-1.htm
+- 'https://www.sec.gov/Archives/edgar/data/1061736/000110465924111644/tm2426942d1_ex99-1.htm):'
+- https://www.sec.gov/Archives/edgar/data/1061736/000110465925017826/tm257792d1_ex99-1.htm
+- 'https://www.sec.gov/Archives/edgar/data/1061736/000110465925017826/tm257792d1_ex99-1.htm):'
+- https://www.sec.gov/Archives/edgar/data/1061736/000110465925040258/tm2513336d2_ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/1061736/000110465925071040/tm2521845d1_ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/1061736/000110465925102872/tm2529616d1_ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/1061736/000110465926019414/tm267282d1_ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/1061736/000110465926052276/tm2613197d1_ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/1061736/000110465926087338/tm2621462d1_ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/1061736/000110465926119381/tm2628435d1_ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/1061736/000162828024017454/fmx-20231231.htm
+- https://www.sec.gov/Archives/edgar/data/1061736/000162828026027231/fmx-20251231.htm

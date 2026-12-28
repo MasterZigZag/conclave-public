@@ -1,0 +1,79 @@
+# Arca Continental, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: AC
+nombre: Arca Continental, S.A.B. de C.V.
+serie: '*'
+simbolo: AC.MX
+sector: consumo
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 35
+    difiere: 5
+    sin_dato: 45
+    renglones_que_difieren:
+      capex: [2022, 2023, 2024, 2025]
+      shares: [2022]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [183366.4, 207785.2, 213631.9, 237004.5, 247926.0]
+  ebitda: [35405.5, 39621.9, 42381.8, 48695.2, 50179.6]
+  d_and_a: [9500.4, 8942.5, 8231.4, 9351.1, 10208.0]
+  net_interest_expense: [3293.0, 3506.5, 3784.2, 4381.8, 4313.2]
+  other_income: [-539.7, 320.8, 637.8, 24.7, -514.1]
+  tax: [6983.1, 8703.3, 9848.8, 11187.0, 11175.0]
+  minority_net_income: [2807.3, 3287.3, 3650.9, 4236.7, 4389.7]
+  net_income: [12282.0, 15503.0, 17504.2, 19563.0, 19580.0]
+  dps: [5.54, 6.18, 5.72, 6.3, 8.62]
+  capex: [7175.6, 9755.3, 12622.5, 16255.1, 18708.9]
+  cash: [32117.0, 27761.3, 22128.0, 29544.6, 28572.7]
+  total_debt: [52225.5, 48178.8, 46201.4, 50079.8, 64333.5]
+  net_working_capital: [7962.3, 11514.5, 13665.1, 14241.7, 17106.9]
+  net_ppe: [187215.8, 184019.5, 169164.1, 206035.7, 207944.3]
+  minority_equity: [29760.3, 30229.3, 28822.7, 36109.0, 33266.6]
+  equity: [120376.8, 117624.6, 105493.9, 137795.2, 129935.9]
+  shares: [1764.3, 1749.3, 1726.7, 1702.6, 1694.33]
+notas:
+  revenue: 'ventas netas sin NPSG (con NPSG 2025: 250,258)'
+  ebitda: flujo operativo (comunicados 4T)
+  net_interest_expense: resultado integral de financiamiento (intereses netos, cambiaria y posición monetaria)
+  other_income: 'UAI - (EBITDA - D&A) + RIF: no recurrentes, asociadas no operativas y otros'
+  dps: pagado en el año calendario (avisos de derechos BMV y comunicados)
+  capex: adquisiciones de propiedades, planta y equipo (estado de flujos)
+  net_working_capital: clientes (incl. partes relacionadas) + inventarios - proveedores (incl. partes relacionadas)
+  net_ppe: activo fijo + intangibles y crédito mercantil + derechos de uso
+  shares: '2021, 2024: UN/UPA; 2022-23: promedio ponderado; 2025: en circulación al cierre'
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [50743, 58702, 62613, 64948, 57039, 63427, 62920, 64540, 57128, 63489, 66613]
+  utilidad_bruta: [23620, 27639, 29166, 31283, 26422, 29718, 29528, 30751, 26791, 30329, 31654]
+  ebitda: [9663, 12167, 12684, 14181, 10647, 13155, 12831, 13548, 10630, 13133, 13625]
+  ebit: [7549, 9959, 10287, 11549, 8154, 10689, 10324, 10806, 7998, 10410, 10851]
+  utilidad_neta: [3761, 5404, 5132, 5265, 4144, 5468, 5311, 4657, 3792, 4952, 5054]
+fuentes:
+- https://arcacontal.com/es/node/1424
+- https://www.arcacontal.com/es/inversionistas/reportes-financieros
+- https://www.arcacontal.com/es/noticia/financiera/arca-continental-reporta-crecimiento-de-46-de-ventas-y-de-30-de-ebitda-en-2025
+- https://www.arcacontal.com/es/noticia/financiera/arca-continental-reporta-resultados-del-2t26-con-resiliencia-en-rentabilidad
+- https://www.arcacontal.com/es/noticia/financiera/arca-continental-reporta-resultados-del-3t26-con-aumento-de-59-en-ventas-y-62-en
+- https://www.arcacontal.com/media/400951/reporte_bmv_ac_4to_trim-2023.pdf
+- https://www.arcacontal.com/media/401448/ac_4t23_esp_final.pdf
+- https://www.arcacontal.com/sites/default/files/reports/2022-02/reporte_bmv_ac_4q_2021.pdf
+- https://www.arcacontal.com/sites/default/files/reports/2024-04/ac_1t24_esp_vf.pdf
+- https://www.arcacontal.com/sites/default/files/reports/2024-07/vf_ac_2t24_esp.pdf
+- 'https://www.arcacontal.com/sites/default/files/reports/2024-07/vf_ac_2t24_esp.pdf):'
+- https://www.arcacontal.com/sites/default/files/reports/2024-10/ac_3t24_esp.pdf
+- 'https://www.arcacontal.com/sites/default/files/reports/2024-10/ac_3t24_esp.pdf):'
+- https://www.arcacontal.com/sites/default/files/reports/2024-10/ac_3t24_espa_ol.xlsx
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1553616_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1484025_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1529597_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1576200_2026-02_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1600144_2026-03_1.zip
+- https://www.bmv.com.mx/es/emisoras/eventosrelevantes/AC-6081-CGEN_CAPIT
+- https://www.sec.gov/Archives/edgar/data/910631/000129281426005006/kofpr3q26_6k.htm
+- https://www.sec.gov/Archives/edgar/data/910631/000162828026025313/kof-20251231.htm

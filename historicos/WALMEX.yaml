@@ -1,0 +1,86 @@
+# Wal-Mart de México, S.A.B. de C.V. (Walmart de México y Centroamérica). Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: WALMEX
+nombre: Wal-Mart de México, S.A.B. de C.V. (Walmart de México y Centroamérica)
+serie: '*'
+simbolo: WALMEX.MX
+sector: consumo
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: A1
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 37
+    difiere: 0
+    sin_dato: 41
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [736044, 819169, 886523, 958507, 1011598]
+  ebitda: [81214, 87370, 93853, 99998, 103447]
+  d_and_a: [18306, 19359, 20577, 22639, 24953]
+  net_interest_expense: [5612, 4645, 4669, 8428, 9617]
+  other_income: [null, null, null, null, null]
+  tax: [13158, 14392, 17017, 15104, 18986]
+  minority_net_income: [0, 0, 0, 0, 0]
+  net_income: [44138, 48974, 51590, 53827, 49891]
+  dps: [1.63, 1.71, 2.69, 2.17, 1.69]
+  capex: [20466, 21304, 28792, 34764, 38982]
+  cash: [42817, 47427, 40669, 36514, 28591]
+  total_debt: [null, 69839, 75254, 79730, 80848]
+  net_working_capital: [506, 7225, 3618, 13586, 10182]
+  net_ppe: [200219, 208634, 222606, 249025, 262759]
+  minority_equity: [0, 0, 0, 0, 0]
+  equity: [185882, 202468, 199086, 232875, 235580]
+  shares: [null, 17461.4, 17446.32, 17446.32, 17292.21]
+notas:
+  ebitda: post-IFRS 16, reportado
+  d_and_a: estado de flujos (depreciación y amortización)
+  net_interest_expense: utilidad de operación - utilidad antes de impuestos (gastos - ingresos financieros)
+  net_income: utilidad neta controladora
+  dps: ordinario + extraordinario pagado en el año (avisos BMV)
+  capex: '"activos de larga duración" en efectivo (no incluye altas de derechos de uso)'
+  net_working_capital: cuentas por cobrar - neto + inventarios - cuentas por pagar (comunicados 4T)
+  net_ppe: inmuebles y equipo + derechos de uso + propiedades de inversión. Intangibles/crédito mercantil en "otros activos netos"
+  total_debt: 'pasivos por arrendamiento, corto + largo plazo (estados financieros auditados): 2022 3,512 + 66,327; 2023 4,312 + 70,942; 2024 4,735 + 74,995; 2025 5,187 + 75,661. 2021: el largo plazo no está desglosado [DATO PENDIENTE]'
+  shares: 'acciones al 31-dic (notas de capital social, estados financieros auditados): 2022 17,461,402,631; 2023 y 2024 17,446,322,177; 2025 17,292,211,803. 2021: sin documento en el paquete [DATO PENDIENTE]'
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [226194, 227415, 230194, 274705, 240975, 246254, 241520, 282849, 245018, 250948, 248828]
+  utilidad_bruta: [54169, 54914, 57408, 64982, 58075, 59406, 59774, 67944, 59593, 60125, 61555]
+  ebitda: [24622, 23539, 24455, 27383, 25091, 23495, 25266, 29595, 24979, 23641, 25372]
+  ebit: [19170, 17984, 18723, 21482, 18889, 17267, 19021, 23317, 18472, 17020, 18683]
+  utilidad_neta: [13183, 12510, 12934, 15200, 12317, 11227, 11747, 14600, 12500, 11152, 11027]
+fuentes:
+- https://files.walmex.mx/upload/files/2026/EN/Walmex%20Day/Walmex%20Day%202026%20-%20Value%20Creation%20script%20VF.pdf
+- https://www.bmv.com.mx/docs-pub/acueorda/acueorda_1084140_1.pdf
+- https://www.bmv.com.mx/docs-pub/acueorda/acueorda_1178406_1.pdf
+- https://www.bmv.com.mx/docs-pub/acueorda/acueorda_1549578_1.pdf
+- https://www.bmv.com.mx/docs-pub/acueorda/acueorda_1549607_1.pdf
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1553220_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/derechos/derechos_1514225_1.pdf
+- https://www.bmv.com.mx/docs-pub/derechos/derechos_1602403_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1165270_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1255209_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1267171_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1347235_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1366551_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1369734_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1393923_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1413795_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1441178_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1459107_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1479268_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1502576_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1534519_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1543943_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1552394_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1598123_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1606810_1.pdf
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1596544_2026-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1598127_2026-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1598177_2026-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1600319_2026-03_1.zip
+- https://www.bmv.com.mx/docs-pub/recompra/recompra_1588693_1.pdf
+- https://www.bmv.com.mx/docs-pub/recompra/recompra_1607762_1.pdf

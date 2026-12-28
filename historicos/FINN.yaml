@@ -1,0 +1,110 @@
+# Fibra Inn (Fideicomiso DB/1616, Banco Multiva). Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: FINN
+nombre: Fibra Inn (Fideicomiso DB/1616, Banco Multiva)
+serie: '13'
+simbolo: FINN13.MX
+sector: fibras
+tipo: fibra
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 13
+    difiere: 3
+    sin_dato: 118
+    renglones_que_difieren:
+      cash: [2023, 2024, 2025]
+anos: [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+anual:
+  gla_m2: [7.113, 6.944, 6.785, 6.485, 6.391, 6.442, 6.047, 6.048, 6.048, 5.76]
+  occupancy: [0.591, 0.618, null, 0.589, 0.299, null, null, 0.626, 0.616, 0.589]
+  total_revenue: [1797.6, 1952.5, 2056.8, 1920.1, 706.3, 1192.1, 1921.7, 2225.5, 2389.2, 2684.3]
+  noi: [659.5, 650.98, 699.4, 626.8, -44.3, 277.9, 630.5, 725.8, 755.8, 800.4]
+  ebitda: [560.9, 578.8, 608.3, 481.6, -81.3, 187.2, 491.1, 526.1, 632.4, 654.9]
+  net_interest_expense: [121.7, 165.1, 175.9, 230.4, 309.0, 381.3, 367.4, 286.1, 194.4, 219.4]
+  minority_ffo: [null, null, null, null, null, null, null, null, 34.5, 61.9]
+  maintenance_capex: [null, null, null, null, null, 41.4, 67.0, 70.6, 83.1, 134.2]
+  distribution_per_cbfi: [0.9501, 1.0022, 0.821, 0.4221, 0.0, 0.0, 0.0857, 0.1347, 0.27, 0.36]
+  investment_properties: [8210.5, 10560.3, 10603.4, 10371.9, 9340.1, 10975.9, 11294.4, 11176.5, 11631.6, 11578.8]
+  cash: [849.1, 508.0, 644.4, 563.6, 302.7, 305.8, 613.9, 1922.6, 1713.1, 1472.6]
+  total_debt: [2836.7, 2844.7, 2967.1, 3561.6, 4034.2, 3975.3, 4149.3, 3932.6, 3858.3, 3775.3]
+  equity: [6802.9, 8627.7, 8384.6, 6993.5, 5007.7, 6204.8, 6548.5, 7891.3, 8041.1, 7467.2]
+  minority_equity: [0, 0, 225.2, 739.0, 790.2, 1202.8, 1249.7, 1184.0, 1423.0, 1522.4]
+  cbfis: [440.019542, 437.373359, 519.421425, 493.531428, 492.4, 503.623046, 503.623046, 761.080871, 735.910773, 725.427921]
+notas:
+  gla_m2: miles de cuartos propios al cierre
+  occupancy: ocupación anual, venta total (2018, 2021, 2022 sin dato anual publicado en los 4T)
+  ebitda: EBITDA Ajustado
+  net_interest_expense: EBITDA Aj. - FFO consolidado
+  minority_ffo: '2024: 2T-4T24 (el 1T24 no lo publica)'
+  maintenance_capex: FFO - FFO Ajustado
+  distribution_per_cbfi: últimos 12 meses por trimestre de resultados
+  investment_properties: propiedades, mobiliario y equipo neto
+  cash: efectivo, equivalentes y restringido circulante
+  total_debt: bursátil + bancaria LP + CP (libros, sin prima)
+  equity: participación controladora
+  cbfis: con derecho a distribución
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [571.9, 613.2, 590.4, 613.8, 665.7, 697.4, 654.5, 666.8, 607.5, 706.5, 674.3]
+  noi: [186.9, 197.6, 176.6, 194.6, 207.3, 218.6, 187.7, 185.6, 163.8, 221.1, 195.4]
+  ebitda: [153.7, 165.7, 148.9, 168.0, 176.6, 183.8, 157.5, 137.1, 132.6, 183.4, 152.6]
+  ffo: [98.2, 102.7, 94.2, 112.3, 116.9, 116.8, 83.1, 56.9, 58.5, 86.2, 51.2]
+  affo: [78.2, 81.8, 73.5, 90.8, 83.6, 81.9, 50.3, 23.6, 28.2, 51.0, 29.1]
+fuentes:
+- https://fibrainn.mx/ajax/
+- https://fibrainn.mx/assets/docs/
+- https://fibrainn.mx/assets/docs/02-23-16-resultados-4q16-spa-vf-58af7813b0fab.pdf
+- https://fibrainn.mx/assets/docs/02-26-20-resultados-4q19-spa-vf_5e56e385843ac.pdf
+- https://fibrainn.mx/assets/docs/02-27-18-resultados-4q17-spa-vf.pdf
+- https://fibrainn.mx/assets/docs/02-27-19-resultados-4q18-spa-vf.pdf
+- https://fibrainn.mx/assets/docs/2-23-23-resultados-4q22-spa-vf_63fd0b4be5dbf.pdf
+- https://fibrainn.mx/assets/docs/2-24-22-resultados-4q21-spa-vf-1_62180e217f01c.pdf
+- https://fibrainn.mx/assets/docs/2-25-21-resultados-4q20-spa-vf_603825d2a7d2c.pdf
+- https://fibrainn.mx/assets/docs/2-27-24-resultados-4q23-spa-vf-1_65de515d223cc.pdf
+- https://fibrainn.mx/assets/docs/4-24-24-resultados-1q24-spa-vf_66296e60db73c.pdf
+- 'https://fibrainn.mx/assets/docs/4-24-24-resultados-1q24-spa-vf_66296e60db73c.pdf):'
+- https://fibrainn.mx/assets/docs/7-25-24-resultados-2q24-spa-vf_66a2d8fd914e5.pdf
+- 'https://fibrainn.mx/assets/docs/7-25-24-resultados-2q24-spa-vf_66a2d8fd914e5.pdf):'
+- https://fibrainn.mx/assets/docs/fibra-inn-reporte-de-resultados-1q26-vf_69edb5e8948ac.pdf
+- 'https://fibrainn.mx/assets/docs/fibra-inn-reporte-de-resultados-1q26-vf_69edb5e8948ac.pdf):'
+- https://fibrainn.mx/assets/docs/fibra-inn-reporte-de-resultados-1t25-vf_681166d874611.pdf
+- 'https://fibrainn.mx/assets/docs/fibra-inn-reporte-de-resultados-1t25-vf_681166d874611.pdf):'
+- https://fibrainn.mx/assets/docs/fibra-inn-reporte-de-resultados-2t25_688170d10d4f8.pdf
+- 'https://fibrainn.mx/assets/docs/fibra-inn-reporte-de-resultados-2t25_688170d10d4f8.pdf):'
+- https://fibrainn.mx/assets/docs/fibra-inn-reporte-de-resultados-2t26-vf_6a6903e7a8af3.pdf
+- 'https://fibrainn.mx/assets/docs/fibra-inn-reporte-de-resultados-2t26-vf_6a6903e7a8af3.pdf):'
+- https://fibrainn.mx/assets/docs/fibra-inn-reporte-de-resultados-3t25_690150f883d60.pdf
+- 'https://fibrainn.mx/assets/docs/fibra-inn-reporte-de-resultados-3t25_690150f883d60.pdf):'
+- https://fibrainn.mx/assets/docs/fibra-inn-reporte-de-resultados-3t26-vf_6ae12e39d270d.pdf
+- https://fibrainn.mx/assets/docs/fibra-inn-reporte-de-resultados-4t24_67bf93ea63282.pdf
+- 'https://fibrainn.mx/assets/docs/fibra-inn-reporte-de-resultados-4t24_67bf93ea63282.pdf):'
+- https://fibrainn.mx/assets/docs/fibra-inn-reporte-de-resultados-4t25-vf_69a0bb8099d97.pdf
+- 'https://fibrainn.mx/assets/docs/fibra-inn-reporte-de-resultados-4t25-vf_69a0bb8099d97.pdf):'
+- https://fibrainn.mx/assets/docs/finn-asamblea-accionistas-sep2026-esp_6a9765e0b05d9.pdf
+- https://fibrainn.mx/assets/docs/finn-folleto-informativo-secrets-vf_6aac5cc4317a7.pdf
+- https://fibrainn.mx/assets/docs/principales-terminos-y-condiciones-del-credito_6a99be0b190fa.pdf
+- https://fibrainn.mx/assets/docs/reporte-anual-2025-vf_69eec2c72a10c.pdf
+- https://fibrainn.mx/assets/docs/reporte-de-resultados-3t24_671abb416fea5.pdf
+- 'https://fibrainn.mx/assets/docs/reporte-de-resultados-3t24_671abb416fea5.pdf):'
+- https://www.bmv.com.mx/docs-pub/
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1470973_1616_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1486642_1616_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1549411_1616_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1571116_1616_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1580718_1616_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1589419_1616_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1597878_1616_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1598183_1616_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1598183_1616_1.pdf):'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1601942_1616_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1605612_1616_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1608894_1616_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1609423_1616_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1573937_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1607520_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1607775_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1608727_1.pdf

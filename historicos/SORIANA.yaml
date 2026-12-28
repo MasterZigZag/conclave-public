@@ -1,0 +1,91 @@
+# Organización Soriana, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: SORIANA
+nombre: Organización Soriana, S.A.B. de C.V.
+serie: B
+simbolo: SORIANAB.MX
+sector: consumo
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 25
+    difiere: 2
+    sin_dato: 58
+    renglones_que_difieren:
+      minority_net_income: [2021, 2022]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [155246.2, 166157.2, 176120.1, 179112.4, 177515.2]
+  ebitda: [12253.2, 12629.0, 12905.0, 12706.8, 11893.7]
+  d_and_a: [3116.2, 3240.3, 3465.1, 4042.6, 4341.9]
+  net_interest_expense: [1950.9, 1999.4, 2493.4, 3021.7, 2545.7]
+  other_income: [-332.6, -303.4, -239.4, -183.7, -240.1]
+  tax: [2504.3, 2036.3, 1660.8, 1549.4, 1432.6]
+  minority_net_income: [17.8, 26.4, 25.2, 23.9, 26.3]
+  net_income: [4331.4, 5023.2, 5021.1, 3885.5, 3307.2]
+  dps: [0.5556, 0.0, 0.5556, 0.0, 0.5556]
+  capex: [1998.7, 4689.9, 7016.3, 8294.2, 4596.6]
+  cash: [9900.7, 10280.3, 6746.2, 9615.2, 9295.4]
+  total_debt: [25658.5, 23281.4, 23279.3, 29425.7, 23617.7]
+  net_working_capital: [434.3, 1524.6, 2817.1, 5675.9, 2673.7]
+  net_ppe: [92846.4, 94957.9, 97517.6, 101800.2, 101964.6]
+  minority_equity: [132.5, 138.3, 138.5, 136.9, 136.9]
+  equity: [70694.4, 75753.3, 78679.7, 82478.2, 84595.1]
+  shares: [1799.4, 1799.4, 1769.365, 1769.365, 1769.365]
+notas:
+  revenue: ingresos totales (mercancías + rentas + servicios + otros); 2022 reexpresado (+144.5 servicios)
+  ebitda: UO + D&A (= "flujo de operación" publicado 12,254 / 12,628 / 12,905 / 12,706 / 11,894)
+  d_and_a: incluye depreciación de derechos de uso (819 / 836 / 874 / 905 / 938)
+  net_interest_expense: costos financieros (incl. intereses de arrendamientos, cambiaria y otros) - ingresos financieros
+  other_income: participación en asociadas y negocios conjuntos
+  net_income: utilidad neta controladora
+  dps: pagado en el año (dic-2021, dic-2023, dic-2025)
+  capex: efectivo (1,665.7 / 3,553.9 / 6,322.3 / 7,012.2 / 2,866.6) + altas netas de derechos de uso (333 / 1,136 / 694 / 1,282 / 1,730)
+  total_debt: 'CEBURES + bancaria + arrendamientos (2025: 3,000 + 5,000 + 3,500 + 676.1 + 11,441.6)'
+  net_working_capital: clientes + inventarios - proveedores (cierre de año, temporada baja)
+  net_ppe: inmuebles y equipo + derechos de uso + intangibles (incluye crédito mercantil 7,022 y derechos sobre puntos de venta 8,834)
+  equity: capital controladora
+  shares: 1,800 emitidas - recompradas (0.6 hasta 2022; 30.635 desde oct-2023)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [41879, 45050, 43192, 48992, 41430, 45810, 42683, 47592, 40444, 43559, 40833]
+  utilidad_bruta: [9738, 10477, 10540, 11674, 9328, 10954, 10685, 11797, 9978, 10640, 10228]
+  ebitda: [2955, 3132, 2716, 3904, 2823, 3015, 2517, 3538, 2871, 2886, 2321]
+  ebit: [1989, 2080, 1588, 3007, 1687, 1910, 1468, 2486, 1822, 1855, 1266]
+  utilidad_neta: [783, 718, 531, 1854, 692, 736, 578, 1301, 828, 1082, 466]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1459966_2024_1.zip
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1553874_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1260454_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1313424_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1317635_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1535499_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1600315_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1598235_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1598235_2.pdf
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1182789_2022-01_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1186835_2021-04d_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1278647_2022-04d_1.zip
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1366856_2024-01_1.zip):'
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1370429_2023-04d_1.zip
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1394697_2024-02_1.zip):'
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1414467_2024-03_1.zip):'
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1459857_2025-01_1.zip):'
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1462539_2024-04d_1.zip
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1482157_2025-02_1.zip):'
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1501459_2025-03_1.zip):'
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1551223_2026-01_1.zip
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1551223_2026-01_1.zip):'
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1556252_2025-04d_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1578836_2026-02_1.zip
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1578836_2026-02_1.zip):'
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1600319_2026-03_1.zip
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1600319_2026-03_1.zip):'
+- https://www.bmv.com.mx/en/issuers/standard-xbrl-files
+- https://www.bmv.com.mx/es/emisoras/eventosrelevantes/SORIANA-5693-CGEN_CAPIT

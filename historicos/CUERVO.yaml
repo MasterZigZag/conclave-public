@@ -1,0 +1,87 @@
+# Becle, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: CUERVO
+nombre: Becle, S.A.B. de C.V.
+serie: '*'
+simbolo: CUERVO.MX
+sector: consumo
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 34
+    difiere: 6
+    sin_dato: 45
+    renglones_que_difieren:
+      minority_net_income: [2022, 2024, 2025]
+      capex: [2022, 2025]
+      cash: [2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [39419, 45729, 44355, 43962, 43087]
+  ebitda: [7883, 9809, 7390, 8911, 9730]
+  d_and_a: [817, 953, 1074, 1137, 1349]
+  net_interest_expense: [640, 707, 856, 900, 749]
+  other_income: [481.4, 82, 728, -1650, 4227]
+  tax: [1874, 2350, 1454, 1261, 3205]
+  minority_net_income: [14, 25, 18, 13, 8]
+  net_income: [5020, 5856, 4716, 3950, 8646]
+  dps: [0.43, 0.421, 0.491, 0.395, 0.397]
+  capex: [2308, 3814, 3212, 2206, 1712]
+  cash: [12791, 4521, 6367, 10685, 10836]
+  total_debt: [21225, 20637, 27047, 29017, 20829]
+  net_working_capital: [31172, 36464, 39787, 40123, 38174]
+  net_ppe: [41846, 41623, 41011, 46731, 44263]
+  minority_equity: [93, 117, 135, 72, 69]
+  equity: [58351, 58306, 57504, 66723, 70224]
+  shares: [3591.176, 3591.176, 3591.176, 3591.176, 3591.176]
+notas:
+  net_interest_expense: 'gasto por intereses - ingreso por intereses (2021: XBRL 698.7 - 58.7)'
+  net_income: utilidad neta controladora
+  dps: pagado en el año (ago-2021, ago-2022, ago-2023, ago-2024, may-2025); = dividendos pagados / 3,591.2
+  cash: 'efectivo y equivalentes (sin efectivo restringido: 277 en 2025)'
+  total_debt: Senior Notes + crédito sindicado/bancario + arrendamientos
+  net_ppe: PP&E + intangibles (marcas) + crédito mercantil + derechos de uso
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [8960, 11153, 10949, 12900, 9628, 11462, 10922, 11077, 7405, 9865, 9253]
+  utilidad_bruta: [4664, 6056, 5811, 6980, 5562, 6314, 6123, 6115, 3908, 4973, 4730]
+  ebitda: [1681, 2297, 2144, 2788, 2204, 2557, 2706, 2263, 1099, 1851, 1462]
+  ebit: [1411, 2032, 1850, 2481, 1876, 2226, 2368, 1911, 752, 1505, 1117]
+  utilidad_neta: [1004, 498, 896, 1551, 1164, 2003, 4125, 1353, 388, 1410, 632]
+fuentes:
+- https://www.cuervo.com.mx/documents/financial-statements/2021/Cuervo%20XBRL%202021%204Q.pdf
+- https://www.cuervo.com.mx/documents/financial-statements/2025/Cuervo%20XBRL%202025%204Q.pdf
+- https://www.cuervo.com.mx/documents/financial-statements/2026/Cuervo%20XBRL%202026%203Q.pdf
+- 'https://www.cuervo.com.mx/documents/financial-statements/2026/Cuervo%20XBRL%202026%203Q.pdf):'
+- https://www.cuervo.com.mx/documents/informes-anuales/2025/BecleAR2025.pdf
+- https://www.cuervo.com.mx/documents/other/2025/FY2025%20Guidance%20(English).pdf
+- https://www.cuervo.com.mx/documents/other/2026/BECLE%20Factsheet%20March%202026%20-%20English.pdf
+- https://www.cuervo.com.mx/documents/other/2026/Full%20Year%202026%20Guidance.pdf
+- https://www.cuervo.com.mx/documents/presentations/2025/IR%20Investor%20Presentation%20October%202025.pdf
+- https://www.cuervo.com.mx/documents/presentations/2026/IR%20Investor%20Presentation%20March%202026.pdf
+- https://www.cuervo.com.mx/documents/ratings/2026/Final%20S&P%20Tear%20Sheet%20Becle%202026%20August.pdf
+- https://www.cuervo.com.mx/documents/ratings/2026/Fitch%20Affirms%20Becles%20Ratings%20at%20BBB_%20Outlook%20Stable.pdf
+- https://www.cuervo.com.mx/documents/relevant-events/eng/2025/Press%20Release%20-%20Becle%20S.A.B.%20de%20C.V.%20sells%20its%20equity%20interests%20in%20LALO%20Spirits%20-%2010%2001%202025.pdf
+- https://www.cuervo.com.mx/documents/relevant-events/eng/2026/Becle,%20S.A.B.%20de%20C.V.%20Announces%20Market%20Maker%20Agreement.pdf
+- https://www.cuervo.com.mx/documents/relevant-events/eng/2026/Press%20Release%20-%20Becle%20S.A.B.%20de%20C.V.%20informs%20of%20unusual%20trading%20volume%20of%20its%20shares%20-%2010%2029%202026.pdf
+- https://www.cuervo.com.mx/documents/reportes-trimestrales
+- https://www.cuervo.com.mx/documents/reportes-trimestrales/2020/Q4%202020%20Earnings%20Release%20-%20English.pdf
+- https://www.cuervo.com.mx/documents/reportes-trimestrales/2021/4Q21%20Earnings%20Release%20-%20English%20-%20Final%20Version.pdf
+- https://www.cuervo.com.mx/documents/reportes-trimestrales/2021/Q1%202021%20Earnings%20Release%20-%20English.pdf
+- 'https://www.cuervo.com.mx/documents/reportes-trimestrales/2024/1Q24%20Earnings%20Release%20-%20Final.pdf):'
+- 'https://www.cuervo.com.mx/documents/reportes-trimestrales/2024/2Q24%20Earnings%20Release%20-%20Final.pdf):'
+- https://www.cuervo.com.mx/documents/reportes-trimestrales/2024/4Q24%20Earnings%20Release%20-%20Final.pdf
+- 'https://www.cuervo.com.mx/documents/reportes-trimestrales/2024/Becles%203Q24%20Earnings%20Release%20-%20Final.pdf):'
+- 'https://www.cuervo.com.mx/documents/reportes-trimestrales/2025/1Q25%20Earnings%20Release%20-%20Final.pdf):'
+- 'https://www.cuervo.com.mx/documents/reportes-trimestrales/2025/2Q25%20Earnings%20Release%20-%20Final.pdf):'
+- 'https://www.cuervo.com.mx/documents/reportes-trimestrales/2025/3Q25%20Earnings%20Release%20-%20Final.pdf):'
+- https://www.cuervo.com.mx/documents/reportes-trimestrales/2025/4Q25%20Earnings%20Release%20-%20Final.pdf
+- https://www.cuervo.com.mx/documents/reportes-trimestrales/2025/Conference%20Call%20Slideshow%20-%204Q25_Final.pdf
+- 'https://www.cuervo.com.mx/documents/reportes-trimestrales/2026/1Q26%20Earnings%20Release%20-%20Final.pdf):'
+- 'https://www.cuervo.com.mx/documents/reportes-trimestrales/2026/2Q26%20Earnings%20Release%20-%20Final.pdf):'
+- https://www.cuervo.com.mx/documents/reportes-trimestrales/2026/3Q26%20Earnings%20Release%20-%20Final.pdf
+- https://www.cuervo.com.mx/documents/reportes-trimestrales/2026/Conference%20Call%20Slideshow%20-%201Q26.pdf

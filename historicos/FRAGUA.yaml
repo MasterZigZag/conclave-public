@@ -1,0 +1,65 @@
+# Corporativo Fragua, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: FRAGUA
+nombre: Corporativo Fragua, S.A.B. de C.V.
+serie: B
+simbolo: FRAGUAB.MX
+sector: consumo
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 33
+    difiere: 7
+    sin_dato: 108
+    renglones_que_difieren:
+      d_and_a: [2021, 2022, 2023]
+      capex: [2021, 2022, 2023, 2024]
+anos: [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [null, 46673.7, 53351.7, 61884.2, 73313.6, 84794.4, 97917.7, 109374.2, 120237.9, 132118.5]
+  ebitda: [null, 2592.3, 2954.5, 3331.8, 4243.2, 5663.0, 6982.5, 8428.1, 8323.1, 8819.7]
+  d_and_a: [null, 467.4, 627.4, 723.8, 878.6, 1063.7, 1414.7, 1369.1, 1539.3, 1811.2]
+  net_interest_expense: [null, -88.5, -53.7, -25.0, -9.8, -70.9, -34.6, -57.5, -696.8, 254.9]
+  other_income: [null, 23.8, 20.1, 2.7, -7.0, -0.6, 9.8, 24.2, 18.6, 28.2]
+  tax: [null, 893.8, 868.3, 925.6, 1337.3, 2047.7, 2433.6, 2640.0, 2597.3, 2094.7]
+  minority_net_income: [null, null, null, null, 0.01, -0.03, -0.12, 0.01, 0.03, 0.02]
+  net_income: [1101.7, 1343.1, 1532.3, 1710.0, 2030.1, 2621.8, 3178.7, 4500.6, 4902.0, 4686.9]
+  dps: [1.4, 1.5, 1.6, 2.9, 3.1, 9.5, 10.2, 11.3, 13.0, 14.3]
+  capex: [null, 1224.4, 2603.9, 2139.9, 1916.5, 2229.4, 3023.7, 3707.3, 4067.1, 4633.1]
+  cash: [1457.5, 1617.7, 1366.9, 2355.4, 3512.9, 4420.0, 7791.0, 8314.8, 6164.7, 5777.0]
+  total_debt: [null, 0, 1206.6, 2304.5, 2389.1, 3361.8, 3468.9, 3412.9, 3587.3, 4249.2]
+  net_working_capital: [null, -523.7, 160.6, -174.8, -1158.0, -746.6, -3840.7, -3631.9, -1539.2, 707.2]
+  net_ppe: [null, 10299.5, 12501.7, 14426.4, 16157.8, 17363.2, 19067.0, 21962.7, 25184.3, 28025.5]
+  minority_equity: [null, null, null, null, 0.5, 0.3, 0.2, 0.1, 0.1, 0.1]
+  equity: [10026.4, 11154.0, 12503.0, 13928.7, 15792.9, 17314.1, 19115.6, 22583.8, 25414.0, 29187.3]
+  shares: [null, null, null, null, 97.4, 97.4, 97.2, 96.8, 95.7, 95.741677]
+notas: {}
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [29999.6, 29484.0, 29638.7, 31115.7, 32386.1, 32804.8, 32907.6, 34020.0, 34673.1, 34951.0, 36041.2]
+  utilidad_bruta: [7153.8, 6832.8, 6664.6, 7492.4, 7903.1, 7903.6, 7569.4, 7827.0, 8595.2, 8162.8, 8323.8]
+  ebitda: [2545.5, 1974.5, 1625.0, 2178.2, 2603.8, 2289.0, 1878.0, 2048.9, 2486.9, 2084.2, 1925.1]
+  ebit: [2093.5, 1524.2, 1384.0, 1782.1, 2173.7, 1806.6, 1470.6, 1557.5, 2036.6, 1628.1, 1446.5]
+  utilidad_neta: [1239.2, 1220.4, 1122.9, 1319.5, 1337.9, 1242.0, 1067.0, 1040.0, 1234.3, 1217.5, 1108.5]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1185049_2021_1.zip
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1460267_2024_1.zip
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1554288_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/cambioau/cambioau_1578036_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1537652_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1178253_2021-04d_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1263829_2022-04d_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1365598_2023-04d_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1366973_2024-01_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1455165_2024-04d_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1458223_2025-01_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1543642_2025-04d_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1552848_2026-01_1.zip
+- https://www.bmv.com.mx/es/emisoras/eventosrelevantes/FRAGUA-5368-CGEN_CAPIT
+- https://www.bmv.com.mx/es/emisoras/informacionfinanciera/FRAGUA-5368-CGEN_CAPIT
+- https://www.bmv.com.mx/es/emisoras/informacionmatenimiento/FRAGUA-5368-CGEN_CAPIT
+- https://www.bmv.com.mx/es/emisoras/perfil/FRAGUA-5368

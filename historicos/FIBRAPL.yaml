@@ -1,0 +1,75 @@
+# FIBRA Prologis (Fideicomiso Irrevocable 1721 Banco Actinver). Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: FIBRAPL
+nombre: FIBRA Prologis (Fideicomiso Irrevocable 1721 Banco Actinver)
+serie: '14'
+simbolo: FIBRAPL14.MX
+sector: fibras
+tipo: fibra
+moneda: USD
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 14
+    difiere: 2
+    sin_dato: 54
+    renglones_que_difieren:
+      cbfis: [2022, 2023]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  gla_m2: [3960.8, 4046.2, 4352.5, 8090.7, 8083.5]
+  occupancy: [0.979, 0.986, 0.997, 0.961, 0.964]
+  total_revenue: [241.862, 274.974, 314.627, 452.519, 645.196]
+  noi: [210.097, 239.184, 269.619, 383.754, 560.647]
+  ebitda: [182.618, 205.548, 230.649, 316.894, 490.309]
+  net_interest_expense: [37.517, 44.263, 23.257, 47.633, 114.323]
+  maintenance_capex: [31.865, 36.56, 38.482, 46.56, 75.562]
+  distribution_per_cbfi: [0.1075, 0.1147, 0.13, 0.141, 0.15]
+  investment_properties: [3476.131, 3890.657, 4940.685, 9022.232, 9358.847]
+  cash: [16.695, 139.689, 196.692, 111.323, 114.353]
+  total_debt: [1061.048, 924.555, 919.601, 2263.374, 2447.166]
+  equity: [2424.912, 3098.541, 4230.916, 6824.761, 7208.971]
+  minority_equity: [0, 0, 0, 218.054, 4.363]
+  cbfis: [856.419497, 1021.869492, 1155.323953, 1605.627494, 1640.854396]
+notas:
+  gla_m2: ABR total al cierre (miles de m²) = 42,634 / 43,553 / 46,850 / 87,088 / 87,010 mil pie² x 0.0929. 2024-25 incluye Terrafina (activos no estratégicos)
+  occupancy: 'ocupación al cierre del total de propiedades (2024-25: ponderada operativo + no estratégico)'
+  noi: utilidad bruta (ingreso neto operativo)
+  ebitda: FFO + interés neto
+  distribution_per_cbfi: distribución en efectivo del año (US$/CBFI, "actuales" de la guía); excluye distribuciones en CBFIs
+  investment_properties: propiedades + otras propiedades de inversión + disponibles para la venta
+  total_debt: porción circulante + largo plazo (balance)
+  equity: capital atribuible a los tenedores de CBFIs
+  minority_equity: Terrafina (consolidada desde ago-2024; 99.82% al cierre de 2025)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [88.507, 89.737, 122.289, 151.986, 158.144, 159.698, 161.799, 165.555, 178.261, 176.962, 176.43]
+  noi: [76.297, 76.574, 103.351, 127.532, 142.614, 137.322, 141.531, 139.18, 157.264, 151.881, 145.333]
+  ebitda: [64.775, 64.311, 79.338, 102.203, 125.543, 120.581, 119.226, 124.857, 132.326, 133.899, 127.978]
+  ffo: [59.342, 63.976, 63.432, 76.244, 97.841, 93.882, 90.093, 94.068, 99.561, 102.31, 96.875]
+  affo: [49.428, 55.662, 50.768, 60.555, 87.222, 75.577, 76.596, 60.927, 78.63, 85.098, 75.368]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1158956_1721_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1271963_1721_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1339632_1721_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1364516_1721_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1392221_1721_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1392348_1721_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1415686_1721_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1443664_1721_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1459159_1721_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1482488_1721_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1502600_1721_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1535923_1721_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1553281_1721_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1576528_1721_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1576528_1721_1.pdf):'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1596886_1721_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1596886_1721_1.pdf):'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1597247_1622_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1597256_1622_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1600478_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/prospect/FIBRAPL-prosp3-04062014-065738-1.pdf
+- https://www.bmv.com.mx/es/emisoras/eventosrelevantes/FIBRAPL-31366-CGEN_CAPIT

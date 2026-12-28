@@ -1,0 +1,79 @@
+# Grupo Traxión, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: TRAXION
+nombre: Grupo Traxión, S.A.B. de C.V.
+serie: A
+simbolo: TRAXIONA.MX
+sector: industriales
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 34
+    difiere: 5
+    sin_dato: 46
+    renglones_que_difieren:
+      capex: [2022, 2023, 2024, 2025]
+      cash: [2022]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [17086.5, 20325.0, 24806.6, 29141.7, 33814.1]
+  ebitda: [3403.3, 3599.1, 4549.3, 4969.2, 5351.4]
+  d_and_a: [1503.1, 1914.5, 2238.9, 2512.0, 2869.4]
+  net_interest_expense: [618.3, 940.3, 1450.9, 1510.7, 1826.4]
+  other_income: [0, 0, 0, -4.4, 42.4]
+  tax: [432.1, 238.3, 220.9, 291.6, 176.7]
+  minority_net_income: [0, 0, -2.2, -18.8, -14.1]
+  net_income: [849.8, 506.1, 640.9, 669.1, 535.4]
+  dps: [0, 0, 0, 0, 0]
+  capex: [2217.0, 3940.8, 4314.4, 4166.7, 3260.8]
+  cash: [1335.1, 996.2, 1379.8, 1455.6, 1600.2]
+  total_debt: [7314.9, 10833.0, 11466.5, 13625.9, 16019.5]
+  net_working_capital: [1672.5, 1978.1, 2873.8, 3731.8, 4109.8]
+  net_ppe: [15968.3, 20521.4, 23184.0, 24378.5, 26913.3]
+  minority_equity: [0, 0, -2.2, -21.0, -35.0]
+  equity: [11106.0, 11167.3, 13903.7, 14198.3, 14479.5]
+  shares: [489.8, 476.19, 567.79, 561.92, 558.82]
+notas:
+  ebitda: UO 1,900.2 / 1,684.6 / 2,310.5 / 2,457.1 / 2,482.0 + D&A
+  d_and_a: 'incluye depreciación de derechos de uso (2025: 920.7)'
+  net_interest_expense: costos financieros - ingresos financieros (incl. cambiario)
+  other_income: participación en asociadas y ganancia en adquisición
+  capex: efectivo neto de ventas + altas de derechos de uso
+  total_debt: '2025: deuda 13,965.8 + arrendamientos 2,053.7'
+  shares: en circulación al cierre (netas de tesorería)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [6661.2, 7368.6, 7529.4, 7582.5, 7277.4, 6863.2, 8622.3, 11051.3, 9061.9, 9346.6, 9318.2]
+  utilidad_bruta: [1467.3, 1600.8, 1655.9, 1793.6, 1559.7, 1557.2, 1666.5, 1716.3, 1524.5, 1651.8, 1612.5]
+  ebitda: [1147.1, 1234.0, 1255.5, 1332.6, 1343.0, 1204.0, 1412.4, 1392.0, 1241.8, 1217.5, 1198.8]
+  ebit: [558.2, 600.1, 607.9, 691.0, 689.5, 547.1, 633.2, 612.2, 455.8, 451.1, 439.1]
+  utilidad_neta: [138.7, 218.7, 97.1, 214.6, 166.0, 56.4, 115.3, 197.6, 17.3, 32.9, 14.6]
+fuentes:
+- https://bmv.com.mx/docs-pub/ofertcap/ofertcap_1592836_1.pdf
+- https://bmv.com.mx/docs-pub/prospect/TRAXION-prosp10-03122025-165442-1.10
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1448919_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1476178_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1476179_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1518931_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1534381_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1588736_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1588966_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1589024_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1590397_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1590902_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1593113_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1593121_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1596610_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1599184_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1597527_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1597884_1.pdf
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1186926_2021-04d_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1367194_2024-01_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1597796_2026-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ofertcap/ofertcap_1596608_1.pdf
+- https://www.bmv.com.mx/docs-pub/prospect/TRAXION-prosp1-21102026-105831-1.%20Thunderbird%20-%20Folleto%20OPA%20(Post%20Conclusion)(firmado).pdf

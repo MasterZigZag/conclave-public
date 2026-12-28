@@ -1,0 +1,71 @@
+# Sitios Latinoamérica, S.A.B. de C.V. (LASITE). Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: LASITE
+nombre: Sitios Latinoamérica, S.A.B. de C.V. (LASITE)
+serie: '*'
+simbolo: LASITE.MX
+sector: telecom_medios
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 21
+    difiere: 9
+    sin_dato: 21
+    renglones_que_difieren:
+      d_and_a: [2023, 2024, 2025]
+      total_debt: [2023, 2024, 2025]
+      shares: [2023, 2024, 2025]
+anos: [2023, 2024, 2025]
+anual:
+  revenue: [13243.8, 15248.5, 16444.1]
+  ebitda: [6464.0, 8207.0, 8994.0]
+  d_and_a: [3839.5, 4175.9, 3693.5]
+  net_interest_expense: [4275.5, 4658.7, 4021.1]
+  other_income: [1016.4, -1802.7, 2731.7]
+  tax: [1121.0, 1370.4, 1569.2]
+  minority_net_income: [237.9, 359.7, 213.8]
+  net_income: [-1993.5, -4160.4, 2228.1]
+  dps: [0, 0, 0]
+  capex: [6209.1, 11691.5, 4037.8]
+  cash: [1567.3, 1345.8, 1349.9]
+  total_debt: [53156.3, 56731.4, 52739.3]
+  net_working_capital: [1475.9, 850.2, 1301.1]
+  net_ppe: [71064.3, 86212.0, 78293.0]
+  minority_equity: [415.6, 736.2, 933.7]
+  equity: [789.5, 10168.4, 6158.8]
+  shares: [3181.2, 4181.2, 4181.2]
+notas:
+  revenue: rentas de infraestructura + rentas de piso + otros
+  ebitda: EBITDAaL de la compañía (EBITDA 11,762 / 14,238 / 15,400 - rentas de piso 5,298 / 6,031 / 6,406)
+  d_and_a: 'D&A de torres (sin derechos de uso: 4,015 / 4,382 / 4,804)'
+  net_interest_expense: intereses a cargo 4,568.6 / 4,902.2 / 4,152.5 - intereses ganados 293.1 / 243.5 / 131.4 (sin intereses de arrendamiento)
+  other_income: 'cuadre: UAI (incl. discontinuadas) - (EBITDAaL - D&A - intereses). Incluye cambiaria (+29 / -4,940 / +1,956), ganancia monetaria Argentina (+1,459 / +2,285 / +970), exceso contable IFRS 16 sobre rentas de piso y discontinuadas'
+  net_income: utilidad neta controladora reportada
+  capex: adquisición de propiedad y equipo (flujo de inversión); 2023-24 incluyen compras de torres a AMX Perú y Codetel
+  total_debt: deuda CP + LP (sin arrendamientos)
+  net_working_capital: CxC + CxC partes relacionadas + impuestos por recuperar + anticipados - CxP y pasivos acumulados - impuestos por pagar - CxP partes relacionadas
+  net_ppe: propiedad y equipo neto (revaluado; sin derechos de uso, coherente con la base EBITDAaL)
+  equity: capital contable de la controladora
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [null, null, null, null, 4177.6, 4206.1, 4027.5, 4033.0, 4140.5, 4098.7, 4176.0]
+  utilidad_bruta: [null, null, null, null, null, null, null, null, null, null, null]
+  ebitda: [null, null, null, null, null, null, 2172.1, 2231.0, 2265.8, 2159.9, 2300.3]
+  ebit: [null, null, null, null, null, null, null, null, null, null, null]
+  utilidad_neta: [null, null, null, null, -463.6, 1938.5, 472.8, 280.5, -235.7, 95.2, -549.9]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1554214_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/constrim/constrim_1599933_2026-03_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1597862_2026-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1599931_2026-03_1.zip
+- https://www.bmv.com.mx/docs-pub/indrpfn/indrpfn_1488518_2025-02_1.pdf
+- https://www.bmv.com.mx/docs-pub/indrpfn/indrpfn_1606469_2026-03_1.pdf
+- https://www.bmv.com.mx/docs-pub/indrpfn/indrpfn_1606769_2026-03_1.pdf
+- https://www.bmv.com.mx/es/emisoras/eventosrelevantes/LASITE-36025-CGEN_CAPIT
+- https://www.bmv.com.mx/es/emisoras/informacionmatenimiento/LASITE-36025-CGEN_CAPIT
+- https://www.bmv.com.mx/es/emisoras/perfil/LASITE-36025

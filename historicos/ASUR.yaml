@@ -1,0 +1,78 @@
+# Grupo Aeroportuario del Sureste, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: ASUR
+nombre: Grupo Aeroportuario del Sureste, S.A.B. de C.V.
+serie: B
+simbolo: ASURB.MX
+sector: industriales
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: A2
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 36
+    difiere: 4
+    sin_dato: 45
+    renglones_que_difieren:
+      d_and_a: [2022, 2023]
+      total_debt: [2025]
+      shares: [2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [15638.5, 22621.2, 24519.0, 28484.5, 29887.1]
+  ebitda: [10306.3, 16211.0, 17060.6, 19844.5, 20256.3]
+  d_and_a: [1648.6, 1512.9, 1817.1, 2324.7, 3262.4]
+  net_interest_expense: [531.6, 613.4, 613.8, -2860.8, 2029.6]
+  other_income: [-0.1, 0.0, -9.6, -7.7, -5.4]
+  tax: [1728.5, 3438.8, 3944.1, 6342.5, 4034.2]
+  minority_net_income: [413.8, 659.4, 472.2, 479.0, 435.8]
+  net_income: [5983.7, 9986.5, 10203.7, 13551.4, 10488.9]
+  dps: [8.21, 15.03, 19.93, 20.926, 80.0]
+  capex: [3692.5, 2775.8, 1371.0, 4394.5, 7807.9]
+  cash: [8770.1, 13175.0, 13872.9, 20083.5, 11116.3]
+  total_debt: [13779.5, 15204.8, 12224.7, 13359.5, 27486.6]
+  net_working_capital: [1587.5, 2234.9, 2011.3, 2478.6, 1937.9]
+  net_ppe: [54157.9, 52829.1, 49494.1, 56154.7, 71084.9]
+  minority_equity: [8593.5, 7394.8, 6645.9, 7399.7, 6898.5]
+  equity: [37176.6, 41620.8, 44945.3, 54212.9, 39507.9]
+  shares: [300, 300, 300, 300, 300]
+notas:
+  revenue: '[D] ingresos totales [R] (18,784.7 / 25,313.9 / 25,821.6 / 31,332.8 / 37,237.4) - construcción [R] (3,146.2 / 2,692.7 / 1,302.6 / 2,848.3 / 7,350.3)'
+  d_and_a: '[D] EBITDA - utilidad de operación [R] (8,657.7 / 14,698.1 / 15,243.5 / 17,519.8 / 16,993.9)'
+  net_interest_expense: '[R] resultado integral de financiamiento (incluye cambiaria)'
+  other_income: '[D] participación en asociadas y redondeo (UAI - (utilidad de operación - RIF))'
+  tax: '[R] ISR causado + diferido'
+  net_income: '[R] UN mayoritaria (2023: UPA 34.0124 x 300)'
+  dps: '[D] dividendos pagados [R] (2,463 / 4,509 / 5,979 / 6,277.8 / 24,000) / 300 mn'
+  capex: '[R] inversiones en maquinaria, mobiliario y equipo (incluye concesiones), flujo de efectivo'
+  cash: '[R] (2023 reexpresado en el 4T24)'
+  total_debt: '[D] préstamos CP + bancarios LP + deuda LP [R]; sin arrendamientos'
+  net_working_capital: '[D] cuentas por cobrar - proveedores [R]'
+  net_ppe: '[D] maquinaria + propiedades de inversión + intangibles/concesiones/crédito mercantil [R]'
+  minority_equity: '[R] participación no controladora'
+  equity: '[D] capital contable total [R] - participación no controladora [R]'
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [7178.5, 7094.0, 6882.5, 7329.5, 8173.0, 7431.9, 6953.0, 7329.2, 8291.0, 7407.8, 7829.4]
+  utilidad_bruta: [5948.2, 5729.4, 5495.1, 5948.3, 6715.5, 5913.7, 5444.8, 5632.4, 6412.3, 5558.8, 5724.2]
+  ebitda: [5122.9, 4909.9, 4700.4, 5111.3, 5724.8, 5024.9, 4639.4, 4867.1, 5352.6, 4589.9, 4719.3]
+  ebit: [4579.2, 4342.9, 4097.2, 4500.5, 5099.8, 4414.0, 3694.9, 3785.1, 4687.9, 3890.1, 3889.8]
+  utilidad_neta: [3082.1, 3673.6, 3381.2, 3414.6, 3515.8, 2144.8, 2114.6, 2713.7, 2813.2, 2296.4, 2158.8]
+fuentes:
+- https://www.asur.com.mx/media/Comunicados%20de%20prensa/Asamblea%20de%20Accionistas/2026/ASUR-Airport-Cancun-Mexico-Shareholders-Resolutions-Aug-2026.pdf
+- https://www.asur.com.mx/media/Informes%20Financieros/
+- https://www.asur.com.mx/media/Informes%20Financieros/2022/4/ASUR-Airport-Cancun-Mexico-Earnings-Release-4Q22.pdf
+- https://www.asur.com.mx/media/Informes%20Financieros/2023/4/ASUR-Airport-Cancun-Mexico-Earnings-Release-4Q23.pdf
+- https://www.asur.com.mx/media/Informes%20Financieros/2024/4/ASUR-Airport-Cancun-Mexico-Earnings-Release-4Q24.pdf
+- https://www.asur.com.mx/media/Informes%20Financieros/2025/1/ASUR-Airport-Cancun-Mexico-Earnings-Release-1Q25.pdf
+- https://www.asur.com.mx/media/Informes%20Financieros/2025/2/ASUR-Airport-Cancun-Mexico-Earnings-Release-2Q25.pdf
+- https://www.asur.com.mx/media/Informes%20Financieros/2025/3/ASUR-Airport-Cancun-Mexico-Earnings-Release-3Q25.pdf
+- https://www.asur.com.mx/media/Informes%20Financieros/2025/4/ASUR-Airport-Cancun-Mexico-Earnings-Release-4Q25.pdf.pdf
+- 'https://www.asur.com.mx/media/Informes%20Financieros/2025/4/ASUR-Airport-Cancun-Mexico-Earnings-Release-4Q25.pdf.pdf):'
+- https://www.asur.com.mx/media/Informes%20Financieros/2026/1/ASUR-Airport-Cancun-Mexico-Earnings-Release-1Q26.pdf
+- https://www.asur.com.mx/media/Informes%20Financieros/2026/2/ASUR-Airport-Cancun-Mexico-Earnings-Release-2Q26.pdf
+- https://www.asur.com.mx/media/Informes%20Financieros/2026/3/ASUR-Airport-Cancun-Mexico-Earnings-Release-3Q26.pdf
+- 'https://www.asur.com.mx/media/Informes%20Financieros/2026/3/ASUR-Airport-Cancun-Mexico-Earnings-Release-3Q26.pdf):'
+- https://www.asur.com.mx/media/Informes%20Financieros/2026/ASUR-Aeropuerto-Cancun-Mexico-reporte-anual-BMV-IA-2025.pdf

@@ -1,0 +1,94 @@
+# Alsea, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: ALSEA
+nombre: Alsea, S.A.B. de C.V.
+serie: '*'
+simbolo: ALSEA.MX
+sector: consumo
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 29
+    difiere: 9
+    sin_dato: 44
+    renglones_que_difieren:
+      d_and_a: [2022]
+      tax: [2022]
+      minority_net_income: [2022, 2025]
+      net_income: [2022]
+      capex: [2024, 2025]
+      minority_equity: [2022]
+      equity: [2022]
+  trimestres_no_suman_el_ano:
+    ingresos: [2024]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [53379, 68831, 75192, 79342, 85356]
+  ebitda: [12311, 14050, 15892, 16934, 18082]
+  d_and_a: [8178, 7708, 7936, 8686, 9677]
+  net_interest_expense: [3135, 3814, 3582, 6842, 4613]
+  other_income: [2, 0, 3, -37, 41]
+  tax: [215, 952, 1342, 494, 1426]
+  minority_net_income: [-51, -48, 59, -5, 4]
+  net_income: [835, 1624, 2982, 768, 2232]
+  dps: [0, 0, 0, 1.2, 0.5342]
+  capex: [null, null, null, 8935, 9931]
+  cash: [6893, 6100, 6410, 6468, 5696]
+  total_debt: [55492, 49771, 44537, 50344, 50895]
+  net_working_capital: [-743, -1336, -1591, -1668, -1112]
+  net_ppe: [65349, 62705, 57793, 61265, 60696]
+  minority_equity: [1035, 962, 941, 119, 30]
+  equity: [7639, 7618, 8656, 9278, 8748]
+  shares: [838.6, 820.0, 809.7, 809.1, 794.95]
+notas:
+  revenue: ventas netas NIIF (2021-22 base original, con BK España)
+  ebitda: 'post-IFRS 16 = UO + D&A. Pre-IFRS 16 (reporte): 6,520 / 8,693 / 10,634 / 11,585 / 11,894'
+  d_and_a: 'incluye depreciación de derechos de uso (2023-25: 4,217 / 4,009 / 4,806)'
+  other_income: participación en asociadas
+  net_income: 'controladora (incluye operaciones discontinuadas: 2023 +5, 2024 -112, 2025 -171)'
+  dps: pagado en el año (14-may-2024 1.20; 14-oct-2025 0.5342); 2021-23 sin dividendo
+  total_debt: 'bancaria + bursátil + arrendamientos (2025: 33,990 + 16,905)'
+  net_ppe: equipo de tienda y mejoras + intangibles (incl. crédito mercantil 12,072 en 2025) + derechos de uso
+  equity: capital controladora
+  shares: '2021-24: acciones del reporte trimestral; 2025: en circulación XBRL (emitidas 803.4 - recompradas)'
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [18202.8, 19254.0, 20742.0, 22016.4, 20033.4, 21474.4, 21146.2, 22702.4, 20102.6, 21092.2, 21396.8]
+  utilidad_bruta: [12384.6, 13135.0, 14112.3, 14878.7, 13482.1, 14476.9, 14229.8, 15248.6, 13457.1, 14150.8, 14377.5]
+  ebitda: [3735.2, 3992.1, 4170.8, 5167.6, 3834.5, 4615.2, 4428.2, 5204.5, 3874.4, 4325.5, 4395.9]
+  ebit: [1782.4, 1942.0, 1903.7, 2675.2, 1582.0, 2138.6, 1996.1, 2688.6, 1637.6, 2100.6, 2135.4]
+  utilidad_neta: [404.1, 140.1, 11.9, 215.9, 227.4, 1108.2, 367.0, 529.6, 89.3, 531.5, 544.8]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/acueextr/acueextr_1549677_1.pdf
+- https://www.bmv.com.mx/docs-pub/acueorda/acueorda_1549661_1.pdf
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1549323_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/avisoten/avisoten_1597140_1.pdf
+- https://www.bmv.com.mx/docs-pub/derechos/derechos_1372360_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1167293_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1396937_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1423380_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1456460_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1459231_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1462947_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1506173_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1514496_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1525981_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1536686_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1541990_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1551345_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1552418_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1561048_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1575402_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1587501_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1596498_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1605330_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1606161_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1608760_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_940920_1.pdf
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1596499_2026-03_1.zip
+- https://www.bmv.com.mx/docs-pub/infoanua/infoanua_1549326_2025_1.pdf
+- https://www.bmv.com.mx/en/issuers/standard-xbrl-files

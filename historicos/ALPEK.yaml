@@ -1,0 +1,83 @@
+# Alpek, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: ALPEK
+nombre: Alpek, S.A.B. de C.V.
+serie: A
+simbolo: ALPEKA.MX
+sector: materiales
+tipo: corporativo
+moneda: USD
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 3
+    difiere: 0
+    sin_dato: 61
+  trimestres_no_suman_el_ano:
+    utilidad_neta: [2024]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [7697, 10555, 7759, 7530, 6585]
+  ebitda: [1145, 1455, 514, 646, 418]
+  d_and_a: [null, 230.5, 259.4, 261.2, 267.8]
+  net_interest_expense: [122, 114, 149, 191, 162]
+  other_income: [null, -49.1, -653.1, -223.5, -10.0]
+  tax: [202, 272, 39, -27, 99]
+  minority_net_income: [null, 110, 49.5, 30.3, 29.0]
+  net_income: [null, 679, -636, -33, -150]
+  dps: [null, 0.175, 0.0791, 0.066, 0.0]
+  capex: [null, null, 208.4, 181.0, 208.2]
+  cash: [null, null, 456.6, 325.7, 448.1]
+  total_debt: [null, null, 2186, 2210, 2288]
+  net_working_capital: [null, null, 809.1, 756.7, 692.6]
+  net_ppe: [null, null, 2819.0, 2650.6, 2603.7]
+  minority_equity: [null, null, 268.2, 259.1, 263.5]
+  equity: [null, null, 1698.6, 1393.8, 1272.0]
+  shares: [null, null, 2107, 2107, 2101]
+notas:
+  ebitda: 'EBITDA ajustado reportado (comparable: 969, 1,396, 734, 699, 489)'
+  d_and_a: MXN 4,639 / 4,619 / 4,767 / 5,158 al promedio
+  net_interest_expense: gasto financiero neto sin fluctuación cambiaria
+  net_income: participación controladora de Alpek
+  dps: pagados en el año (MXN 7,443 / 2,966 / 2,537 / 0) / acciones / FX
+  capex: PP&E + intangibles + pagos de arrendamiento
+  shares: promedio ponderado
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [1903.0, 1921.0, 1967.0, 1739.0, 1715.0, 1677.0, 1666.0, 1526.0, 1694.0, 2154.0, 2179.0]
+  utilidad_bruta: [166.4, 158.2, 210.1, 108.3, 134.1, 100.1, 123.4, 57.9, 170.1, 412.6, 304.5]
+  ebitda: [168.0, 170.0, 198.0, 109.0, 131.0, 102.0, 116.0, 70.0, 162.0, 407.0, 303.0]
+  ebit: [101.4, 107.5, 134.9, 40.7, 67.0, 35.2, 47.5, 0.8, 91.8, 339.7, 235.1]
+  utilidad_neta: [8.1, 12.5, 25.6, -79.9, 8.3, -29.3, -43.3, -85.4, -63.6, 238.1, 140.4]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1467024_2024_1.zip
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1572098_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/constrim/constrim_1596829_2026-03_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1414195_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1417107_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1442109_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1451675_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1469150_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1511984_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1514819_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1538576_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1588545_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1607309_1.pdf
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1456903_2025-01_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1480675_2025-02_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1500261_2025-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1572084_2025-04d_1.zip
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1572084_2025-04d_1.zip):'
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1572085_2026-01_1.zip
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1572085_2026-01_1.zip):'
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1575972_2026-02_1.zip
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1575972_2026-02_1.zip):'
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1596828_2026-03_1.zip
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1596828_2026-03_1.zip):'
+- https://www.bmv.com.mx/docs-pub/recompra/recompra_1576908_1.pdf
+- https://www.bmv.com.mx/docs-pub/reescorp/reescorp_1500556_1.pdf
+- https://www.bmv.com.mx/en/issuers/standard-xbrl-files
+- https://www.bmv.com.mx/es/emisoras/eventosrelevantes/ALPEK-5057-CGEN_CAPIT

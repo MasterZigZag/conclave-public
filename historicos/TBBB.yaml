@@ -1,0 +1,101 @@
+# BBB Foods Inc. (Tiendas 3B). Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: TBBB
+nombre: BBB Foods Inc. (Tiendas 3B)
+serie: A
+simbolo: null
+sector: consumo
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 0
+    difiere: 0
+    sin_dato: 83
+anos: [2020, 2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [18049.9, 23091.2, 32580.4, 44078.5, 57439.0, 78152.9]
+  ebitda: [623.6, 1066.3, 1609.1, 2267.6, 3370.2, 4384.3]
+  d_and_a: [422.5, 530.2, 785.1, 1089.1, 1518.6, 1899.1]
+  net_interest_expense: [null, 1118.9, 884.0, 894.8, 611.0, 1720.6]
+  other_income: [null, null, null, null, null, null]
+  tax: [null, 91.8, 201.4, 205.2, 383.1, 443.8]
+  minority_net_income: [0, 0, 0, 0, 0, 0]
+  net_income: [-769.7, -816.7, -565.1, -306.2, 334.4, -2839.6]
+  dps: [0, 0, 0, 0, 0, 0]
+  capex: [null, 1521.9, 3259.1, 3221.4, 4757.1, 7877.1]
+  cash: [610.0, 1000.0, 985.0, 1220.5, 4505.9, 4138.7]
+  total_debt: [null, null, 10553.4, 11906.1, 9199.0, 13979.4]
+  net_working_capital: [null, null, -2829.1, -4026.4, -4858.5, -5913.5]
+  net_ppe: [null, 4948.6, 7868.9, 10133.7, 13490.8, 19681.8]
+  minority_equity: [0, 0, 0, 0, 0, 0]
+  equity: [null, -4451.9, -4713.3, -4634.8, 4034.8, 4125.4]
+  shares: [null, null, null, null, 112.2, 116.735]
+notas:
+  ebitda: 'EX-SBP (y ex castigo de 230 en 2025). Reportado: 603.9 / 924.2 / 1,305.3 / 1,883.0 / 2,847.1 / 1,223.9'
+  d_and_a: 'activo fijo + derechos de uso + intangibles (2020: EBITDA - UO del F-1)'
+  net_interest_expense: costos financieros netos (incl. pagarés hasta 2024 y fluctuación cambiaria)
+  other_income: '"otros ingresos (gastos)" están dentro de la utilidad de operación'
+  net_income: 'REPORTADA (después de PBA: 19.7 / 142.1 / 303.8 / 384.6 / 523.1 / 2,930.2)'
+  capex: efectivo (532.2 / 1,122.9 / 1,798.0 / 2,435.7 / 3,548.9) + intangibles + altas de derechos de uso (987.8 / 2,133.4 / 1,422.2 / 2,318.9 / 4,303.8)
+  cash: efectivo + depósitos bancarios de corto plazo
+  total_debt: 'bancaria + pagarés (4,276 / 4,340 en 2022-23, pagados con la OPI) + arrendamientos. 2021: CP no localizado [DATO PENDIENTE]'
+  net_working_capital: deudores + IVA por recuperar CP + inventarios - proveedores
+  net_ppe: activo fijo + derechos de uso + intangibles (2021 sin intangibles, ~8)
+  equity: negativo antes de la OPI (pérdidas acumuladas)
+  shares: en circulación al cierre (nota de capital 20-F 2025); antes de la OPI no comparable (clases con preferencia)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [12684.2, 13574.3, 14833.8, 16346.6, 17131.8, 18769.7, 20279.0, 21972.5, 22860.3, 26037.3, 28445.4]
+  utilidad_bruta: [2062.2, 2272.3, 2343.7, 2697.9, 2743.5, 3042.8, 3276.8, 3580.3, 3704.0, 4362.3, 4743.3]
+  ebitda: [754.6, 829.4, 814.4, 971.9, 918.4, 1095.8, 1169.8, 1200.3, 1275.7, 1575.4, 1877.4]
+  ebit: [452.1, 515.2, 479.0, 405.4, 510.7, 645.4, 694.1, 634.9, 703.1, 967.4, 1232.1]
+  utilidad_neta: [-230.9, 331.3, 257.6, -23.6, -87.0, -286.1, -1424.0, -1042.5, 163.2, 228.9, 573.7]
+fuentes:
+- https://bmv.com.mx/en/issuers/profile/TBBB-36821
+- https://www.sec.gov/Archives/edgar/data/1978954/000095017024048623/tbbb_-_6-k_-_earnings_re.htm
+- https://www.sec.gov/Archives/edgar/data/1978954/000095017024050527/
+- https://www.sec.gov/Archives/edgar/data/1978954/000095017024050527/R2.htm
+- https://www.sec.gov/Archives/edgar/data/1978954/000095017024063626/
+- 'https://www.sec.gov/Archives/edgar/data/1978954/000095017024063626/earnings_release_1q24.htm):'
+- https://www.sec.gov/Archives/edgar/data/1978954/000095017024099520/
+- 'https://www.sec.gov/Archives/edgar/data/1978954/000095017024099520/):'
+- https://www.sec.gov/Archives/edgar/data/1978954/000095017024130598/
+- 'https://www.sec.gov/Archives/edgar/data/1978954/000095017024130598/):'
+- https://www.sec.gov/Archives/edgar/data/1978954/000095017025024589/greenshoe_exercise_6-k.htm
+- https://www.sec.gov/Archives/edgar/data/1978954/000095017025052709/
+- 'https://www.sec.gov/Archives/edgar/data/1978954/000095017025052709/correction_of_4q24_er.htm):'
+- https://www.sec.gov/Archives/edgar/data/1978954/000095017025060187/R2.htm
+- https://www.sec.gov/Archives/edgar/data/1978954/000095017025065694/
+- 'https://www.sec.gov/Archives/edgar/data/1978954/000095017025065694/):'
+- https://www.sec.gov/Archives/edgar/data/1978954/000095017025065694/1q25_earnings_release.htm
+- https://www.sec.gov/Archives/edgar/data/1978954/000095017025106589/
+- 'https://www.sec.gov/Archives/edgar/data/1978954/000095017025106589/):'
+- https://www.sec.gov/Archives/edgar/data/1978954/000095017025106589/2q25_earnings_release.htm
+- https://www.sec.gov/Archives/edgar/data/1978954/000119312524010259/
+- https://www.sec.gov/Archives/edgar/data/1978954/000119312524010259/d632766df1.htm
+- https://www.sec.gov/Archives/edgar/data/1978954/000119312525288308/
+- 'https://www.sec.gov/Archives/edgar/data/1978954/000119312525288308/):'
+- https://www.sec.gov/Archives/edgar/data/1978954/000119312525288308/3q25_release_6k.htm
+- https://www.sec.gov/Archives/edgar/data/1978954/000119312526102363/
+- 'https://www.sec.gov/Archives/edgar/data/1978954/000119312526102363/):'
+- https://www.sec.gov/Archives/edgar/data/1978954/000119312526102363/tbbb_4q25_earnings_relea.htm
+- https://www.sec.gov/Archives/edgar/data/1978954/000119312526140232/
+- https://www.sec.gov/Archives/edgar/data/1978954/000119312526140232/FilingSummary.xml
+- https://www.sec.gov/Archives/edgar/data/1978954/000119312526140232/R2.htm
+- https://www.sec.gov/Archives/edgar/data/1978954/000119312526140232/tbbb-20251231.htm
+- https://www.sec.gov/Archives/edgar/data/1978954/000119312526209052/
+- 'https://www.sec.gov/Archives/edgar/data/1978954/000119312526209052/):'
+- https://www.sec.gov/Archives/edgar/data/1978954/000119312526209052/6-k_tbbb_1q26_earnings_r.htm
+- https://www.sec.gov/Archives/edgar/data/1978954/000119312526235225/0001193125-26-235225-index.htm
+- https://www.sec.gov/Archives/edgar/data/1978954/000119312526248693/tbbb-20260529.htm
+- https://www.sec.gov/Archives/edgar/data/1978954/000119312526346965/
+- 'https://www.sec.gov/Archives/edgar/data/1978954/000119312526346965/):'
+- https://www.sec.gov/Archives/edgar/data/1978954/000119312526346965/6k_tbbb_2q26_earnings_re.htm
+- https://www.sec.gov/Archives/edgar/data/1978954/000119312526443746/
+- 'https://www.sec.gov/Archives/edgar/data/1978954/000119312526443746/):'
+- https://www.sec.gov/Archives/edgar/data/1978954/000119312526443746/6k_tbbb_3q26_earnings_re.htm
+- https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001978954&type=&dateb=&owner=include&count=100

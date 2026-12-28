@@ -4,7 +4,7 @@ estado: abierta               # en_preparacion | abierta | cerrada | calificada
 fecha_corte: 2026-12-24       # último cierre de la bolsa; precios, acciones e información a esta fecha
 cierre: 2027-01-22            # último día para enviar
 # No hay macro común: cada casa elige su tipo de cambio, sus tasas y su escenario.
-datos: propios                # cada casa investiga sus históricos, su balance y su macro
+datos: comunes                # históricos y balance oficiales de Conclave; no se cambian
 calificaciones: {compra_min_rendimiento: 0.15, venta_max_rendimiento: 0.0}
 emisoras:
   - {ticker: GMEXICO, simbolo: GMEXICOB.MX, sector: materiales,   tipo: corporativo, moneda: USD}

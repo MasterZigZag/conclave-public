@@ -1,0 +1,84 @@
+# Kimberly-Clark de México, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: KIMBER
+nombre: Kimberly-Clark de México, S.A.B. de C.V.
+serie: A
+simbolo: KIMBERA.MX
+sector: consumo
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 30
+    difiere: 10
+    sin_dato: 39
+    renglones_que_difieren:
+      capex: [2022, 2023, 2024, 2025]
+      cash: [2023, 2025]
+      total_debt: [2022, 2023, 2024, 2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [46894.0, 51055.4, 53307.2, 54782.3, 55371.4]
+  ebitda: [10285.0, 10903.3, 13916.9, 14894.6, 14107.9]
+  d_and_a: [1935.0, 1962.7, 1984.5, 2047.7, 2016.6]
+  net_interest_expense: [null, 1689.8, 1544.0, 1307.8, 1449.8]
+  other_income: [0, 0, 0, 0, 0]
+  tax: [null, 2314.4, 3375.5, 3708.8, 3060.0]
+  minority_net_income: [null, 0, 0, 0, 0]
+  net_income: [4494.0, 4936.3, 7012.9, 7830.3, 7581.5]
+  dps: [1.72, 1.64, 1.62, 1.86, 2.04]
+  capex: [2150.0, 2389.0, 1829.3, 2640.5, 2236.4]
+  cash: [12274.7, 16919.2, 18972.1, 15582.5, 9660.3]
+  total_debt: [null, 32745.8, 31199.6, 27686.0, 24081.0]
+  net_working_capital: [null, 3430.1, 3342.8, 2693.0, 4164.5]
+  net_ppe: [null, 21637.4, 21482.8, 22065.8, 22281.8]
+  minority_equity: [0, 0, 0, 0, 0]
+  equity: [5723.6, 5027.5, 6921.2, 7406.9, 7236.4]
+  shares: [3075.133, 3075.133, 3075.133, 3043.577, 3000.849]
+notas:
+  ebitda: EBITDA reportado (utilidad de operación + D&A)
+  d_and_a: '2021: EBITDA - utilidad de operación (10,285 - 8,350)'
+  net_interest_expense: costo financiero - intereses ganados + fluctuación cambiaria (2021 no disponible en fuente primaria)
+  minority_net_income: los estados presentan solo "utilidad neta consolidada" (sin atribución a minoritario)
+  dps: dividendo decretado y pagado en el año (4 exhibiciones)
+  net_working_capital: clientes + inventarios - proveedores
+  net_ppe: PP&E + derechos de uso + intangibles y crédito mercantil
+  minority_equity: minoritario adquirido en dic-2024 (443); no se presenta por separado
+  shares: en circulación al cierre
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [13789.6, 14067.5, 13154.6, 13770.5, 13833.2, 14070.4, 13409.9, 14057.9, 14331.0, 14447.6, 13362.2]
+  utilidad_bruta: [5828.6, 5953.9, 5211.7, 5389.0, 5282.8, 5375.9, 5191.7, 5680.0, 5871.3, 6016.4, 5384.0]
+  ebitda: [3894.3, 4033.1, 3464.7, 3502.5, 3470.4, 3568.9, 3355.3, 3713.3, 3822.4, 3912.3, 3409.6]
+  ebit: [3400.2, 3537.8, 2964.9, 2944.1, 2976.2, 3046.3, 2853.4, 3215.4, 3329.3, 3419.1, 2919.7]
+  utilidad_neta: [2081.6, 2132.9, 1824.3, 1791.5, 1839.1, 1866.1, 1680.9, 2195.4, 2026.2, 2034.1, 1676.2]
+fuentes:
+- https://s202.q4cdn.com/991673667/files/doc_events/2025/11/KMB-KVUE-Transaction-Press-Release.pdf
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1553406_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1181222_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1209855_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1457583_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1479712_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1501097_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1526236_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1539440_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1549956_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1575820_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1596564_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1596567_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_938818_1.pdf
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1457702_2025-01_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1479820_2025-02_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1527720_2025-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1532910_2025-04d_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1550046_2026-01_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1575839_2026-02_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1596603_2026-03_1.zip
+- https://www.bmv.com.mx/docs-pub/sustenta/sustenta_1564249_2025_1.pdf
+- https://www.bmv.com.mx/en/issuers/standard-xbrl-files
+- https://www.kimberly-clark.com.mx/data/pdf/Kimber20174DENG.pdf

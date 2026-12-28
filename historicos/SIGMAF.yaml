@@ -1,0 +1,84 @@
+# Sigma Foods, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: SIGMAF
+nombre: Sigma Foods, S.A.B. de C.V.
+serie: A
+simbolo: SIGMAFA.MX
+sector: consumo
+tipo: corporativo
+moneda: USD
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 2
+    difiere: 1
+    sin_dato: 35
+    renglones_que_difieren:
+      shares: [2023]
+  trimestres_no_suman_el_ano:
+    utilidad_neta: [2024]
+anos: [2023, 2024, 2025]
+anual:
+  revenue: [8635, 8930, 9273]
+  ebitda: [856, 976, 1099]
+  d_and_a: [338, 288, 268]
+  net_interest_expense: [240, 298, 271]
+  other_income: [null, -153, 151]
+  tax: [null, 186, 251]
+  minority_net_income: [null, 63, 14]
+  net_income: [null, -11, 448]
+  dps: [0.02, 0.01, 0.0213]
+  capex: [null, 297, 418]
+  cash: [null, 620, 643]
+  total_debt: [null, 3260, 3583]
+  net_working_capital: [null, 32, 169]
+  net_ppe: [null, 3311, 3757]
+  minority_equity: [null, null, -4]
+  equity: [null, null, 838]
+  shares: [4818.8, 5558.5, 5558.5]
+notas:
+  ebitda: 'Flujo reportado (comparable 2024: 1,021; 2025: 1,001)'
+  d_and_a: 'EBITDA - utilidad de operación (2023: 9,187 MXN / 17.737 = 518)'
+  net_interest_expense: gastos financieros netos sin cambiaria (IA25 y Tabla 3 del 4T25)
+  minority_net_income: incluye el minoritario de Alpek en operaciones discontinuas
+  net_income: participación controladora (incluye discontinuas)
+  dps: decretados y pagados en el año (USD 0.015 + 0.0063 en 2025)
+  capex: '2024: 249 + arrendamientos 48; 2025: 362 + 56'
+  total_debt: obligaciones 3,077 / 3,336 + otros neto 14 / 12 + beneficios a empleados 169 / 235
+  net_working_capital: clientes 434 / 540 + inventarios 928 / 1,127 - proveedores 1,330 / 1,498
+  net_ppe: PP&E 1,804 / 2,052 + intangibles, crédito mercantil y derechos de uso 1,507 / 1,705
+  minority_equity: '2024 incluye el minoritario de Alpek (503): no comparable'
+  equity: '2024 incluye el capital de Alpek (mantenida para distribución): no comparable'
+  shares: 2023 promedio ponderado; 2024-2025 al cierre (aumento de capital de sep-2024)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [2204.0, 2277.0, 2253.0, 2197.0, 2091.0, 2297.0, 2422.0, 2463.0, 2372.0, 2435.0, 2493.0]
+  utilidad_bruta: [716.8, 744.5, 716.1, 633.0, 623.0, 678.0, 718.0, 746.0, 756.0, 790.0, 830.0]
+  ebitda: [254.1, 270.0, 273.7, 177.0, 271.0, 305.0, 245.0, 278.0, 260.0, 296.0, 303.0]
+  ebit: [191.0, 206.5, 210.8, 79.0, 211.0, 234.0, 179.0, 207.0, 192.0, 221.0, 231.0]
+  utilidad_neta: [59.8, 49.1, -3.2, -311.0, 178.0, 18.0, 75.0, 177.0, 69.0, 94.0, 87.0]
+fuentes:
+- https://www.sigmafoods.com/eventos/
+- https://www.sigmafoods.com/informacion-inversionistas/
+- https://www.sigmafoods.com/wp-content/uploads/2025/04/XBRL_ALFA_1Q25.pdf
+- https://www.sigmafoods.com/wp-content/uploads/2025/07/XBRL_ALFA_2Q25.pdf
+- https://www.sigmafoods.com/wp-content/uploads/2025/10/XBRL_ALFA_3Q25.pdf
+- https://www.sigmafoods.com/wp-content/uploads/2025/11/2025oct30-Sigma-Acuerdo_Grupo_Vall_Companys.pdf
+- https://www.sigmafoods.com/wp-content/uploads/2026/02/SigmaFoods4T25Resultados.pdf
+- https://www.sigmafoods.com/wp-content/uploads/2026/02/SigmaFoods_4T25_Presentacion_Resultados.pdf
+- https://www.sigmafoods.com/wp-content/uploads/2026/04/ReportePrevio_SigmaFoods_2025.pdf
+- https://www.sigmafoods.com/wp-content/uploads/2026/04/SigmaFoods1T26Resultados.pdf
+- https://www.sigmafoods.com/wp-content/uploads/2026/04/SigmaFoods_1T26_Presentacion_Resultados.pdf
+- https://www.sigmafoods.com/wp-content/uploads/2026/07/2026Jul21-SigmaFoods-Resultados_2T26.pdf
+- https://www.sigmafoods.com/wp-content/uploads/2026/07/SigmaFoods2Q26Results.pdf
+- https://www.sigmafoods.com/wp-content/uploads/2026/07/SigmaFoods2T26Resultados.pdf
+- https://www.sigmafoods.com/wp-content/uploads/2026/07/SigmaFoods_2T26_Presentacion_Resultados-2.pdf
+- https://www.sigmafoods.com/wp-content/uploads/2026/09/2026Sept25-SigmaFoods-Pago_Dividendo.pdf
+- https://www.sigmafoods.com/wp-content/uploads/2026/10/2026Oct27-SigmaFoods-Resultados_3T26.pdf
+- https://www.sigmafoods.com/wp-content/uploads/2026/10/SigmaFoods3T26Resultados.pdf
+- https://www.sigmafoods.com/wp-content/uploads/2026/10/SigmaFoods_3T26_Presentacion_Resultados.pdf
+- https://www.sigmafoods.com/wp-content/uploads/2026/10/XBRL_SigmaF_3Q26.pdf
+- https://www.sigmafoods.com/wp-content/uploads/2026/11/Sigma-Foods_IA25_ES-3.pdf
+- https://www.sigmafoods.com/wp-json/wp/v2/media?search=vall

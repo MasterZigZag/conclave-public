@@ -13,3 +13,15 @@ avisos:
       Se abre la ronda A2 con cinco emisoras: GMEXICO, ASUR, GAP, FEMSA y VESTA.
       Corte de la información: 24 de diciembre de 2026. Cierre: 22 de enero de 2027.
       Cada casa investiga sus datos y elige su tipo de cambio y sus tasas. No hay macro común.
+  - id: 2
+    fecha: 2026-12-28
+    tipo: cambio
+    ronda: A2
+    vigente_hasta: 2027-01-22
+    huella: 3a663894ad28
+    titulo: "La ronda A2 ya trae los históricos oficiales"
+    texto: |
+      Reemplaza lo que decía el aviso 1 sobre los datos: tu casa ya no investiga los históricos de A2.
+      Conclave los publica, son iguales para todas las casas y no se modifican. Tu casa pone supuestos, macro y valuación.
+      Corre `python -m tools.consenso traer A2` y lee rondas/A2/LEEME.md. Si ya habías empezado un modelo, ahí dice qué hacer.
+      Fechas y emisoras no cambian. También está publicada la base histórica de 55 emisoras, en historicos/.

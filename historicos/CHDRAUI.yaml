@@ -1,0 +1,89 @@
+# Grupo Comercial Chedraui, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: CHDRAUI
+nombre: Grupo Comercial Chedraui, S.A.B. de C.V.
+serie: B
+simbolo: CHDRAUIB.MX
+sector: consumo
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 35
+    difiere: 4
+    sin_dato: 44
+    renglones_que_difieren:
+      d_and_a: [2023]
+      capex: [2023, 2024, 2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [188487, 259326, 263058, 281762, 295314]
+  ebitda: [12792, 19378, 21292, 21573, 22193]
+  d_and_a: [5400, 7681, 7720, 8742, 9632]
+  net_interest_expense: [2497, 3063, 2610, 3125, 3151]
+  other_income: [54, 89, 75, 66, 99]
+  tax: [1469, 2546, 3166, 2982, 2889]
+  minority_net_income: [60, 179, 249, 98, 85]
+  net_income: [3420, 5997, 7622, 6691, 6535]
+  dps: [0.48, 0.5225, 0.9333, 2.2274, 2.2274]
+  capex: [null, null, 9303, 23143, 11829]
+  cash: [9101, 11566, 13696, 13657, 14640]
+  total_debt: [64387, 56633, 47235, 63694, 57275]
+  net_working_capital: [-7233, -6720, -8661, -7386, -7952]
+  net_ppe: [95090, 88313, 84009, 105175, 101418]
+  minority_equity: [117, 293, 495, 711, 697]
+  equity: [32543, 36059, 42340, 48570, 51651]
+  shares: [954.95, 959.71, 959.21, 961.45, 959.75]
+notas:
+  revenue: 'Smart & Final consolida desde el 3T21: 2021 no es año completo'
+  ebitda: 'AJUSTADO: UO + D&A - otros gastos financieros. Reportado: 14,148 / 21,427 / 23,400 / 23,769 / 24,730'
+  d_and_a: 'incluye depreciación de derechos de uso (2025: 3,639 en la nota 13; 3,826 en el cuadro de montos reconocidos)'
+  net_interest_expense: intereses a cargo (incl. arrendamientos) - intereses ganados - utilidad cambiaria neta
+  other_income: participación en asociadas y negocios conjuntos
+  net_income: utilidad neta controladora
+  dps: 'pagado en el año (2021: 457.9 pagados / 954.95 acciones; 2022-25 XBRL y avisos BMV)'
+  capex: 'efectivo (7,488 / 11,454 / 8,549) + altas de derechos de uso (965 / 11,235 / 2,606) + revaluaciones (850 / 454 / 674). 2024 incluye el CEDIS de Rancho Cucamonga (RCDC). 2021-22: altas de derechos de uso no disponibles [DATO PENDIENTE]'
+  total_debt: 'bancaria + arrendamientos (2025: 530 + 7,187 + 2,926 + 46,632)'
+  net_working_capital: cuentas por cobrar + inventarios - proveedores
+  net_ppe: inmuebles y equipo + derechos de uso + propiedades de inversión (2021 a valor razonable)
+  equity: capital controladora (2022 reformulado al 1-ene-2023)
+  shares: en circulación al cierre (emitidas 963.92 - recompradas)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [64841, 67453, 71886, 77582, 74441, 73884, 71768, 75221, 69796, 71035, 70356]
+  utilidad_bruta: [15115, 16198, 16844, 16937, 17436, 17834, 17646, 17420, 16953, 17641, 17673]
+  ebitda: [5186, 5588, 5374, 5424, 5609, 5935, 5537, 5112, 5388, 5778, 5518]
+  ebit: [3337, 3499, 3039, 2955, 3055, 3631, 3154, 2722, 3050, 3388, 3126]
+  utilidad_neta: [1919, 1952, 1455, 1365, 1549, 2009, 1621, 1356, 1560, 1782, 1602]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/acueorda/acueorda_1546789_1.pdf
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1553457_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/derechos/derechos_1510197_1.pdf
+- https://www.bmv.com.mx/docs-pub/derechos/derechos_1515083_1.pdf
+- https://www.bmv.com.mx/docs-pub/derechos/derechos_1546795_1.pdf
+- https://www.bmv.com.mx/docs-pub/derechos/derechos_1546836_1.pdf
+- https://www.bmv.com.mx/docs-pub/derechos/derechos_1605636_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1433922_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1459179_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1522661_1.pdf
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1077150_2020-04_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1165037_2021-04_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1256499_2022-04_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1348478_2023-04_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1441989_2024-04_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1459203_2025-01_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1482420_2025-02_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1500265_2025-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1536300_2025-04_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1541502_2025-04d_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1549874_2026-01_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1575980_2026-02_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1596544_2026-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1598127_2026-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1598177_2026-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1600319_2026-03_1.zip
+- https://www.bmv.com.mx/en/issuers/standard-xbrl-files

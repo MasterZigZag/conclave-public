@@ -1,0 +1,95 @@
+# Nemak, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: NEMAK
+nombre: Nemak, S.A.B. de C.V.
+serie: A
+simbolo: NEMAKA.MX
+sector: industriales
+tipo: corporativo
+moneda: USD
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 23
+    difiere: 12
+    sin_dato: 50
+    renglones_que_difieren:
+      d_and_a: [2022, 2023, 2024, 2025]
+      capex: [2022, 2023, 2024, 2025]
+      total_debt: [2022, 2023, 2024, 2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [3798.3, 4666.9, 4993.4, 4906.7, 4931.4]
+  ebitda: [567.0, 542.0, 578.0, 633.0, 591.0]
+  d_and_a: [337.7, 355.6, 401.4, 487.7, 494.0]
+  net_interest_expense: [108.4, 69.1, 121.5, 130.2, 108.0]
+  other_income: [-21.1, -10.3, -53.9, 40.3, -100.6]
+  tax: [94.5, 56.5, -3.1, 30.3, 4.3]
+  minority_net_income: [0, 0, 0, 0, 0]
+  net_income: [5.3, 50.6, 4.4, 25.0, -115.9]
+  dps: [0.0002, 0, 0, 0.0001, 0]
+  capex: [392.2, 496.4, 581.0, 417.9, 343.6]
+  cash: [281.7, 416.6, 322.6, 342.1, 517.3]
+  total_debt: [1658.3, 1726.9, 1968.5, 1965.2, 2018.3]
+  net_working_capital: [-38.9, -94.9, -92.4, -106.4, -284.8]
+  net_ppe: [3227.9, 3277.7, 3515.7, 3375.3, 3376.4]
+  minority_equity: [0, 0, 0, 0, 0]
+  equity: [1725.4, 1728.0, 1770.6, 1655.8, 1669.3]
+  shares: [3055.3, 3054.8, 3037.8, 2940.9, 2892.9]
+notas:
+  d_and_a: D&A pura 331.0 / 319.5 / 370.0 / 383.6 / 396.1 + deterioros
+  net_interest_expense: gasto por intereses - productos financieros (sin cambiaria)
+  other_income: cambiaria neta (-20.1 / -9.8 / -56.4 / +37.4 / -102.9) + asociadas
+  dps: 2021 USD 0.7 mn y 2024 USD 0.4 mn pagados
+  capex: inversiones reportadas 360 / 468 / 537 / 389 / 306 + altas de arrendamientos 32.2 / 28.4 / 44.0 / 28.9 / 37.6
+  total_debt: '2025: deuda neta 1,402 + caja 517.3 + beneficios a empleados 99.0'
+  net_working_capital: '2025: clientes 614.8 + inventarios 818.8 - proveedores y otras 1,718.4'
+  net_ppe: '2025: PP&E 2,795.3 + derechos de uso 92.3 + crédito mercantil e intangibles 488.8'
+  shares: en circulación al cierre (netas de tesorería)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [1211.0, 1262.0, 1224.0, 1209.7, 1213.0, 1269.0, 1227.0, 1222.4, 1399.0, 1504.0, 1500.5]
+  utilidad_bruta: [141.0, 160.0, 159.0, 120.3, 135.0, 158.0, 120.0, 101.6, 109.0, 178.0, 165.7]
+  ebitda: [145.0, 163.0, 169.0, 156.0, 149.0, 182.0, 143.0, 117.0, 128.0, 171.0, 173.0]
+  ebit: [55.0, 57.0, 73.0, -39.7, 50.0, 77.0, 26.0, -56.0, 18.0, 49.0, 24.6]
+  utilidad_neta: [25.0, 45.0, 5.0, -50.0, -16.0, -24.0, 25.0, -100.9, 21.0, -13.0, -0.3]
+fuentes:
+- https://www.nemak.com/asamblea-accionistas
+- https://www.nemak.com/bondholder-documents
+- https://www.nemak.com/cobertura-analistas
+- https://www.nemak.com/comunicados-prensa
+- https://www.nemak.com/documentos-regulatorios
+- https://www.nemak.com/documents/content/-EPKFX9cTZC6T2KJ5wANogo2017
+- https://www.nemak.com/documents/content/-ZsnSCtUTM6twjCF9CN-lQo2147
+- https://www.nemak.com/documents/content/0Eq9vXzhSoa7odaLzJ8gDgo2020
+- https://www.nemak.com/documents/content/2OikZ8LCQcufB7I-MMv19go2190
+- https://www.nemak.com/documents/content/3T3SiQbuSSa_jXwMJcBxrQo2179
+- https://www.nemak.com/documents/content/53TAoQ5GQleYUfdrZPWajwo2040
+- https://www.nemak.com/documents/content/HzC7A90iSYiRQFg-qjLHSAo2192
+- https://www.nemak.com/documents/content/Q8qxxp5SRwmIaHQa-QyD2wo203e
+- https://www.nemak.com/documents/content/Q_fLpcpATw697syqhEsViwo201f
+- https://www.nemak.com/documents/content/T0pPH3gvT3O2qgaOneUMIgo203f
+- https://www.nemak.com/estructura-accionaria
+- https://www.nemak.com/informacion-anual
+- https://www.nemak.com/informacion-trimestral
+- https://www.nemak.com/media/Investors/2025-4T25-BMV-1.pdf
+- https://www.nemak.com/media/Investors/2026-1T26-en.pdf
+- https://www.nemak.com/media/Investors/2026-2T26-en.pdf
+- https://www.nemak.com/media/Investors/2026-Transcript2T26.pdf
+- https://www.nemak.com/media/Investors/3Q26_PressRelease_ENG.pdf
+- https://www.nemak.com/media/Investors/EEFF%20Internal%20Nemak%20SAB%20and%20Subs%20September%202026.pdf
+- https://www.nemak.com/media/Investors/Nemak%203Q26%20Earnings%20Call%20Presentation.pdf
+- https://www.nemak.com/media/Investors/Nemak%203Q26.pdf
+- https://www.nemak.com/presentaciones
+- https://www.nemak.com/web/content/1747
+- https://www.nemak.com/web/content/1792
+- https://www.nemak.com/web/content/1835
+- https://www.nemak.com/web/content/1863
+- https://www.nemak.com/web/content/1886
+- https://www.nemak.com/web/content/1907
+- https://www.nemak.com/web/content/1928
+- https://www.nemak.com/web/content/2191
+- https://www.nemak.com/web/content/2324
+- https://www.nemak.com/web/content/2353

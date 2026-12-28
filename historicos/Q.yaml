@@ -1,0 +1,72 @@
+# Quálitas Controladora, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: Q
+nombre: Quálitas Controladora, S.A.B. de C.V.
+serie: '*'
+simbolo: Q.MX
+sector: financiero
+tipo: banco
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 20
+    difiere: 4
+    sin_dato: 49
+    renglones_que_difieren:
+      net_interest_income: [2022, 2023, 2024, 2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  loans: [36067.3, 39968.9, 49591.5, 61292.6, 69323.2]
+  deposits: [37850, 42162, 48642, 59301, 65260]
+  total_assets: [71888, 75988, 87688, 108134, 121936]
+  earning_assets: [34767, 34931, 39689, 48582, 53188]
+  equity: [20365.9, 19498.7, 21396.7, 24603.9, 25646.0]
+  net_interest_income: [1926, 1080, 3502, 4335, 4450]
+  fee_income: [36067.3, 39968.9, 49591.5, 61292.6, 69323.2]
+  other_income: [356.6, 342.8, 459.3, 598.5, 660.1]
+  operating_expenses: [1317.4, 1289.4, 1555.9, 2765.5, 4003.0]
+  provisions: [32268.1, 37647.5, 47109.9, 55718.6, 63049.2]
+  tax: [986.5, 245.5, 1095.5, 2622.9, 2286.3]
+  minority_net_income: [3.4, 4.0, 15.5, 29.1, 13.0]
+  net_income: [3774.5, 2205.4, 3776.0, 5090.2, 5082.1]
+  dps: [null, 6.5, 5.0, 8.0, 10.0]
+  shares: [null, 393.9, 395.851, 394.204, 394.386]
+notas:
+  loans: prima de retención devengada
+  deposits: reservas técnicas (2024 reexpresado 59,301)
+  total_assets: activo total
+  earning_assets: activos invertidos o float
+  equity: capital contable controladora (2024 reexpresado)
+  net_interest_income: producto de inversiones reportado
+  fee_income: prima devengada
+  other_income: RIF - PI + análogas; 2021 incluye 9.4 de análogas y diferencias
+  operating_expenses: gastos de operación netos
+  provisions: adquisición + siniestralidad; 2025 incluye 2,406 de IVA (4T25)
+  tax: impuestos a la utilidad
+  minority_net_income: participación no controladora
+  net_income: participación controladora
+  dps: 'dividendo decretado y pagado en el año. 2021: 4.00 solo'
+  shares: en circulación al cierre (400 suscritas - tesorería;)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos_por_intereses: [14292.7, 15068.9, 15321.2, 16609.8, 16832.8, 16665.6, 17802.4, 18022.3, 18800.0, 17391.9, 18199.6]
+  margen_financiero: [937, 983, 1018, 1397, 1349, 1055, 973, 1074, 994, 992, 1126]
+  estimaciones_preventivas: [12733.0, 13431.3, 14261.7, 15292.6, 14206.9, 14709.9, 15363.3, 18769.1, 16673.6, 15560.4, 16017.6]
+  utilidad_neta: [1234.2, 1379.7, 1145.1, 1331.1, 2141.8, 1404.3, 1731.0, -195.1, 1556.2, 1389.4, 1771.3]
+fuentes:
+- https://qinversionistas.qualitas.com.mx/ES/cobertura-de-analistas
+- https://qinversionistas.qualitas.com.mx/ES/composicion-de-accionistas
+- https://qinversionistas.qualitas.com.mx/ES/reportes-trimestrales/2025
+- https://qinversionistas.qualitas.com.mx/storage/informes/2026/trimestral/1T/mx/Script%201Q26.pdf
+- https://qinversionistas.qualitas.com.mx/storage/informes/2026/trimestral/3T/Webcast_3Q26.pdf
+- https://qinversionistas.qualitas.com.mx/storage/informes/2026/trimestral/3T/mx/DatosFinancierosHistoricos%203T26.xlsx
+- https://qinversionistas.qualitas.com.mx/uploads/informes/2024/trimestral/1T/mx/Q-Reporte_de_resultados_1T24.pdf
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1554024_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1456999_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1480038_1.pdf
+- https://www.bmv.com.mx/docs-pub/infinasg/infinasg_1599245_2026-03_1.pdf
+- https://www.bmv.com.mx/docs-pub/recompra/recompra_1609808_1.pdf

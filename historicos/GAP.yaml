@@ -1,0 +1,85 @@
+# Grupo Aeroportuario del Pacífico, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: GAP
+nombre: Grupo Aeroportuario del Pacífico, S.A.B. de C.V.
+serie: B
+simbolo: GAPB.MX
+sector: industriales
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: A2
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 39
+    difiere: 1
+    sin_dato: 45
+    renglones_que_difieren:
+      cash: [2022]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [15646.4, 22534.0, 25432.8, 26781.8, 32525.9]
+  ebitda: [10907.7, 16127.5, 17684.4, 18111.7, 21332.1]
+  d_and_a: [2050.5, 2313.3, 2545.7, 3061.0, 3751.9]
+  net_interest_expense: [1027.9, 1538.5, 2377.0, 2934.9, 3466.3]
+  other_income: [0.0, 0.0, 0.0, 0.0, 0.0]
+  tax: [1785.5, 3090.2, 3072.1, 3240.3, 4113.2]
+  minority_net_income: [46.2, 172.3, 146.7, 263.3, 435.4]
+  net_income: [5997.5, 9013.1, 9542.9, 8612.2, 9565.2]
+  dps: [11.62, 14.4, 14.84, 13.86, 16.84]
+  capex: [4946.8, 8431.1, 10444.3, 7845.0, 12396.9]
+  cash: [13332.9, 12371.5, 10055.2, 13466.0, 10453.2]
+  total_debt: [27860.9, 34345.3, 40567.7, 47989.9, 52997.1]
+  net_working_capital: [-1427.0, -104.0, -306.7, -1123.3, -1515.5]
+  net_ppe: [31512.8, 37557.4, 45895.4, 55677.5, 63881.6]
+  minority_equity: [1140.2, 1189.2, 1162.9, 2275.9, 2365.5]
+  equity: [19288.4, 18638.9, 19781.8, 22345.8, 22470.5]
+  shares: [512.302, 505.277, 505.277, 505.277, 505.277]
+notas:
+  revenue: '[D] aeronáuticos + no aeronáuticos [R] (11,984.0+3,662.4 / 17,336.7+5,197.2 / 19,267.4+6,165.4 / 19,110.1+7,671.8 / 22,821.8+9,704.1)'
+  ebitda: '[R] UAFIDA'
+  net_interest_expense: '[R] resultado financiero neto (incluye cambiaria)'
+  other_income: '[R] participación en asociadas < 0.1 mn'
+  tax: '[R] causado + diferido'
+  minority_net_income: '[R] utilidad neta atribuible a la no controladora (20-F)'
+  net_income: '[R] utilidad neta controladora (20-F; no la utilidad integral)'
+  dps: '[D] distribución pagada [R] / acciones: 2021 reducción de capital 6,014.7 (Ps 3.82 + 7.80); 2022 dividendo 7,313.7; 2023 7,498.3; 2024 reducción de capital 7,003.1; 2025 dividendo 8,508.9 (/ 505.28 mn)'
+  capex: '[R] compras de maquinaria, mejoras a bienes concesionados y anticipos (flujo de efectivo)'
+  total_debt: '[D] préstamos y porción circulante + préstamos LP + certificados bursátiles [R]; sin arrendamientos (< 100 mn)'
+  net_working_capital: '[D] cuentas por cobrar - cuentas por pagar [R]'
+  net_ppe: '[D] anticipos a proveedores + maquinaria + mejoras a bienes concesionados + concesiones + derechos de uso + otros derechos [R]'
+  equity: '[R] capital contable controladora'
+  shares: '[R] acciones en circulación al cierre (netas de recompras)'
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [6656.5, 6283.7, 6731.5, 7110.2, 8393.0, 8205.8, 7905.5, 8021.5, 8773.9, 8604.8, 8947.1]
+  utilidad_bruta: [5584.6, 5069.9, 5296.3, 5592.1, 6935.9, 6649.8, 6380.0, 6076.7, 7222.4, 6688.0, 7012.3]
+  ebitda: [4649.0, 4198.1, 4507.6, 4757.0, 5628.8, 5503.3, 5085.6, 5114.3, 5988.8, 5965.3, 6064.6]
+  ebit: [3986.0, 3510.8, 3720.3, 3833.5, 4696.2, 4578.4, 4150.0, 4155.6, 5055.9, 4985.9, 5047.7]
+  utilidad_neta: [2432.7, 2215.9, 1887.0, 2076.5, 2748.1, 2518.2, 2583.7, 1715.1, 3178.3, 2771.7, 2764.8]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1458578_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1480453_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1500009_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1536005_1.zip
+- 'https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1536005_1.zip):'
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1549656_1.zip
+- 'https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1549656_1.zip):'
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1573976_1.zip
+- 'https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1573976_1.zip):'
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1596277_1.zip
+- 'https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1596277_1.zip):'
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1413192_2024-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1458563_2025-01_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1480446_2025-02_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1535957_2025-04_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1549652_2026-01_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1573962_2026-02_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1596271_2026-03_1.zip
+- https://www.bmv.com.mx/es/emisoras/eventosrelevantes/GAP-6579-CGEN_CAPIT
+- https://www.bmv.com.mx/es/emisoras/informacionfinanciera/GAP-6579-CGEN_CAPIT
+- https://www.sec.gov/Archives/edgar/data/1347557/000095017023012620/pac-20221231.htm
+- https://www.sec.gov/Archives/edgar/data/1347557/000119312526161714/pac-20251231.htm

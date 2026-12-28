@@ -1,0 +1,78 @@
+# América Móvil, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: AMX
+nombre: América Móvil, S.A.B. de C.V.
+serie: B
+simbolo: AMXB.MX
+sector: telecom_medios
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: A1
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 32
+    difiere: 8
+    sin_dato: 44
+    renglones_que_difieren:
+      d_and_a: [2022, 2023, 2024, 2025]
+      total_debt: [2022, 2023, 2024, 2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [830687, 844501, 816013, 869221, 943638]
+  ebitda: [291204, 291617, 277082, 295231, 316826]
+  d_and_a: [130778, 129649, 119947, 131726, 141579]
+  net_interest_expense: [55734, 25887, 36429, 95496, 33554]
+  other_income: [114, -1811, -5372, -5179, 294]
+  tax: [32717, 46044, 34544, 35238, 53870]
+  minority_net_income: [3903, 5347, 4679, 4689, 5298]
+  net_income: [192423, 76159, 76111, 22902, 82819]
+  dps: [0.4, 0.44, 0.46, 0.48, 0.52]
+  capex: [152992, 157854, 156339, 130835, 130817]
+  cash: [156383, 122129, 100353, 83336, 77384]
+  total_debt: [564030, 510589, 500677, 567586, 524907]
+  net_working_capital: [null, 60680, 74192, 99845, 116854]
+  net_ppe: [874423, 786119, 750150, 855521, 826512]
+  minority_equity: [64407, 64025, 54990, 63099, 65602]
+  equity: [389635, 373805, 366713, 369085, 362070]
+  shares: [64689.74, 63325, 62450, 61000, 60263.5]
+notas:
+  net_income: controladora; 2021 incluye venta de Tracfone (operación discontinuada)
+  total_debt: deuda financiera (CP + LP), sin arrendamientos
+  net_working_capital: 'CxC + inventarios - proveedores. 2021 nulo: AMX reclasificó proveedores en 2022 (no comparable)'
+  net_ppe: PP&E neto + intangibles (sin crédito mercantil ni derechos de uso)
+  ebitda: EBITDAaL = EBITDA rep. (323,859 / 329,505 / 319,570 / 344,228 / 372,209) - dep. derechos de uso (25,525 / 28,985 / 31,839 / 32,402 / 39,226) - intereses arrend. (7,129 / 8,903 / 10,649 / 16,595 / 16,157). Diferencias de 1 por redondeo
+  d_and_a: D&A rep. (156,303 / 158,634 / 151,786 / 164,128 / 180,805) - dep. derechos de uso
+  net_interest_expense: CIF rep. (62,863 / 34,790 / 47,078 / 112,091 / 49,711) - intereses arrend.; incluye cambiario y otros financieros
+  other_income: participación en resultados de asociadas
+  dps: dividendo ordinario decretado en el año (pagado en dos exhibiciones)
+  capex: 'estado de flujos dictaminado: compras de PP&E + compras de intangibles. 2021 reexpresado por operaciones discontinuadas (comparativo de los estados 2022)'
+  shares: acciones en circulación al cierre, XBRL dictaminado de la BMV (4D21 a 4D25)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [203298, 205524, 223458, 236940, 232038, 233785, 232919, 244897, 236844, 241071, 250634]
+  utilidad_bruta: [125462, 129555, 138722, 144303, 144517, 145707, 145612, 150165, 148313, 152668, 157657]
+  ebitda: [68838.7, 71240.1, 76880.4, 78271.8, 76856.0, 78694.8, 80170.0, 81104.3, 80129.5, 81912.5, 87969.4]
+  ebit: [36779.9, 41486.4, 43195.2, 42043.5, 40673.7, 43337.1, 46140.0, 45096.2, 46325.5, 47731.1, 52974.3]
+  utilidad_neta: [13494, -1093, 6427, 4074, 18703, 22282, 22700, 19134, 23401, 24332, 24282]
+fuentes:
+- https://s22.q4cdn.com/604986553/files/content_files/3Q26.pdf
+- 'https://s22.q4cdn.com/604986553/files/content_files/3Q26.pdf):'
+- https://s22.q4cdn.com/604986553/files/content_files/3T26.pdf
+- https://s22.q4cdn.com/604986553/files/doc_financials/2021/q4/4Q21.pdf
+- https://s22.q4cdn.com/604986553/files/doc_financials/2022/q4/4Q22.pdf
+- https://s22.q4cdn.com/604986553/files/doc_financials/2023/q4/4Q23.pdf
+- https://s22.q4cdn.com/604986553/files/doc_financials/2024/q1/1Q24.pdf
+- https://s22.q4cdn.com/604986553/files/doc_financials/2024/q4/4Q24.pdf
+- https://s22.q4cdn.com/604986553/files/doc_financials/2025/ar/AS-FILED-AMERICA-MOVIL-SAB-DE-CV-20F-2025.pdf
+- https://s22.q4cdn.com/604986553/files/doc_financials/2025/q1/1Q25.pdf
+- https://s22.q4cdn.com/604986553/files/doc_financials/2025/q2/2Q25.pdf
+- https://s22.q4cdn.com/604986553/files/doc_financials/2025/q3/3Q25.pdf
+- https://s22.q4cdn.com/604986553/files/doc_financials/2025/q4/4Q25.pdf
+- 'https://s22.q4cdn.com/604986553/files/doc_financials/2025/q4/4Q25.pdf):'
+- https://s22.q4cdn.com/604986553/files/doc_financials/2026/q1/1Q26.pdf
+- 'https://s22.q4cdn.com/604986553/files/doc_financials/2026/q1/1Q26.pdf):'
+- https://s22.q4cdn.com/604986553/files/doc_financials/2026/q1/1T26.pdf
+- 'https://s22.q4cdn.com/604986553/files/doc_financials/2026/q2/2Q26.pdf):'
+- https://www.sec.gov/Archives/edgar/data/1129137/000114036125042360/ef20058536_6k.htm

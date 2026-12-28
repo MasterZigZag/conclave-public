@@ -1,0 +1,104 @@
+# Grupo Televisa, S.A.B.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: TLEVISA
+nombre: Grupo Televisa, S.A.B.
+serie: CPO
+simbolo: TLEVISACPO.MX
+sector: telecom_medios
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 23
+    difiere: 17
+    sin_dato: 29
+    renglones_que_difieren:
+      d_and_a: [2022, 2023, 2024, 2025]
+      capex: [2025]
+      cash: [2022, 2023, 2024, 2025]
+      total_debt: [2022, 2023, 2024, 2025]
+      shares: [2022, 2023, 2024, 2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [70047.5, 68615.8, 66222.8, 62260.9, 58878.2]
+  ebitda: [null, 23702.3, 22124.6, 20698.3, 21032.9]
+  d_and_a: [null, 19558.3, 19903.2, 19431.2, 16257.2]
+  net_interest_expense: [null, 8639.5, 4295.7, 4226.3, 3677.3]
+  other_income: [null, -8401.4, -5000.4, -4737.5, -2101.9]
+  tax: [null, -1352.9, 2360.6, 688.6, 7931.5]
+  minority_net_income: [null, 571.6, -384.5, -62.9, 233.2]
+  net_income: [null, 44712.2, -8422.7, -8265.5, -9168.3]
+  dps: [null, 0.35, 0.35, 0.35, 0.35]
+  capex: [null, 19122.6, 16577.7, 10476.3, 13473.6]
+  cash: [null, 54520.5, 35173.0, 48687.9, 42430.4]
+  total_debt: [null, 105240.7, 88535.9, 102955.2, 85994.2]
+  net_working_capital: [null, -6178.3, -3468.3, -4690.9, -7734.1]
+  net_ppe: [null, 109455.0, 104333.4, 89136.4, 85611.6]
+  minority_equity: [null, 15822.0, 15392.1, 9241.6, 9472.7]
+  equity: [null, 128308.0, 119280.4, 102454.1, 93056.1]
+  shares: [null, 2826.8, 2769.0, 2696.2, 2659.1]
+notas:
+  revenue: 2021 = Cable 48,020.9 + Sky 22,026.6 (segmentos, base comparable)
+  ebitda: EBITDA rep. (25,476.2 / 23,878.9 / 22,246.9 / 22,399.2) - dep. derechos de uso (1,157.0 / 1,204.1 / 1,079.7 / 903.3) - intereses arrend. (616.9 / 550.2 / 468.9 / 463.0)
+  d_and_a: D&A rep. (20,715.3 / 21,107.3 / 20,510.9 / 17,160.5) - dep. derechos de uso
+  net_interest_expense: gasto financiero neto rep. (9,256.4 / 4,845.9 / 4,695.2 / 4,140.3) - intereses arrend.; incluye cambiario
+  other_income: participación en asociadas (-7,378.2 / -4,086.6 / -182.6 / -1,088.1) + otros gastos, neto (-1,023.2 / -913.8 / -4,554.9 / -1,013.8)
+  tax: 2025 incluye cancelación de impuestos diferidos por pérdidas de capital vencidas
+  net_income: controladora; 2022 incluye 56,827.8 de operaciones discontinuadas (aportación de Contenido a TelevisaUnivision); 2023 +628.1 y 2024 +56.8
+  dps: 'MXN 0.35 por CPO pagado en 2022-2025; 2026: no se decretó'
+  capex: PP&E (17,315.4 / 14,708.0 / 9,097.4 / 12,186.5) + intangibles (1,807.2 / 1,869.7 / 1,378.9 / 1,287.1). 2022-23 incluyen ~2-6% de Otros Negocios
+  cash: efectivo + inversiones temporales + inversiones en instrumentos financieros no circulantes
+  total_debt: deuda financiera CP + LP (neta de costos), sin arrendamientos
+  net_working_capital: CxC comerciales + inventarios - proveedores y gastos acumulados
+  net_ppe: PP&E + intangibles sin crédito mercantil (sin derechos de uso)
+  minority_equity: '2024: compra del 41.3% de Sky a AT&T (jun-2024)'
+  shares: CPOs equivalentes en circulación (acciones / 117)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [15951.4, 15720.3, 15362.8, 15226.4, 14973.6, 14729.4, 14627.0, 14548.2, 14512.5, 14288.9, 14077.7]
+  utilidad_bruta: [9554.5, 9367.5, 9331.8, 9245.7, 9469.4, 9379.9, 9206.8, 8732.9, 9223.1, 9050.3, 8839.4]
+  ebitda: [5308.1, 5433.2, 5212.7, 4744.3, 5249.4, 5322.0, 5251.4, 5210.0, 5353.5, 5301.3, 5229.9]
+  ebit: [523.8, 499.5, 569.3, -325.4, 990.0, 1123.1, 862.2, 1800.3, 1465.7, 1499.2, 1473.8]
+  utilidad_neta: [951.8, -25.6, 666.5, -9858.2, 319.8, 474.5, -1932.5, -8030.1, 1031.9, -497.4, 882.7]
+fuentes:
+- https://inversionistas.megacable.com.mx/pdf/trimestral/1-reporte-4t25.pdf
+- https://inversionistas.megacable.com.mx/pdf/trimestral/reporte-trimestral-3t26.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1599882_1.pdf
+- https://www.bmv.com.mx/docs-pub/infoanua/infoanua_1554812_2025_1.pdf
+- https://www.sec.gov/Archives/edgar/data/912892/000089534526000143/form6k.htm
+- https://www.sec.gov/Archives/edgar/data/912892/000089534526000217/form6k.htm
+- https://www.sec.gov/Archives/edgar/data/912892/000089534526000269/ff6410494_6k-grupo.htm
+- https://www.sec.gov/Archives/edgar/data/912892/000089534526000306/ff6410494_6k-grupo.htm
+- https://www.sec.gov/Archives/edgar/data/912892/000089534526000342/ff6665480_6kshort-grupo.htm
+- https://www.sec.gov/Archives/edgar/data/912892/000089534526000433/ff6844298_6kshort-grupo.htm
+- https://www.sec.gov/Archives/edgar/data/912892/000089534526000460/ff6932490_6k-grupo.htm
+- https://www.sec.gov/Archives/edgar/data/912892/000089534526000475/ff7010096_6k.htm
+- 'https://www.sec.gov/Archives/edgar/data/912892/000089534526000475/ff7010096_6k.htm):'
+- https://www.sec.gov/Archives/edgar/data/912892/000089534526000479/ff7011455_6klong.htm
+- 'https://www.sec.gov/Archives/edgar/data/912892/000089534526000479/ff7011455_6klong.htm):'
+- https://www.sec.gov/Archives/edgar/data/912892/000110465923053026/tv-20221231x20f.htm
+- https://www.sec.gov/Archives/edgar/data/912892/000110465924055002/tv-20231231x20f.htm
+- https://www.sec.gov/Archives/edgar/data/912892/000110465926052976/tv-20251231x20f.htm
+- https://www.sec.gov/Archives/edgar/data/912892/000110465926052976/tv-20251231x20f_htm.xml
+- https://www.sec.gov/Archives/edgar/data/912892/000110465926052976/tv-20251231xex99d1.htm
+- https://www.sec.gov/Archives/edgar/data/912892/000110465926105596/tm2624944d1_6k.htm
+- https://www.sec.gov/Archives/edgar/data/912892/000141057825001050/tv-20241231x20f.htm
+- https://www.televisair.com/~/media/Files/T/Televisa-IR/240425-gtv-pr-en-1q24.pdf
+- https://www.televisair.com/~/media/Files/T/Televisa-IR/250722-gtv-pr-en-2q25.pdf
+- https://www.televisair.com/~/media/Files/T/Televisa-IR/251023-gtv-pr-en-3q25.pdf
+- https://www.televisair.com/~/media/Files/T/Televisa-IR/260226-gtv-pr-en-4q25.pdf
+- 'https://www.televisair.com/~/media/Files/T/Televisa-IR/260226-gtv-pr-en-4q25.pdf):'
+- https://www.televisair.com/~/media/Files/T/Televisa-IR/260428-gtv-pr-en-1q26.pdf
+- 'https://www.televisair.com/~/media/Files/T/Televisa-IR/260428-gtv-pr-en-1q26.pdf):'
+- https://www.televisair.com/~/media/Files/T/Televisa-IR/260723-gtv-pr-en-2q26.pdf
+- 'https://www.televisair.com/~/media/Files/T/Televisa-IR/260723-gtv-pr-en-2q26.pdf):'
+- https://www.televisair.com/~/media/Files/T/Televisa-IR/261029-gtv-pr-en-3q26.pdf
+- https://www.televisair.com/~/media/Files/T/Televisa-IR/3q26-ppt-vf.pdf
+- https://www.televisair.com/~/media/Files/T/Televisa-IR/8250429-gtv-pr-en-1q25.pdf
+- https://www.televisair.com/~/media/Files/T/Televisa-IR/documents/annual/2024/reporte-anual-2024.pdf
+- https://www.televisair.com/~/media/Files/T/Televisa-IR/documents/annual/2025/reporte-anual-2025.pdf
+- https://www.televisair.com/~/media/Files/T/Televisa-IR/letter-shareholders-televisa-ar-2025-eng.pdf
+- https://www.televisair.com/~/media/Files/T/Televisa-IR/trending-schedule-3q26.xlsx

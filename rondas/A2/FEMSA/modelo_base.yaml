@@ -1,11 +1,11 @@
-# FEMSA - MODELO BASE DE LA RONDA A2 (corte 2026-12-24). DATOS PROPIOS: las cifras las investiga y captura tu casa.
-# Millones de MXN, salvo por acción. No cambies `meta` (salvo analyst y last_update), el precio, las fechas ni los años.
-# Todo null se llena: con un dato que tenga fuente en fuentes.md, o con tu juicio explicado.
+# FEMSA - MODELO BASE DE LA RONDA A2 (corte 2026-12-24). HISTÓRICOS OFICIALES de Conclave: no se cambian.
+# Millones de MXN, salvo por acción. No cambies `meta` (salvo analyst y last_update), `historical` ni lo capturado en `market`.
+# Los null de `historical` no están disponibles y se quedan así. Los demás son tu juicio. Fuentes: datos_femsa.md
 #
 # DEFINICIONES COMUNES (obligatorias, para que las casas sean comparables)
 #  * Deuda (`total_debt` y `net_debt`) CON pasivos por arrendamiento (IFRS 16); caja con inversiones de corto plazo.
 #  * Gasto financiero neto = gasto por intereses, incluidos los de arrendamientos, - productos financieros. SIN efecto cambiario,
-#    que va en `other_income` (ganancia positiva, pérdida negativa). Si la emisora los reporta juntos, sepáralos.
+#    que va en `other_income` (ganancia positiva, pérdida negativa).
 #  * Consolidado con el 100% de Coca-Cola FEMSA. Operaciones continuas, última reexpresión publicada.
 #  * EBITDA = 'EBITDA ajustado' de FEMSA, posterior a IFRS 16.
 #  * Capital de trabajo = clientes + inventarios - proveedores. Activo fijo = activo fijo + derechos de uso + intangibles.
@@ -31,11 +31,8 @@ market:
   price_currency: MXN
   price_date: 2026-12-24
   balance_date: 2026-09-30
-  # DATO QUE INVESTIGAS: acciones en circulación al corte, netas de recompras y con fusiones ya efectivas.
-  shares_outstanding: null
-  # DATO QUE INVESTIGAS: deuda neta al 30-sep-2026, más los dividendos y recompras pagados entre esa fecha y el corte,
-  # más o menos otras operaciones de capital ya liquidadas. No sumes el flujo generado después. Muestra el puente en notas.md.
-  net_debt: null
+  shares_outstanding: 3385.66   # millones
+  net_debt: 151155.0   # al corte; puente en datos_femsa.md, sección 4
   # TU JUICIO: a libros o a valor de mercado; explica.
   minority_interest: null
   # TU JUICIO: asociadas y activos que no están en el EBITDA.
@@ -43,26 +40,26 @@ market:
   # TU ESTIMADO: dividendo por acción de los próximos 12 meses, en MXN.
   dividends_ntm_per_share: null
 
-historical:                    # últimos tres años completos; lo que no encuentres de 2021-2022 queda en null
-  source: null                 # documentos de donde salen los datos
+historical:                    # OFICIAL. No se cambia.
+  source: "Conclave, datos_femsa.md"                 # documentos de donde salen los datos
   years: [2021, 2022, 2023, 2024, 2025]
-  revenue: [null, null, null, null, null]   # ingresos
-  ebitda: [null, null, null, null, null]
-  d_and_a: [null, null, null, null, null]   # depreciación y amortización
-  net_interest_expense: [null, null, null, null, null]   # positivo = gasto
-  other_income: [null, null, null, null, null]   # antes de impuestos: efecto cambiario y otros; null solo si no aplica
-  tax: [null, null, null, null, null]   # causado + diferido
-  minority_net_income: [null, null, null, null, null]   # utilidad de la no controladora
-  net_income: [null, null, null, null, null]   # utilidad de la controladora
-  dps: [null, null, null, null, null]   # opcional: dividendo por acción pagado en el año
-  capex: [null, null, null, null, null]   # flujo de inversión del año
-  cash: [null, null, null, null, null]   # al cierre
-  total_debt: [null, null, null, null, null]   # al cierre
-  net_working_capital: [null, null, null, null, null]   # al cierre
-  net_ppe: [null, null, null, null, null]   # al cierre
-  minority_equity: [null, null, null, null, null]   # al cierre, en libros
-  equity: [null, null, null, null, null]   # capital de la controladora al cierre
-  shares: [null, null, null, null, null]   # millones
+  revenue: [505460, 597008, 702692, 781585, 840954]   # ingresos
+  ebitda: [null, 94491, 95864, 115599, 125288]
+  d_and_a: [null, 30621, 36879, 44932, 51317]   # depreciación y amortización
+  net_interest_expense: [15142, 12084, -2693, 8092, 13641]   # positivo = gasto
+  other_income: [null, -5098, -3627, 4166, -7110]   # antes de impuestos: efecto cambiario y otros; null solo si no aplica
+  tax: [13566, 13275, 12971, 25433, 19860]   # causado + diferido
+  minority_net_income: [9183, 10834, 10988, 13501, 13622]   # utilidad de la no controladora
+  net_income: [28495, 23909, 65689, 26735, 19431]   # utilidad de la controladora
+  dps: [2.3001, 3.4, 3.6643, 5.6081, 12.8876]   # opcional: dividendo por acción pagado en el año
+  capex: [19484, 31472, 38120, 47313, 42047]   # flujo de inversión del año
+  cash: [121822, 83490, 191840, 183046, 128022]   # al cierre
+  total_debt: [null, 285058, 232897, 256299, 257557]   # al cierre
+  net_working_capital: [null, 29351, 15567, 13744, 24083]   # al cierre
+  net_ppe: [330279, 408739, 372689, 421807, 434721]   # al cierre
+  minority_equity: [null, 75197, 74509, 83629, 84370]   # al cierre, en libros
+  equity: [null, 262604, 303860, 297502, 244982]   # capital de la controladora al cierre
+  shares: [null, null, 3577.85, 3476.03, 3432.23]   # millones
 
 # TODO TU JUICIO. Escalar o lista con 10 valores (2026E-2035E).
 assumptions:
@@ -86,7 +83,7 @@ assumptions:
 
 valuation:
   # Ke: directo en research/config.yaml (ke_mxn_fijo, nominal en MXN) o CAPM con estos campos.
-  # TASAS Y TIPO DE CAMBIO: los elige tu casa, al corte y con fuente. Escríbelos AQUÍ; no edites research/macro/ antes
+  # TASAS Y TIPO DE CAMBIO: los elige tu casa, al corte y con fuente. Escríbelos AQUÍ; si participas en A1, no edites research/macro/ antes
   # del cierre de A1 (16-ene-2027): cambiaría los precios objetivo que ya enviaste.
   # Con Ke directo, estos tres no mueven el resultado, pero el motor los pide: pon tu referencia.
   risk_free_usd: null

@@ -1,0 +1,73 @@
+# Grupo Herdez, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: HERDEZ
+nombre: Grupo Herdez, S.A.B. de C.V.
+serie: '*'
+simbolo: HERDEZ.MX
+sector: consumo
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 32
+    difiere: 8
+    sin_dato: 44
+    renglones_que_difieren:
+      capex: [2022, 2023, 2024, 2025]
+      cash: [2022, 2023, 2024, 2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [26153, 31646, 36213, 37424.9, 38592.6]
+  ebitda: [3944, 4943, 6214, 6529.3, 6720.2]
+  d_and_a: [937.3, 1112, 1192, 1249.7, 1041.0]
+  net_interest_expense: [715, 819, 736, 741, 704]
+  other_income: [815, 518, 780, 347, 836]
+  tax: [1028, 1265, 1740, 1537.5, 1769.0]
+  minority_net_income: [1353, 1489, 2005, 1987.6, 2256.0]
+  net_income: [726, 777, 1320, 1359.9, 1786.4]
+  dps: [1.2, null, 1.2, 1.5, 2.5]
+  capex: [983.3, 734, 550, 1016.6, 1353.5]
+  cash: [2216.1, 2406, 1986, 3286.8, 2446.0]
+  total_debt: [10937, 11306, 10477, 10504.0, 10365.7]
+  net_working_capital: [5211.4, 4167, 3681, 3255.0, 4890.4]
+  net_ppe: [13273, 13986, 14189, 14490.1, 11180.0]
+  minority_equity: [10541, 10350, 9604, 10247.0, 10403.4]
+  equity: [6882, 6797, 7092, 7892.8, 4227.0]
+  shares: [350.0, 335.057, 330.0, 321.96, 321.608]
+notas:
+  ebitda: utilidad de operación + D&A (= UAFIDA reportada)
+  net_interest_expense: intereses pagados netos de ganados, sin fluctuación cambiaria
+  total_debt: documentos por pagar / CEBURES + arrendamientos
+  net_ppe: PP&E + derechos de uso + intangibles y crédito mercantil
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [8886, null, null, 9897, null, null, null, 9892, null, null, 4866]
+  utilidad_bruta: [3500, null, null, 3919, null, null, null, 3948, null, null, 1860]
+  ebitda: [1561, null, null, 1769, null, null, null, 1849, null, null, 396]
+  ebit: [1249, null, null, 1468, null, null, null, 1636, null, null, 255]
+  utilidad_neta: [370, null, null, 342, null, null, null, 568, null, null, 467]
+fuentes:
+- https://grupoherdez.com.mx/api/media/
+- https://grupoherdez.com.mx/api/media/1_T24_Grupo_Herdez_PR_vfinal_c24ccee871/1_T24_Grupo_Herdez_PR_vfinal_c24ccee871.pdf
+- https://grupoherdez.com.mx/api/media/2021_Grupo_Herdez_Estados_Financieros_Consolidados_8710c203e6/2021_Grupo_Herdez_Estados_Financieros_Consolidados_8710c203e6.pdf
+- https://grupoherdez.com.mx/api/media/4_Q22_Grupo_Herdez_PR_vf_3511ad0ce5/4_Q22_Grupo_Herdez_PR_vf_3511ad0ce5.pdf
+- https://grupoherdez.com.mx/api/media/4_Q23_Grupo_Herdez_PR_vfff_b50efb697f/4_Q23_Grupo_Herdez_PR_vfff_b50efb697f.pdf
+- https://grupoherdez.com.mx/api/media/4_Q25_Corporate_Presentation_Grupo_Herdez_32d271bcf1/4_Q25_Corporate_Presentation_Grupo_Herdez_32d271bcf1.pdf
+- https://grupoherdez.com.mx/api/media/4_T24_Grupo_Herdez_PR_v6_clean_vf_f1505b04b1/4_T24_Grupo_Herdez_PR_v6_clean_vf_f1505b04b1.pdf
+- https://grupoherdez.com.mx/api/media/4_TD_2025_GH_020426_d11c41fa72/4_TD_2025_GH_020426_d11c41fa72.pdf
+- https://grupoherdez.com.mx/api/media/Estados_Financieros_Dictaminados_2_0d51468eff/Estados_Financieros_Dictaminados_2_0d51468eff.pdf
+- https://grupoherdez.com.mx/api/media/RESULTADOS_CUARTO_TRIMESTRE_Y_ANO_2025_Grupo_Herdez_d99d52e336/RESULTADOS_CUARTO_TRIMESTRE_Y_ANO_2025_Grupo_Herdez_d99d52e336.pdf
+- https://grupoherdez.com.mx/api/media/RESULTADOS_PRIMER_TRIMESTRE_2026_GRUPO_HERDEZ_adcbdf172f/RESULTADOS_PRIMER_TRIMESTRE_2026_GRUPO_HERDEZ_adcbdf172f.pdf
+- https://grupoherdez.com.mx/api/media/RESULTADOS_TERCER_TRIMESTRE_2026_GRUPO_HERDEZ_1_379e044299/RESULTADOS_TERCER_TRIMESTRE_2026_GRUPO_HERDEZ_1_379e044299.pdf
+- https://grupoherdez.com.mx/api/media/Transcript_GH_Conference_Call_4_Q25_6ea41730f4/Transcript_GH_Conference_Call_4_Q25_6ea41730f4.pdf
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1550599_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1552732_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1596980_2026-03_1.zip
+- https://www.bmv.com.mx/es/emisoras/eventosrelevantes/HERDEZ-5461-CGEN_CAPIT
+- https://www.sec.gov/Archives/edgar/data/63754/000006375426000192/mkc-20260228.htm
+- https://www.sec.gov/Archives/edgar/data/63754/000006375426000329/mkc-20260831.htm
+- https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000063754&type=10-Q

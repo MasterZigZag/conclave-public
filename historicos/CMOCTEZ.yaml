@@ -1,0 +1,84 @@
+# Corporación Moctezuma, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: CMOCTEZ
+nombre: Corporación Moctezuma, S.A.B. de C.V.
+serie: '*'
+simbolo: CMOCTEZ.MX
+sector: materiales
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 35
+    difiere: 2
+    sin_dato: 104
+    renglones_que_difieren:
+      d_and_a: [2022]
+      capex: [2022]
+anos: [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [12584.0, 14635.0, 14184.3, 12788.0, 14069.2, 15866.5, 16282.3, 19662.3, 19797.3, 20379.0]
+  ebitda: [null, null, 6568.6, 5410.6, 6481.4, 6752.1, 6384.7, 8936.9, 8766.4, 9191.3]
+  d_and_a: [null, null, 557.5, 604.5, 625.6, 660.1, 624.4, 637.2, 696.4, 778.5]
+  net_interest_expense: [null, null, -101.5, -38.4, -115.7, -121.1, -129.2, -333.0, -1040.3, -178.7]
+  other_income: [null, null, 4.0, 28.1, 10.3, 21.5, 218.6, -11.6, 28.6, 171.1]
+  tax: [null, null, 1764.3, 1474.0, 1761.8, 1698.7, 1721.9, 2455.3, 2617.4, 2501.9]
+  minority_net_income: [null, null, 2.3, 1.7, 0, 0, 0, 0, 0, 0]
+  net_income: [null, null, 4350.1, 3396.9, 4219.9, 4535.8, 4386.0, 6165.8, 6521.4, 6260.6]
+  dps: [null, null, 5.3, 4.7, 4.0, 4.0, 4.0, 4.0, 5.0, 6.0]
+  capex: [null, null, 386.6, 695.8, 483.6, 405.9, 678.1, 1088.5, 1682.4, 1534.2]
+  cash: [null, 3366.6, 2821.7, 2110.6, 3098.8, 4241.4, 5012.9, 7059.6, 7591.6, 7921.8]
+  total_debt: [null, null, 25.6, 133.8, 124.4, 92.3, 125.0, 169.7, 357.5, 363.0]
+  net_working_capital: [null, null, 1661.7, 1359.7, 1320.3, 1156.0, 1103.9, 1223.2, 1762.0, 1689.8]
+  net_ppe: [null, null, 7045.7, 7166.8, 7008.4, 6777.9, 7055.9, 7517.3, 8747.8, 9607.7]
+  minority_equity: [null, 22.7, 21.7, 12.7, 0, 0, 0, 0, 0, 0]
+  equity: [null, 10388.7, 10074.7, 9214.3, 9718.9, 10695.4, 11200.3, 13424.9, 15380.3, 16203.8]
+  shares: [null, null, 880.312, 879.258, 875.901, 873.777, 870.454, 859.792, 855.856, 852.066]
+notas:
+  capex: PP&E + intangibles (flujo)
+  shares: promedio ponderado (UN / UPA)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [4939.0, 5285.4, 4952.0, 4620.8, 4852.4, 5019.5, 5241.3, 5265.8, 5650.3, 6006.5, 6044.8]
+  utilidad_bruta: [3210.0, 3478.0, 3173.7, 2925.8, 3194.7, 3266.7, 3447.9, 3270.2, 3810.9, 3911.4, 4002.1]
+  ebitda: [2263.0, 2396.3, 2153.0, 1954.2, 2306.1, 2296.2, 2443.0, 2146.0, 2748.6, 2663.0, 2769.1]
+  ebit: [2099.9, 2224.3, 1977.9, 1767.9, 2125.2, 2100.4, 2248.8, 1938.5, 2541.4, 2449.3, 2550.2]
+  utilidad_neta: [1650.3, 1804.2, 1654.8, 1412.2, 1649.6, 1450.5, 1639.1, 1521.5, 1893.9, 1780.2, 1952.8]
+fuentes:
+- https://bmv.com.mx/docs-pub/eventemi/eventemi_1439129_1.pdf
+- https://bmv.com.mx/docs-pub/eventemi/eventemi_1530069_1.pdf
+- https://bmv.com.mx/docs-pub/eventemi/eventemi_1550630_1.pdf
+- https://www.bmv.com.mx/docs-pub/acueorda/acueorda_1454467_1.pdf
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1180163_2021_1.zip
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1274031_2022_1.zip
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1368914_2023_1.zip
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1459365_2024_1.zip
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1554567_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/derechos/derechos_1177299_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1387045_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1597618_1.pdf
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1177813_2021-04d_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1367400_2024-01_1.zip
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1367400_2024-01_1.zip):'
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1393810_2024-02_1.zip):'
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1414335_2024-03_1.zip):'
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1455343_2024-04d_1.zip):'
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1458826_2025-01_1.zip):'
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1482329_2025-02_1.zip):'
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1502379_2025-03_1.zip):'
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1548963_2025-04d_1.zip):'
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1551876_2026-01_1.zip):'
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1577332_2026-02_1.zip):'
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1599898_2026-03_1.zip
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1599898_2026-03_1.zip):'
+- https://www.bmv.com.mx/docs-pub/indrpfn/indrpfn_1606702_2026-03_1.pdf
+- https://www.bmv.com.mx/en/issuers/standard-xbrl-files
+- https://www.bmv.com.mx/es/emisoras/estadisticas/CMOCTEZ-5219
+- https://www.bmv.com.mx/es/emisoras/eventosrelevantes/CMOCTEZ-5219-CGEN_CAPIT
+- https://www.bmv.com.mx/es/emisoras/informacioncorporativa/CMOCTEZ-5219-CGEN_CAPIT
+- https://www.bmv.com.mx/es/emisoras/informacionfinanciera/CMOCTEZ-5219-CGEN_CAPIT
+- https://www.bmv.com.mx/es/emisoras/informacionmatenimiento/CMOCTEZ-5219-CGEN_CAPIT
+- https://www.bmv.com.mx/es/emisoras/perfil/CMOCTEZ-5219

@@ -1,0 +1,92 @@
+# Fibra Uno (Fideicomiso F/1401). Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: FUNO
+nombre: Fibra Uno (Fideicomiso F/1401)
+serie: '11'
+simbolo: FUNO11.MX
+sector: fibras
+tipo: fibra
+moneda: MXN
+unidades: millones
+ronda: A1
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 11
+    difiere: 5
+    sin_dato: 58
+    renglones_que_difieren:
+      cash: [2022, 2023, 2024, 2025]
+      total_debt: [2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  gla_m2: [10881.1, 10987.3, 11063.6, 11136.5, 12558.6]
+  occupancy: [0.922, 0.937, 0.95, 0.956, 0.955]
+  total_revenue: [21868.7, 23900.7, 26057.3, 28324.7, 30508.8]
+  noi: [17421.7, 18819.8, 20165.2, 21296.1, 22889.4]
+  ebitda: [16539.6, 17899.6, 19151.3, 20313.5, 21833.2]
+  net_interest_expense: [7285.4, 8294.6, 9721.7, 10802.3, 11847.6]
+  minority_ffo: [254.7, 353.6, 511.4, 306.4, 315.7]
+  maintenance_capex: [null, 967.0, 2586.3, 1492.9, 2025.1]
+  distribution_per_cbfi: [1.7123, 2.7012, 2.2455, 1.9983, 2.4]
+  investment_properties: [286470.3, 300989.6, 312270.9, 327172.6, 373117.0]
+  cash: [6739.5, 6887.1, 2826.6, 4518.6, 13721.8]
+  total_debt: [136026.2, 139439.1, 128555.6, 148657.3, 150862.5]
+  equity: [165630.3, 179927.9, 188037.4, 186345.2, 202423.0]
+  minority_equity: [5309.5, 6223.1, 6725.2, 1433.8, 47084.9]
+  cbfis: [3800.0, 3779.0, 3807.3, 3809.0, 3810.65]
+notas:
+  gla_m2: GLA total al cierre ('000 m²)
+  occupancy: ocupación total al cierre
+  total_revenue: ingresos totales (estado de resultados)
+  noi: NOI reportado (= EBITDA + honorarios del asesor)
+  ebitda: utilidad antes de gastos e ingresos por intereses
+  net_interest_expense: gastos por intereses - ingresos por intereses (excluye 168.9 de liquidación anticipada en 2023, fuera del FFO)
+  minority_ffo: participación no controladora en la conciliación de FFO
+  maintenance_capex: '"inversión en portafolio operativo" (expansiones y mejoras; proxy de capex recurrente). 2021 sin dato comparable'
+  distribution_per_cbfi: tabla de distribuciones históricas (suplemento 3T26)
+  investment_properties: 2025 = 360,758.4 + activo disponible para la venta 12,358.7 (propiedades entregadas como pago de la internalización en 1T26)
+  total_debt: préstamos CP + LP (2025 incluye 1,856.4 de pasivos asociados al activo disponible para la venta)
+  equity: patrimonio de la CONTROLADORA
+  minority_equity: 'participación no controladora (2025: consolidación de Fibra NEXT desde dic-2025)'
+  cbfis: CBFIs en circulación al cierre (mn)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [6823.8, 6812.0, 7160.4, 7528.5, 7604.8, 7505.3, 7525.3, 7873.5, 8007.2, 7921.5, 8397.0]
+  noi: [5186.7, 5119.8, 5412.5, 5577.1, 5649.8, 5578.5, 5581.4, 6079.7, 5925.8, 5902.6, 6374.2]
+  ebitda: [4932.5, 4864.0, 5170.3, 5346.8, 5404.6, 5326.9, 5322.9, 5778.8, 5925.8, 5902.6, 6374.2]
+  ffo: [2230.3, 2185.5, 2279.1, 2509.9, 2384.8, 2344.8, 2391.5, 2548.8, 2580.5, 2559.6, 2788.6]
+  affo: [1843.4, 1798.8, 2086.8, 1982.9, 1893.4, 1988.7, 2093.6, 1669.1, 2387.8, 2432.8, 2522.3]
+fuentes:
+- https://funo.mx/inversionistas/suplementos-informativos
+- https://funo.mx/site_media/uploads/documentos/data-wMHV9i2kKd.pdf
+- https://funo.mx/site_media/uploads/documentos/documento-5NoCv-1785442612.pdf
+- 'https://funo.mx/site_media/uploads/documentos/documento-5NoCv-1785442612.pdf):'
+- https://funo.mx/site_media/uploads/documentos/documento-G8UpJ-1721861380.pdf
+- 'https://funo.mx/site_media/uploads/documentos/documento-G8UpJ-1721861380.pdf):'
+- https://funo.mx/site_media/uploads/documentos/documento-I3tAz-1740599539.pdf
+- https://funo.mx/site_media/uploads/documentos/documento-JkGK6-1784661096.pdf
+- 'https://funo.mx/site_media/uploads/documentos/documento-JkGK6-1784661096.pdf):'
+- https://funo.mx/site_media/uploads/documentos/documento-KCdLV-1690406735.pdf
+- https://funo.mx/site_media/uploads/documentos/documento-Ko5uW-1746036203.pdf
+- https://funo.mx/site_media/uploads/documentos/documento-NH89O-1778186303.pdf
+- 'https://funo.mx/site_media/uploads/documentos/documento-NH89O-1778186303.pdf):'
+- https://funo.mx/site_media/uploads/documentos/documento-UNQZU-1753386310.pdf
+- https://funo.mx/site_media/uploads/documentos/documento-cN4uO-1777498360.pdf
+- https://funo.mx/site_media/uploads/documentos/documento-fyY1K-1708982359.pdf
+- https://funo.mx/site_media/uploads/documentos/documento-jucDA-1713991363.pdf
+- 'https://funo.mx/site_media/uploads/documentos/documento-jucDA-1713991363.pdf):'
+- https://funo.mx/site_media/uploads/documentos/documento-lZsAu-1772137169.pdf
+- https://funo.mx/site_media/uploads/documentos/documento-mSlf5-1682705402.pdf
+- https://funo.mx/site_media/uploads/documentos/documento-nawzx-1761676469.pdf
+- https://funo.mx/site_media/uploads/documentos/documento-r4iIq-1730232387.pdf
+- 'https://funo.mx/site_media/uploads/documentos/documento-r4iIq-1730232387.pdf):'
+- https://funo.mx/site_media/uploads/documentos/documento-uKwld-1794333463.pdf
+- 'https://funo.mx/site_media/uploads/documentos/documento-uKwld-1794333463.pdf):'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1309699_1401_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1537144_1401_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1596886_1721_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1597247_1622_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1597256_1622_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1599236_1401_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1600478_2157_1.pdf

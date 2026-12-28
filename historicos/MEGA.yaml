@@ -1,0 +1,76 @@
+# Megacable Holdings, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: MEGA
+nombre: Megacable Holdings, S.A.B. de C.V.
+serie: CPO
+simbolo: MEGACPO.MX
+sector: telecom_medios
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 32
+    difiere: 8
+    sin_dato: 45
+    renglones_que_difieren:
+      d_and_a: [2022, 2023, 2024, 2025]
+      capex: [2022, 2023, 2024, 2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [24634.2, 27155.7, 29870.5, 32840.5, 35430.1]
+  ebitda: [11898.6, 12461.4, 13009.1, 14069.1, 15611.5]
+  d_and_a: [5140.9, 6072.0, 7055.2, 8262.2, 9321.5]
+  net_interest_expense: [793.2, 1134.0, 1820.5, 2424.6, 1998.2]
+  other_income: [-431.1, 16.2, 151.7, 138.0, 47.4]
+  tax: [1904.0, 1518.4, 1276.0, 1053.9, 1349.6]
+  minority_net_income: [160.8, 168.4, 167.3, 179.6, 196.9]
+  net_income: [3468.6, 3584.8, 2841.8, 2286.7, 2792.6]
+  dps: [2.56, 2.82, 2.96, 3.08, 3.34]
+  capex: [9466.0, 11836.0, 12948.0, 10340.0, 9187.0]
+  cash: [3703.4, 1384.4, 1538.8, 4227.5, 4934.2]
+  total_debt: [8654.7, 14492.1, 21658.4, 26229.7, 26561.3]
+  net_working_capital: [-3296.8, -1115.4, -1623.7, -1637.6, -1767.5]
+  net_ppe: [39525.7, 46886.8, 54421.2, 56985.8, 57692.6]
+  minority_equity: [1460.4, 1487.6, 850.9, 1016.2, 1215.1]
+  equity: [33547.2, 34694.1, 35004.0, 34640.6, 34528.5]
+  shares: [857.48, 857.62, 858.5, 858.5, 858.12]
+notas:
+  ebitda: UAFIDA (12,080.7 / 12,734.4 / 13,255.8 / 14,380.9 / 15,928.3) - dep. derechos de uso (132.6 / 148.0 / 160.9 / 200.7 / 210.5) - intereses IFRS 16 (49.5 / 125.0 / 85.8 / 111.1 / 106.3)
+  d_and_a: D&A (5,273.5 / 6,220.0 / 7,216.1 / 8,462.9 / 9,532.0) - dep. derechos de uso
+  net_interest_expense: resultado integral de financiamiento neto (842.7 / 1,259.0 / 1,906.3 / 2,535.7 / 2,104.5) - intereses IFRS 16; incluye cambiario
+  other_income: otros ingresos (gastos), neto; 2021 incluye deterioros y asociadas
+  net_income: participación controladora (2025 auditada; el comunicado del 4T25 daba 2,839.6)
+  dps: MXN por CPO pagado en el año (asambleas de abril)
+  capex: 'CAPEX reportado: 38.4% / 43.6% / 43.3% / 31.5% / 25.9% de los ingresos'
+  total_debt: 'bancos + CEBURES + arrendamiento financiero BBVA (2024: 1,160.0) + arrendamiento GTAC (747.8 / 757.5 / 788.1 / 1,000.9 / 870.3)'
+  net_working_capital: clientes y anticipos + inventarios - proveedores - acreedores diversos y gastos acumulados
+  net_ppe: propiedades, sistemas y equipo + otros activos (intangibles); sin crédito mercantil (4,366) ni derechos de uso
+  equity: participación controladora
+  shares: CPOs equivalentes en circulación ((1,721.356 mn de acciones A - tesorería) / 2)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [7984.6, 8135.7, 8215.9, 8504.3, 8607.1, 8699.5, 8921.0, 9202.5, 9356.8, 9329.9, 9504.2]
+  utilidad_bruta: [5812.9, 5805.8, 5901.4, 6169.3, 6333.9, 6289.0, 6475.4, 6724.2, 6875.7, 6789.6, 7003.4]
+  ebitda: [3604.8, 3528.3, 3500.8, 3435.2, 3906.7, 3875.8, 3865.8, 3963.2, 4238.7, 4102.8, 4240.7]
+  ebit: [1655.9, 1545.4, 1401.5, 1204.1, 1663.2, 1594.7, 1477.7, 1554.3, 1780.8, 1603.8, 1706.1]
+  utilidad_neta: [801.3, 571.3, 500.3, 413.9, 723.3, 767.7, 627.8, 673.8, 841.1, 852.1, 813.4]
+fuentes:
+- https://bmv.com.mx/es/emisoras/perfil/MEGA-6854
+- https://inversionistas.megacable.com.mx/informacion-financiera-trimestral
+- https://inversionistas.megacable.com.mx/pdf/
+- https://inversionistas.megacable.com.mx/pdf/anual/iai2025_mega_consolidado.pdf
+- https://inversionistas.megacable.com.mx/pdf/trimestral/1-reporte-1t26-v4.pdf
+- https://inversionistas.megacable.com.mx/pdf/trimestral/2t26.pdf
+- https://inversionistas.megacable.com.mx/pdf/trimestral/edo-financiero-2t25.pdf
+- https://inversionistas.megacable.com.mx/pdf/trimestral/edo-financiero-4t25.pdf
+- https://inversionistas.megacable.com.mx/pdf/trimestral/estadofinanciero_1t25.pdf
+- https://inversionistas.megacable.com.mx/pdf/trimestral/ifrstrim.pdf
+- https://inversionistas.megacable.com.mx/pdf/trimestral/ifrsxbrl.pdf
+- 'https://inversionistas.megacable.com.mx/pdf/trimestral/ifrsxbrl.pdf):'
+- https://inversionistas.megacable.com.mx/pdf/trimestral/reporte-trimestral-2t26.pdf
+- 'https://inversionistas.megacable.com.mx/pdf/trimestral/reporte-trimestral-2t26.pdf):'
+- https://inversionistas.megacable.com.mx/pdf/trimestral/reporte-trimestral-3t26.pdf
+- 'https://inversionistas.megacable.com.mx/pdf/trimestral/reporte-trimestral-3t26.pdf):'

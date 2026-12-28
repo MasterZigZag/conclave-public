@@ -1,0 +1,122 @@
+# Genomma Lab Internacional, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: LAB
+nombre: Genomma Lab Internacional, S.A.B. de C.V.
+serie: B
+simbolo: LABB.MX
+sector: consumo
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 20
+    difiere: 12
+    sin_dato: 52
+    renglones_que_difieren:
+      d_and_a: [2022, 2023, 2024, 2025]
+      net_income: [2022, 2023, 2024]
+      capex: [2022, 2023, 2024, 2025]
+      shares: [2022]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [15487.1, 16819.9, 16467.1, 18606.9, 17541.2]
+  ebitda: [2880.38, 3058.32, 3122.31, 3907.01, 3849.78]
+  d_and_a: [163.2, 207.97, 185.23, 347.81, 341.3]
+  net_interest_expense: [378.96, 407.59, 672.98, 781.69, 682.68]
+  other_income: [-116.3, -208.75, -543.51, 113.58, -392.05]
+  tax: [914.01, 867.61, 635.67, 799.98, 819.75]
+  minority_net_income: [0, 0, 0, 0, 0]
+  net_income: [1307.87, 1366.45, 1084.92, 2091.11, 1614.0]
+  dps: [null, 0.763, 0.588, 0.796, 0.8]
+  capex: [630.2, 402.0, 238.4, 270.8, 547.9]
+  cash: [1264.8, 1503.8, 1671.6, 2379.1, 3073.2]
+  total_debt: [5904.3, 6377.7, 6239.2, 6487.6, 7627.4]
+  net_working_capital: [4995.2, 4990.3, 3851.3, 4882.5, 4755.4]
+  net_ppe: [8332.1, 8743.7, 8368.3, 9485.1, 9533.4]
+  minority_equity: [0, 0, 0, 0, 0]
+  equity: [10072.2, 10152.5, 9382.7, 10884.9, 11118.0]
+  shares: [1001.2, 990.2, 957.3, 978.4, 976.2]
+notas:
+  ebitda: 'EBITDA de la empresa - pérdida monetaria (empresa: 3,209.8 / 3,453.1 / 3,386.35 / 4,270.3 / 4,101.06; monetaria -329.42 / -394.78 / -264.04 / -363.29 / -251.28)'
+  net_interest_expense: gastos financieros - ingresos financieros
+  other_income: resultado cambiario (+ asociadas -90.38 en 2021); la posición monetaria pasó al EBITDA ajustado; UAI sin cambio
+  net_income: 'utilidad de operaciones continuas (total con Marzam: 2022 1,389.2; 2023 1,026.3; 2024 1,493.1)'
+  dps: pagado en el año (2021 sin fuente primaria)
+  cash: efectivo + instrumentos financieros (definición de la empresa)
+  total_debt: 'deuda financiera + arrendamientos (2021-22 sin arrendamientos: sin dato)'
+  net_working_capital: clientes + inventarios - proveedores
+  net_ppe: PP&E + activos intangibles (marcas) + derechos de uso
+  shares: promedio ponderado del año (UPA reportada); 3T26 en circulación 973.4
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [4197.3, 4651.5, 5092.5, 4665.6, 4406.3, 4676.4, 4441.4, 4017.0, 4190.6, 4397.0, 4497.6]
+  utilidad_bruta: [2739.7, 2977.7, 3272.0, 2941.7, 2767.3, 2969.4, 2836.2, 2449.2, 2657.6, 2838.6, 2762.1]
+  ebitda: [907.9, 996.0, 1127.2, 876.0, 997.3, 1049.8, 978.1, 824.4, 848.3, 857.1, 841.3]
+  ebit: [829.6, 913.5, 1048.7, 767.5, 910.1, 967.5, 892.2, 738.5, 766.3, 775.7, 760.1]
+  utilidad_neta: [432.1, 631.6, 660.1, 367.3, 498.7, 355.0, 434.1, 319.6, 494.6, 374.5, 514.9]
+fuentes:
+- https://inversionistas.genommalab.com/en/events/
+- https://inversionistas.genommalab.com/eventos-relevantes/
+- https://inversionistas.genommalab.com/eventos/
+- https://inversionistas.genommalab.com/informacion-financiera/
+- https://inversionistas.genommalab.com/wp-content/uploads/
+- https://inversionistas.genommalab.com/wp-content/uploads/2020/04/GENOMMA-LAB-INFORME-DE-RESULTADOS-4T-2020.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2021/02/GENOMMA-LAB-REPORTE-DE-RESULTADOS-Q1-2021-FINAL.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2021/04/GENOMMA-LAB-INFORME-DE-RESULTADOS-4T-2021-Final-3.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2023/02/GENOMMA-LAB-INFORME-DE-RESULTADOS-4T-2022.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2023/04/GENOMMA-LAB-REPORTE-DE-RESULTADOS-Q1-2023.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2023/04/GENOMMA-LAB-REPORTE-DE-RESULTADOS-Q2-2023-FINAL.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2024/02/Argentina-Hyperinflation_Q4_2023_Espanol_FINAL.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2024/02/IAS-29-IAS-21-Primer-Espanol.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2024/04/Financials-Q1-2024-Espanol-vf.xlsx
+- https://inversionistas.genommalab.com/wp-content/uploads/2024/04/Financials-Q4-2024-Espanol_retransmision.xlsx
+- https://inversionistas.genommalab.com/wp-content/uploads/2024/04/Reporte-trimestral-1Q24-ESP-23-abr-2024-VFF-1.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2024/05/LABB-MARZAM-Evento-Relevante-2024-05-03.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2025/04/24Q4-IAS-33-IFRS-5-Marzam-PUBLICADA-ESPANOL-1.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2025/04/Financials-Q1-2025-Espanol.xlsx
+- https://inversionistas.genommalab.com/wp-content/uploads/2025/04/Financials-Q2-2025-Espanol-1.xlsx
+- https://inversionistas.genommalab.com/wp-content/uploads/2025/04/Financials-Q3-2025-Espanol.xlsx
+- https://inversionistas.genommalab.com/wp-content/uploads/2025/04/Financials-Q4-2025-Espanol.xlsx
+- 'https://inversionistas.genommalab.com/wp-content/uploads/2025/04/Reporte-trimestral-4Q25-ESP-25-02-2026_VF.pdf):'
+- https://inversionistas.genommalab.com/wp-content/uploads/2025/04/ReporteAnual_2025-1.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2025/06/2025_06_03_Colocacion-LAB-25-y-LAB-25-2-VF-1.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2025/06/2025_06_11_Prepago-LAB-23.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2025/07/Genomma-Q2-2025-transcript-1.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2025/10/Transcript-Q3-2025-Final-1.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2025/12/ESP_Evento-Relevante-Dividendo_23_dec.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2026/02/Q4-2025-Transcript.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2026/03/ESP_Evento-Relevante-PAID-Dividendo_31_march.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2026/03/Q4-2025-Website-presentation.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2026/03/Reporte-Anual-2024_v2.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2026/04/Earnings-Call-Presentation-Q2-2026-vf-1.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2026/04/Earnings-Call-Presentation-Q3-2026-vf-1.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2026/04/Financials-Q1-2026-Espanol.xlsx
+- https://inversionistas.genommalab.com/wp-content/uploads/2026/04/Financials-Q2-2026-Espanol.xlsx
+- https://inversionistas.genommalab.com/wp-content/uploads/2026/04/Financials-Q3-2026-Espanol_v1.xlsx
+- https://inversionistas.genommalab.com/wp-content/uploads/2026/04/Genomma_1T_2026_Reporte_Trimestral_ESP_VF2.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2026/04/Genomma_2T_2026_Reporte_Trimestral_ESP_Vfinal-1.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2026/04/PROXY-3-Recompra-de-Acciones-PROGRAMA-2026-ESP-v1.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2026/04/PROXY-4-DIVIDENDO-v1-ESP.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2026/04/Reporte-trimestral-3T26-ESP_vf.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2026/04/Website-Earnings-call-Q1-2026-2.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2026/05/Informe-Genomma-Lab-2025_Final-6.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2026/06/ESP_Evento-Relevante-PAID-Dividendo_29june.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2026/07/2026_07_21_Refinanciamiento-Bancomext_ESP.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2026/09/Press-Release_Spanish-17-sep-26_vf.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2026/09/Save-the-date-1.pdf
+- https://inversionistas.genommalab.com/wp-content/uploads/2026/10/ESP_Evento-Relevante-PAID-Dividendo_30Sep.pdf
+- https://inversionistas.genommalab.com/wp-json/wp/v2/media?per_page=20&after=2026-08-01T00:00:00
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1553385_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1576118_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1585594_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1597025_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1598607_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1608923_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1608923_2.pdf
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1597024_2026-03_1.zip
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1597024_2026-03_1.zip):'
+- https://www.bmv.com.mx/es/emisoras/eventosrelevantes/LAB-7032-CGEN
+- https://www.bmv.com.mx/es/emisoras/informacionfinanciera/LAB-7032-CGEN

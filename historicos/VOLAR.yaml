@@ -1,0 +1,89 @@
+# Controladora Vuela Compañía de Aviación, S.A.B. de C.V. (Volaris). Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: VOLAR
+nombre: Controladora Vuela Compañía de Aviación, S.A.B. de C.V. (Volaris)
+serie: A
+simbolo: VOLARA.MX
+sector: industriales
+tipo: corporativo
+moneda: USD
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 19
+    difiere: 13
+    sin_dato: 52
+    renglones_que_difieren:
+      tax: [2023, 2025]
+      net_income: [2023]
+      capex: [2022, 2023, 2024, 2025]
+      cash: [2023, 2025]
+      shares: [2022, 2023, 2024, 2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [2200, 2847, 3259, 3142, 3038]
+  ebitda: [723, 461, 719, 1006, 792]
+  d_and_a: [326, 417, 496, 593, 657]
+  net_interest_expense: [260, 176, 215, 231, 253]
+  other_income: [0, 0, 0, 0, 0]
+  tax: [31, -52, 0, 56, -14]
+  minority_net_income: [0, 0, 0, 0, 0]
+  net_income: [106, -80, 8, 126, -104]
+  dps: [0, 0, 0, 0, 0]
+  capex: [null, 705, 997, 985, 608]
+  cash: [741, 712, 789, 954, 774]
+  total_debt: [2717, 2982, 3559, 3871, 3856]
+  net_working_capital: [-573, -674, -707, -802, -749]
+  net_ppe: [2385, 2673, 3174, 3566, 3517]
+  minority_equity: [0, 0, 0, 0, 0]
+  equity: [313, 235, 243, 365, 263]
+  shares: [1165.98, 1165.98, 1165.98, 1165.98, 1165.98]
+notas:
+  ebitda: EBIT 397 / 44 / 223 / 413 / 135 + D&A
+  d_and_a: D&A + depreciación de derechos de uso
+  net_interest_expense: costo financiero - ingreso financiero - resultado cambiario
+  tax: positivo = gasto
+  capex: cambio en activo fijo (incl. derechos de uso) + D&A
+  total_debt: deuda financiera + arrendamientos
+  net_working_capital: capital de trabajo ampliado
+  shares: capital social sin cambio (248) en 2021-2025
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [768.0, 726.0, 813.0, 835.0, 678.0, 693.0, 784.0, 882.0, 770.0, 859.0, 1038.0]
+  utilidad_bruta: [null, null, null, null, null, null, null, null, null, null, null]
+  ebitda: [238.0, 216.0, 274.0, 279.0, 149.0, 138.0, 235.0, 270.0, 153.0, 76.0, 209.0]
+  ebit: [104.0, 66.0, 126.0, 117.0, -10.0, -22.0, 68.0, 100.0, -21.0, -99.0, 34.0]
+  utilidad_neta: [33.0, 10.0, 37.0, 46.0, -51.0, -63.0, 6.0, 4.0, -71.0, -127.0, -26.0]
+fuentes:
+- https://bmv.com.mx/docs-pub/eventemi/eventemi_1573610_1.pdf
+- https://bmv.com.mx/docs-pub/eventoca/eventoca_1606303_1.pdf
+- https://bmv.com.mx/docs-pub/eventoca/eventoca_1606303_2.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1509723_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1581831_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1588309_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1584623_2.pdf
+- https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1606323_2.pdf
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1599598_2026-03_1.zip
+- https://www.bmv.com.mx/es/emisoras/informacionfinanciera/GVIVA-34292-CGEN_DEUD
+- https://www.sec.gov/Archives/edgar/data/1362468/000136246826000062/a2026q38-kex991.htm
+- https://www.sec.gov/Archives/edgar/data/1520504/
+- https://www.sec.gov/Archives/edgar/data/1520504/000110465921025415/tm216751d1_ex99-64.htm
+- https://www.sec.gov/Archives/edgar/data/1520504/000114420419009418/tv514148_ex99-4.htm
+- https://www.sec.gov/Archives/edgar/data/1520504/000115752318000387/a51761103ex99_83.htm
+- https://www.sec.gov/Archives/edgar/data/1520504/000129281422000649/ex99-93.htm
+- https://www.sec.gov/Archives/edgar/data/1520504/000129281423000540/ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/1520504/000129281424000549/ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/1520504/000129281425004329/ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/1520504/000129281426000491/ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/1520504/000129281426000755/ex99-3.htm
+- https://www.sec.gov/Archives/edgar/data/1520504/000129281426001799/ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/1520504/000129281426002416/ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/1520504/000129281426002559/vlrsform20f_2025.htm
+- https://www.sec.gov/Archives/edgar/data/1520504/000129281426004282/ex99-2.htm
+- https://www.sec.gov/Archives/edgar/data/1520504/000129281426004479/ex99-2.htm
+- https://www.sec.gov/Archives/edgar/data/1520504/000129281426005010/ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/1520504/000129281426005164/ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/1520504/000129281426005452/ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/766421/000076642124000069/ex992-alaskahawaiianprofor.htm

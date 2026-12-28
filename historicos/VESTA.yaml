@@ -1,0 +1,82 @@
+# Corporación Inmobiliaria Vesta, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: VESTA
+nombre: Corporación Inmobiliaria Vesta, S.A.B. de C.V.
+serie: '*'
+simbolo: VESTA.MX
+sector: fibras
+tipo: corporativo
+moneda: USD
+unidades: millones
+ronda: A2
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 28
+    difiere: 4
+    sin_dato: 48
+    renglones_que_difieren:
+      capex: [2022, 2023, 2024, 2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [160.2, 176.7, 212.5, 244.8, 273.6]
+  ebitda: [135.8, 150.4, 174.3, 204.4, 231.1]
+  d_and_a: [1.6, 1.5, 1.6, 1.4, 1.7]
+  net_interest_expense: [50.2, 43.8, 36.9, 29.1, 51.0]
+  other_income: [null, null, null, null, null]
+  tax: [82.1, 48.2, 65.0, 202.8, -7.9]
+  minority_net_income: [0, 0, 0, 0, 0]
+  net_income: [173.9, 243.6, 316.6, 223.3, 241.9]
+  dps: [0.086, 0.0841, 0.0797, 0.0742, 0.0819]
+  capex: [108.4, 269.2, 263.1, 231.1, 336.9]
+  cash: [452.8, 139.1, 501.1, 184.0, 336.9]
+  total_debt: [933.5, 930.5, 915.2, 847.1, 1275.2]
+  net_working_capital: [25.9, 46.5, 52.1, 45.4, 29.6]
+  net_ppe: [2263.2, 2738.5, 3212.2, 3696.8, 4129.4]
+  minority_equity: [0, 0, 0, 0, 0]
+  equity: [1453.6, 1639.8, 2487.0, 2597.3, 2747.8]
+  shares: [684.253, 679.703, 870.109, 857.134, 846.018]
+notas:
+  revenue: 'ingresos totales - ingresos por energía (2021-23: 160.8-0.6, 178.0-1.3, 214.5-1.9)'
+  ebitda: 'Adjusted EBITDA (20-F 2023: 2021-23; 4T25: 2024-25)'
+  net_interest_expense: finance costs 50.3/46.4/46.3/44.3/56.2 - intereses ganados 0.1/2.6/9.4/15.2/5.3
+  tax: ISR total IFRS (causado 50.3/42.0/92.0/31.9/56.1; diferido = resto)
+  net_income: utilidad del periodo (incluye revaluación 164.7/185.5/243.5/270.7/52.1)
+  dps: dividendo decretado (55.8/57.4/60.3/64.7/69.5) / acciones promedio ponderadas (648.4/682.6/757.0/871.4/848.9)
+  capex: compra de propiedades de inversión (flujo de inversión)
+  total_debt: porción circulante + largo plazo (neto de gastos de emisión)
+  net_ppe: propiedades de inversión (avalúo)
+  shares: acciones en circulación al cierre (XBRL NumberOfSharesOutstanding)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [59.7, 61.0, 61.1, 63.3, 64.9, 65.4, 69.9, 73.4, 74.0, 76.0, 77.5]
+  utilidad_bruta: [56.6, 56.8, 56.8, 58.2, 61.4, 60.9, 65.0, 67.9, 69.1, 70.2, 71.5]
+  ebitda: [50.6, 50.4, 51.9, 51.7, 55.3, 55.0, 59.7, 61.1, 62.1, 63.6, 65.2]
+  ebit: [50.3, 50.3, 51.5, 51.2, 54.7, 54.9, 59.2, 60.6, 61.6, 63.1, 64.7]
+  utilidad_neta: [124.9, 109.3, 52.0, -62.6, 14.9, 27.7, 25.0, 174.3, 41.6, 35.5, 32.8]
+fuentes:
+- https://www.sec.gov/Archives/edgar/data/1969373/000095010324002524/dp207069_ex9901.htm
+- https://www.sec.gov/Archives/edgar/data/1969373/000095010324005756/dp210312_ex9901.htm
+- https://www.sec.gov/Archives/edgar/data/1969373/000095010324010783/dp215239_ex9901.htm
+- https://www.sec.gov/Archives/edgar/data/1969373/000095010324015356/dp219774_ex9901.htm
+- https://www.sec.gov/Archives/edgar/data/1969373/000095010326006923/dp245714_ex9901.htm
+- https://www.sec.gov/Archives/edgar/data/1969373/000095010326007231/dp246682_ex9901.htm
+- https://www.sec.gov/Archives/edgar/data/1969373/000095010326013727/dp253156_ex9901.htm
+- https://www.sec.gov/Archives/edgar/data/1969373/000095010326015120/dp254464_6k.htm
+- https://www.sec.gov/Archives/edgar/data/1969373/000095010326017374/dp256662_ex9901.htm
+- https://www.sec.gov/Archives/edgar/data/1969373/000095010326017690/dp257068_ex9901.htm
+- https://www.sec.gov/Archives/edgar/data/1969373/000196937324000005/vtmx-20231231.htm
+- https://www.sec.gov/Archives/edgar/data/1969373/000196937324000005/vtmx-20231231_htm.xml
+- https://www.sec.gov/Archives/edgar/data/1969373/000196937325000004/vesta-exx9914q2024.htm
+- https://www.sec.gov/Archives/edgar/data/1969373/000196937325000014/vesta-exx9911q2025.htm
+- https://www.sec.gov/Archives/edgar/data/1969373/000196937325000020/quarterlyreport2q2025ex-991.htm
+- https://www.sec.gov/Archives/edgar/data/1969373/000196937325000024/quarterlyreport3q2025ex-991.htm
+- https://www.sec.gov/Archives/edgar/data/1969373/000196937326000006/quarterlyreport4q2025ex-991.htm
+- https://www.sec.gov/Archives/edgar/data/1969373/000196937326000010/vtmx-20251231.htm
+- https://www.sec.gov/Archives/edgar/data/1969373/000196937326000010/vtmx-20251231_htm.xml
+- https://www.sec.gov/Archives/edgar/data/1969373/000196937326000013/quarterlyreport1q2026ex-991.htm
+- https://www.sec.gov/Archives/edgar/data/1969373/000196937326000016/quarterlyreport2q2026ex-991.htm
+- https://www.sec.gov/Archives/edgar/data/1969373/000196937326000018/quarterlyreport3q2026ex-991.htm
+- https://www.sec.gov/Archives/edgar/data/1969373/index.json
+- https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1969373&type=6-K&count=100&output=atom
+- https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1969373&type=6-K&output=atom

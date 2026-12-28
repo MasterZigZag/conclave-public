@@ -1,0 +1,66 @@
+# Orbia Advance Corporation, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: ORBIA
+nombre: Orbia Advance Corporation, S.A.B. de C.V.
+serie: '*'
+simbolo: ORBIA.MX
+sector: materiales
+tipo: corporativo
+moneda: USD
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 36
+    difiere: 4
+    sin_dato: 45
+    renglones_que_difieren:
+      capex: [2022, 2023, 2024, 2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [8783, 9648, 8204, 7506, 7619]
+  ebitda: [2047, 1909, 1459, 1097, 1020]
+  d_and_a: [598, 581, 610, 659, 649]
+  net_interest_expense: [232, 255, 296, 324, 340]
+  other_income: [-64, -39, -68, -18, -99]
+  tax: [381, 369, 329, -127, 291]
+  minority_net_income: [115, 98, 91, 78, 98]
+  net_income: [657, 567, 65, 145, -457]
+  dps: [0.1, 0.156, 0.126, 0.084, 0.0]
+  capex: [409, 641, 756, 583, 534]
+  cash: [782, 1546, 1456, 1009, 1040]
+  total_debt: [4346, 5532, 5756, 5478, 5709]
+  net_working_capital: [1841, 2167, 1814, 1725, 1801]
+  net_ppe: [6528, 6633, 6988, 6730, 6683]
+  minority_equity: [668, 655, 604, 547, 510]
+  equity: [2736, 2668, 2614, 2433, 2135]
+  shares: [1992.657, 1918.919, 1911.708, 1909.751, 1911.883]
+notas:
+  net_interest_expense: gasto por intereses - ingreso por intereses
+  net_income: participación controladora
+  dps: dividendos pagados en el año (199, 299, 240, 160, 0) / acciones promedio
+  capex: capex del flujo (311, 549, 658, 477, 405) + arrendamientos (98, 92, 98, 106, 129)
+  total_debt: deuda + arrendamientos + cartas de crédito
+  minority_equity: 'en libros (no incluye el pasivo redimible: 316, 375, 367, 308, 321)'
+  shares: promedio ponderado (Informes Anuales)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [1863.0, 1976.0, 1887.0, 1780.0, 1811.0, 1967.0, 1966.0, 1875.0, 1963.0, 2352.0, 2196.0]
+  utilidad_bruta: [432.0, 502.0, 430.0, 384.0, 394.0, 433.0, 433.0, 366.0, 421.0, 654.0, 500.0]
+  ebitda: [253.0, 333.0, 289.0, 223.0, 198.0, 300.0, 295.0, 226.0, 260.0, 467.0, 332.0]
+  ebit: [106.0, 173.0, 125.0, 35.0, 41.0, 138.0, 130.0, 61.0, 95.0, 304.0, 161.0]
+  utilidad_neta: [-74.0, 195.0, 86.0, -62.0, -54.0, -126.0, -120.0, -158.0, -38.0, 15.0, 38.0]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1367266_2024-01_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1394000_2024-02_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1413782_2024-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1457665_2025-01_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1481108_2025-02_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1500724_2025-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1547820_2025-04d_1.zip
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1552393_2026-01_1.zip):'
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1576025_2026-02_1.zip):'
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1598130_2026-03_1.zip):'
+- https://www.bmv.com.mx/en/issuers/standard-xbrl-files

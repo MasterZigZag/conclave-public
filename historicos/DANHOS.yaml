@@ -1,0 +1,73 @@
+# Fibra Danhos (Fideicomiso F/17416-3). Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: DANHOS
+nombre: Fibra Danhos (Fideicomiso F/17416-3)
+serie: '13'
+simbolo: DANHOS13.MX
+sector: fibras
+tipo: fibra
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 8
+    difiere: 8
+    sin_dato: 59
+    renglones_que_difieren:
+      cash: [2022, 2023, 2024, 2025]
+      total_debt: [2022, 2023, 2024, 2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  gla_m2: [891.1, 984.1, 982.6, 1086.8, 1246.2]
+  occupancy: [0.856, 0.851, 0.863, 0.895, 0.917]
+  total_revenue: [4766.2, 5513.1, 6189.0, 6774.6, 7576.4]
+  noi: [3837.6, 4321.9, 4771.4, 5265.9, 5947.3]
+  ebitda: [3516.6, 4006.1, 4419.4, 4892.3, 5542.5]
+  net_interest_expense: [318.3, 388.4, 528.4, 592.7, 719.6]
+  minority_ffo: [0.0, 0.0, 151.3, 241.8, 341.2]
+  maintenance_capex: [50.0, 106.0, 266.9, 438.8, 666.5]
+  distribution_per_cbfi: [2.0011, 2.4007, 2.1, 1.8, 1.8]
+  investment_properties: [66392.2, 67975.8, 69945.4, 73574.6, 78571.9]
+  cash: [611.9, 291.7, 892.2, 490.7, 491.8]
+  total_debt: [5730.0, 6060.0, 8000.0, 9350.0, 10850.0]
+  equity: [58925.8, 58859.1, 59273.7, 61136.4, 63801.6]
+  minority_equity: [1563.6, 2514.1, 2779.7, 2694.2, 2856.8]
+  cbfis: [1480.452, 1538.527, 1564.697, 1588.318, 1608.825]
+notas:
+  gla_m2: ABR total al cierre ('000 m²; incluye 100% de Tepeyac)
+  occupancy: ocupación total al cierre
+  total_revenue: ingresos totales
+  noi: NOI reportado (incluye CU)
+  ebitda: EBITDA reportado + 70% de la comisión del asesor (643.9, 653.7, 675.1, 696.2, 740.5)
+  net_interest_expense: EBITDA reportado - FFO reportado - minoritario
+  minority_ffo: participación no controladora en la conciliación de FFO
+  maintenance_capex: '"comisiones y capex" (usos de recursos, reporte anual 2025)'
+  distribution_per_cbfi: distribuciones por CBFI del año (suplemento 3T26, tabla histórica)
+  investment_properties: 'propiedades de inversión + inversiones en negocios conjuntos (2025: 77,291.6 + 1,280.4)'
+  equity: patrimonio de la CONTROLADORA
+  minority_equity: participación no controladora
+  cbfis: CBFIs con derechos económicos al cierre (mn)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [1569.5, 1611.7, 1670.4, 1923.1, 1755.9, 1873.6, 1899.6, 2047.3, 1921.7, 2050.5, 2062.9]
+  noi: [1221.5, 1245.1, 1299.6, 1499.7, 1383.0, 1475.0, 1492.2, 1597.1, 1522.6, 1600.1, 1598.8]
+  ebitda: [1137.1, 1152.7, 1211.8, 1390.8, 1288.2, 1372.6, 1396.8, 1484.9, 1427.0, 1494.6, 1499.1]
+  ffo: [959.7, 1018.2, 982.5, 1097.4, 1034.7, 1113.1, 1139.0, 1194.8, 1148.8, 1175.9, 1151.0]
+  affo: [857.9, 914.4, 874.2, 972.4, 879.7, 947.8, 971.8, 1015.8, 1027.7, 1048.6, 1023.9]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1550738_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1457707_17416-3_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1481494_17416-3_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1501164_17416-3_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1535840_17416-3_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1550879_17416-3_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1575698_17416-3_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1596421_f6206_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1597214_17416-3_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1597214_17416-3_1.pdf):'
+- https://www.bmv.com.mx/es/emisoras/eventosrelevantes/DANHOS-31300-CGEN_CAPIT
+- https://www.bmv.com.mx/es/emisoras/informacionfinanciera/DANHOS-31300-CGEN_CAPIT

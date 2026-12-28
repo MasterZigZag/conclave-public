@@ -1,0 +1,84 @@
+# Grupo Financiero Inbursa, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: GFINBUR
+nombre: Grupo Financiero Inbursa, S.A.B. de C.V.
+serie: O
+simbolo: GFINBURO.MX
+sector: financiero
+tipo: banco
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 20
+    difiere: 4
+    sin_dato: 51
+    renglones_que_difieren:
+      net_interest_income: [2022, 2023, 2024, 2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  loans: [253439, 293325, 362112, 493912, 516158]
+  deposits: [251606, 296823, 346619, 417007, 436450]
+  total_assets: [570976, 593156, 691241, 822560, 844028]
+  earning_assets: [508781, 528396, 604094, 709718, 745522]
+  equity: [173956, 195065, 225018, 259368, 279196]
+  net_interest_income: [20441, 28010, 38026, 47295, 49399]
+  fee_income: [5369, 4580, 5597, 6557, 6730]
+  other_income: [11898, 9716, 11812, 9191, 6887]
+  operating_expenses: [11432, 10600, 11751, 13129, 14174]
+  provisions: [1483, 2528, 2342, 4942, 6841]
+  tax: [3867, 4682, 10356, 10508, 10743]
+  minority_net_income: [33, 26, 32, 209, 392]
+  net_income: [20892, 24469, 30953, 34255, 30866]
+  dps: [0, 0, 0, 0, 1.0]
+  shares: [6261, 6132, 6102, 6082, 6049]
+notas:
+  loans: cartera total
+  deposits: captación tradicional
+  total_assets: activo total
+  equity: capital controladora
+  net_interest_income: margen financiero
+  fee_income: comisiones netas
+  operating_expenses: gastos de administración y promoción
+  provisions: estimación preventiva (2023 incluye liberación de 1,950)
+  tax: impuestos a la utilidad
+  minority_net_income: participación no controladora
+  net_income: participación controladora
+  dps: 'dividendo decretado y pagado en el año (2026: 1.10)'
+  shares: acciones en circulación BMV al cierre
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos_por_intereses: [24647.7, 27657.4, 29508.0, 29721.7, 28271.6, 27529.0, 26956.0, 26765.6, 25492.8, 26330.2, 26520.9]
+  margen_financiero: [10421.1, 11809.5, 12098.7, 12965.7, 12506.7, 12121.3, 12148.0, 12623.3, 11533.9, 12406.7, 11820.3]
+  estimaciones_preventivas: [995.5, 956.6, 1357.6, 1632.6, 1394.5, 1900.1, 1790.3, 1756.2, 2546.4, 2661.5, 2385.9]
+  utilidad_neta: [6084.4, 9305.2, 10022.5, 8843.3, 7839.1, 8343.9, 7680.6, 7002.3, 7306.5, 5926.4, 5226.4]
+fuentes:
+- https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/quarterly-results/es/2026/3T26/3T26.pdf
+- https://www.bmv.com.mx/docs-pub/acueextr/acueextr_1587165_1.pdf
+- https://www.bmv.com.mx/docs-pub/acueextr/acueextr_1595955_1.pdf
+- https://www.bmv.com.mx/docs-pub/convextr/convextr_1591947_1.pdf
+- https://www.bmv.com.mx/docs-pub/convextr/convextr_1603146_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1608609_1.zip
+- https://www.bmv.com.mx/docs-pub/infinbnc/bncinfin_1577916_2026-02_2.pdf
+- https://www.bmv.com.mx/docs-pub/infingps/gpsinfin_1597807_2026-03_2.pdf
+- https://www.bmv.com.mx/es/emisoras/informcioncorporativa/GFINBUR-5428-CGEN_CAPIT
+- https://www.inbursa.com/sites/gfi/document/gfi-anual2025.pdf
+- https://www.inbursa.com/sites/gfi/document/gfi-bmv-1t2024.pdf
+- https://www.inbursa.com/sites/gfi/document/gfi-bmv-3t2026.pdf
+- https://www.inbursa.com/sites/gfi/document/gfi-bmv-4t2021.pdf
+- https://www.inbursa.com/sites/gfi/document/gfi-bmv-4t2022.pdf
+- https://www.inbursa.com/sites/gfi/document/gfi-bmv-4t2023.pdf
+- https://www.inbursa.com/sites/gfi/document/gfi-bmv-4t2024.pdf
+- https://www.inbursa.com/sites/gfi/document/gfi-bmv-4t2025.pdf
+- https://www.inbursa.com/sites/gfi/document/inbrep1q25.pdf
+- https://www.inbursa.com/sites/gfi/document/inbrep1q26.pdf
+- https://www.inbursa.com/sites/gfi/document/inbrep2q25.pdf
+- https://www.inbursa.com/sites/gfi/document/inbrep2q26.pdf
+- https://www.inbursa.com/sites/gfi/document/inbrep3q26.pdf
+- https://www.inbursa.com/sites/gfi/document/inbrep4q21.pdf
+- https://www.inbursa.com/sites/gfi/document/inbrep4q22.pdf
+- https://www.inbursa.com/sites/gfi/document/inbrep4q23.pdf
+- https://www.inbursa.com/sites/gfi/document/inbrep4q24.pdf
+- https://www.inbursa.com/sites/gfi/document/inbrep4q25.pdf

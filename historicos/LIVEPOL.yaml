@@ -1,0 +1,91 @@
+# El Puerto de Liverpool, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: LIVEPOL
+nombre: El Puerto de Liverpool, S.A.B. de C.V.
+serie: C-1
+simbolo: LIVEPOLC-1.MX
+sector: consumo
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 33
+    difiere: 7
+    sin_dato: 62
+    renglones_que_difieren:
+      capex: [2022, 2023, 2024, 2025]
+      cash: [2023, 2025]
+      total_debt: [2023]
+anos: [2020, 2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [115472.5, 151021.7, 176033.7, 195991.6, 214847.9, 229136.6]
+  ebitda: [9006.3, 23908.7, 30686.5, 34991.7, 37557.5, 35800.9]
+  d_and_a: [5194.2, 5175.3, 5171.1, 5385.9, 5703.4, 6346.0]
+  net_interest_expense: [2916.9, 3082.2, 2698.0, 3114.0, -183.8, 6162.5]
+  other_income: [-523.8, 737.3, 376.9, 507.7, 86.8, 164.2]
+  tax: [-382.3, 3510.2, 5796.9, 7498.1, 8955.1, 6289.6]
+  minority_net_income: [3.6, 10.1, 12.3, 14.7, 15.4, 17.1]
+  net_income: [750.1, 12868.2, 17384.9, 19486.5, 23154.3, 17150.1]
+  dps: [1.5, 1.5, 1.7, 2.61, 2.95, 2.95]
+  capex: [5836.5, 7603.0, 10535.9, 10636.1, 13876.3, 13258.4]
+  cash: [26195.9, 32494.9, 24516.0, 29807.2, 24728.2, 25265.1]
+  total_debt: [50965.0, 46493.3, 43324.0, 43616.0, 38974.3, 56827.9]
+  net_working_capital: [29935.0, 31883.0, 41255.0, 47366.0, 61140.6, 69406.7]
+  net_ppe: [100371.9, 102398.3, 106949.1, 110443.9, 118178.0, 123991.1]
+  minority_equity: [243.4, 259.5, 271.7, 287.4, 303.6, 313.5]
+  equity: [107576.6, 119628.0, 132182.8, 147212.4, 169410.3, 179056.0]
+  shares: [1342.196, 1342.196, 1342.196, 1342.196, 1342.196, 1337.911]
+notas:
+  ebitda: 'utilidad de operación + D&A (2020: COVID-19)'
+  net_interest_expense: 'intereses netos + cambiaria + derivados. 2024: ganancia de 966 en derivados de negociación; 2025: pérdida en CCS/cambiaria'
+  other_income: participación en asociadas
+  net_income: utilidad neta controladora
+  dps: pagado en el año (dos exhibiciones, mayo y octubre)
+  capex: 'AMPLIADO: efectivo (PP&E incl. propiedades de inversión + intangibles: 4,514 / 5,975 / 7,871 / 8,619 / 11,724 / 10,653) + altas de derechos de uso (1,322 / 1,628 / 2,665 / 2,017 / 2,153 / 2,606)'
+  total_debt: 'otros pasivos financieros (CB y senior notes, sin derivados) + arrendamientos (XBRL 4T; 2025: 10,348.8 + 31,466.7 + 15,012.4)'
+  net_working_capital: cartera neta (portafolio neto de crédito del reporte 4T) + inventarios - proveedores
+  net_ppe: PP&E + propiedades de inversión (costo) + intangibles + crédito mercantil (7,481.6) + derechos de uso
+  shares: 'en circulación al cierre (2025: 1,342.196 emitidas - 4.285 en tesorería)'
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [41220.3, 52237.5, 46055.3, 75334.7, 45527.4, 56424.0, 48061.9, 79123.3, 45417.6, 57290.2, 49114.7]
+  utilidad_bruta: [17307.3, 21234.2, 19240.7, 29366.4, 18255.8, 22133.1, 19536.8, 30481.5, 18929.5, 23552.6, 21044.5]
+  ebitda: [5915.3, 9283.1, 7492.9, 14866.2, 5483.6, 8625.2, 6385.9, 15306.2, 5143.5, 8521.8, 6929.4]
+  ebit: [4557.8, 7871.1, 6044.9, 13380.4, 4008.3, 7107.6, 4828.4, 13510.6, 3609.4, 6937.2, 5318.2]
+  utilidad_neta: [2860.0, 6218.1, 4415.2, 9660.9, 2312.9, 3294.9, 3953.2, 7589.1, 1914.7, 5118.9, 3381.7]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1553328_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/constrim/constrim_1597810_2026-03_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1429011_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1433757_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1434986_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1466128_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1528880_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1529606_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1587919_1.pdf
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1597811_2026-03_1.zip
+- https://www.bmv.com.mx/docs-pub/infoanua/infoanua_1339356_2022_1.pdf
+- https://www.bmv.com.mx/en/issuers/standard-xbrl-files
+- https://www.bmv.com.mx/es/emisoras/perfil/LIVEPOL-5536
+- https://www.elpuertodeliverpool.mx/accion.html
+- https://www.elpuertodeliverpool.mx/docs/comunicados-prensa/
+- 'https://www.elpuertodeliverpool.mx/docs/comunicados-prensa/2024/Comunicado-de-Prensa-Liverpool-3Q24.pdf):'
+- https://www.elpuertodeliverpool.mx/docs/comunicados-prensa/2025/Liverpool_4T25_ResultadosTrimestrales.pdf
+- https://www.elpuertodeliverpool.mx/docs/comunicados-prensa/2026/Liverpool_3T26_ResultadosTrimestrales.pdf
+- https://www.elpuertodeliverpool.mx/docs/eventos-relevantes/2024/Informe-Anual-BMV-2021.pdf
+- https://www.elpuertodeliverpool.mx/docs/informes-anuales/Informe-Anual-BMV-2024.pdf
+- https://www.elpuertodeliverpool.mx/docs/informes-anuales/Reporte-Anual-2017.pdf
+- https://www.elpuertodeliverpool.mx/docs/informes-anuales/Reporte-Anual-2019.pdf
+- https://www.elpuertodeliverpool.mx/docs/informes-trimestrales
+- https://www.elpuertodeliverpool.mx/docs/informes-trimestrales/
+- https://www.elpuertodeliverpool.mx/docs/informes-trimestrales/2016/Financieros-4Q-2016.pdf
+- https://www.elpuertodeliverpool.mx/docs/informes-trimestrales/2021/LIVEPOL_4D_2021_ESPANOL.pdf
+- https://www.elpuertodeliverpool.mx/docs/informes-trimestrales/2024/
+- 'https://www.elpuertodeliverpool.mx/docs/informes-trimestrales/2024/1TXBRL2024-Espanol.pdf):'
+- https://www.elpuertodeliverpool.mx/docs/informes-trimestrales/2025/
+- https://www.elpuertodeliverpool.mx/docs/informes-trimestrales/2026/
+- https://www.elpuertodeliverpool.mx/docs/informes-trimestrales/2026/1TXBRL2026.pdf
+- https://www.elpuertodeliverpool.mx/docs/informes-trimestrales/2026/2TXBRL2026.pdf

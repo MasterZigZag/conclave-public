@@ -1,0 +1,70 @@
+# Grupo Financiero Banorte, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: GFNORTE
+nombre: Grupo Financiero Banorte, S.A.B. de C.V.
+serie: O
+simbolo: GFNORTEO.MX
+sector: financiero
+tipo: banco
+moneda: MXN
+unidades: millones
+ronda: A1
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 19
+    difiere: 5
+    sin_dato: 36
+    renglones_que_difieren:
+      net_income: [2022, 2023, 2024, 2025]
+      shares: [2025]
+anos: [2022, 2023, 2024, 2025]
+anual:
+  loans: [935084, 1048706, 1197726, 1294927]
+  deposits: [897192, 1056417, 1133500, 1242008]
+  total_assets: [2070072, 2274859, 2471209, 2598663]
+  earning_assets: [1878325, 2118661, 2262414, 2378321]
+  equity: [236041, 249353, 249409, 249090]
+  net_interest_income: [116160, 127482, 138316, 146579]
+  fee_income: [15809, 16954, 19787, 20711]
+  other_income: [-14560, -8938, -11194, -6491]
+  operating_expenses: [43538, 48582, 52255, 57779]
+  provisions: [11881, 15942, 18122, 21589]
+  tax: [15963, 17832, 19532, 21772]
+  minority_net_income: [5385, 4712, 4680, 6839]
+  net_income: [40640, 48430, 52321, 52820]
+  dps: [11.89, 13.08, 12.64, 16.98]
+  shares: [2883.5, 2883.5, 2812.2, 2813.2]
+notas:
+  loans: Cartera Total
+  deposits: Depósitos Total
+  earning_assets: Activos Productivos Promedio 4T
+  equity: capital mayoritario
+  net_interest_income: IIN
+  fee_income: comisiones netas
+  operating_expenses: gasto no financiero
+  provisions: provisiones
+  tax: impuestos
+  dps: dividendo por acción decretado en el año
+  minority_net_income: 'no controladora + cupones AT1 (2022: 617 + 4,768; 2023: 724 + 3,988; 2024: 813 + 3,867; 2025: 871 + 5,968)'
+  net_income: 'UN reportada - cupones AT1 (convención 2). 2022: 45,408 - 4,768'
+  shares: acciones en circulación al cierre (convención 4)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos_por_intereses: [95183, 94946, 103688, 110788, 108793, 105500, 97168, 93577, 88573, 90196, 89682]
+  margen_financiero: [34533, 31710, 35741, 36332, 35746, 35453, 36244, 39135, 39477, 37614, 38127]
+  estimaciones_preventivas: [4536, 4493, 4311, 4782, 5086, 4818, 7357, 4329, 6916, 6079, 7674]
+  utilidad_neta: [13262, 13049, 13196, 12814, 13707, 13100, 11562, 14451, 14101, 14202, 14041]
+fuentes:
+- https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/quarterly-results/en/2025/4Q25/Conference_Call_4Q25.pdf
+- https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/quarterly-results/en/2026/2Q26/Conference_Call_2Q26.pdf
+- https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/quarterly-results/es/2023/2T/2T23_.pdf
+- https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/quarterly-results/es/2023/4T/4T23_.pdf
+- https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/quarterly-results/es/2024/1T/1T24.pdf
+- https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/quarterly-results/es/2024/2T/2T24.pdf
+- https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/quarterly-results/es/2024/4T/4T24_.pdf
+- https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/quarterly-results/es/2025/4T25/4T25_.pdf
+- https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/quarterly-results/es/2026/1T26/1T26.pdf
+- https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/quarterly-results/es/2026/2T26/2T26.pdf
+- https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/quarterly-results/es/2026/3T26/3T26.pdf
+- https://www.bmv.com.mx/docs-pub/extempor/extempor_1593764_1.pdf

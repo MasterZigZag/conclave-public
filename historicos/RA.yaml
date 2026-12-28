@@ -1,0 +1,116 @@
+# Regional, S.A.B. de C.V. (Banregio). Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: RA
+nombre: Regional, S.A.B. de C.V. (Banregio)
+serie: A
+simbolo: RA.MX
+sector: financiero
+tipo: banco
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 22
+    difiere: 2
+    sin_dato: 51
+    renglones_que_difieren:
+      net_interest_income: [2025]
+      shares: [2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  loans: [117952, 137811, 155301, 177104, 190842]
+  deposits: [106757, 126480, 150317, 168029, 190547]
+  total_assets: [167537, 219993, 227427, 248010, 277416]
+  earning_assets: [151845, 207781, 211419, 231784, 262660]
+  equity: [24408, 25238, 28298, 32408, 36428]
+  net_interest_income: [7568, 10361, 12386, 14378, 15465]
+  fee_income: [1094, 1506, 1805, 2036, 2292]
+  other_income: [1808, 500, 810, 975, 940]
+  operating_expenses: [4855, 5370, 6139, 6911, 7897]
+  provisions: [853, 444, 1270, 1648, 1756]
+  tax: [1206, 1571, 1918, 2310, 2423]
+  minority_net_income: [0, 0, 0, 0, 0]
+  net_income: [3556, 4982, 5673, 6520, 6619]
+  dps: [5.48, 12.15, 7.6, 7.6, 7.95]
+  shares: [327.93, 327.93, 327.93, 327.93, 327.93]
+notas:
+  loans: cartera total
+  deposits: captación tradicional = vista + plazo
+  total_assets: activo total
+  earning_assets: 2022 = 12,060 + 45,818 + 13,937 + 133,854 + 2,112
+  equity: capital contable
+  net_interest_income: margen financiero
+  fee_income: 'comisiones y tarifas netas (2022: comparativo del 4T23)'
+  other_income: 'arrendamiento + seguros + cambios + otros + participación (2022: 176 + 1,170 - 839 - 7)'
+  operating_expenses: gastos de administración y promoción
+  provisions: 'reservas netas (2022 bajo por la adopción de IFRS 9 local: efecto inicial a capital)'
+  tax: 'impuestos a la utilidad (2022: causados 1,795 - diferidos 224)'
+  net_income: resultado neto (2022 dictaminado 4,982; 2025 dictaminado 6,618.5)
+  dps: 'dividendo pagado en el año. 2021: MXN 1,798 mn decretados (dictamen 2021) / 327.93 mn'
+  shares: 327,931,333
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos_por_intereses: [7212, 7362, 7702, 7930, 7634, 7742, 7533, 7565, 7323, 7433, 7514]
+  margen_financiero: [3433, 3524, 3652, 3769, 3723, 3815, 3905, 4022, 3826, 3968, 4025]
+  estimaciones_preventivas: [375, 410, 419, 444, 412, 415, 458, 471, 444, 498, 438]
+  utilidad_neta: [1615, 1608, 1604, 1693, 1633, 1639, 1531, 1816, 1515, 1526, 1676]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/acueorda/acueorda_1460146_1.pdf
+- https://www.bmv.com.mx/docs-pub/acueorda/acueorda_1544801_1.pdf
+- https://www.bmv.com.mx/docs-pub/acueordi/acueordi_1420602_1.pdf
+- https://www.bmv.com.mx/docs-pub/acueordi/acueordi_1510747_1.pdf
+- https://www.bmv.com.mx/docs-pub/acueordi/acueordi_1605919_1.pdf
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1552450_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/convordi/convordi_1598149_1.pdf
+- https://www.bmv.com.mx/docs-pub/derechos/
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1174159_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1529152_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1536650_1.pdf
+- https://www.bmv.com.mx/docs-pub/infinctl/ctlinfin_1227725_2022-03_2.pdf
+- https://www.bmv.com.mx/docs-pub/infingps/gpsinfin_1393209_2024-02_2.pdf
+- https://www.bmv.com.mx/docs-pub/infingps/gpsinfin_1415024_2024-03_2.pdf
+- https://www.bmv.com.mx/docs-pub/infingps/gpsinfin_1437003_2024-04_2.pdf
+- https://www.bmv.com.mx/docs-pub/infingps/gpsinfin_1458478_2025-01_2.pdf
+- https://www.bmv.com.mx/docs-pub/infingps/gpsinfin_1482458_2025-02_2.pdf
+- https://www.bmv.com.mx/docs-pub/infingps/gpsinfin_1502009_2025-03_2.pdf
+- https://www.bmv.com.mx/docs-pub/infingps/gpsinfin_1526964_2025-04_2.pdf
+- https://www.bmv.com.mx/docs-pub/infingps/gpsinfin_1551783_2026-01_2.pdf
+- https://www.bmv.com.mx/docs-pub/infingps/gpsinfin_1577211_2026-02_2.pdf
+- https://www.bmv.com.mx/docs-pub/infingps/gpsinfin_1597807_2026-03_2.pdf
+- https://www.regional.mx/consulta.php?action=archivo
+- https://www.regional.mx/files/2019_1_28_16_45_36_regional_rp_pr_2018_esp.pdf
+- https://www.regional.mx/files/2019_1_29_8_33_54_regional_rp_ccp_2018_ing.pdf
+- https://www.regional.mx/files/2020_1_27_16_27_46_regional_rp_ccp_2019_ing.pdf
+- https://www.regional.mx/files/2020_1_27_16_27_4_regional_rp_pr_2019_esp.pdf
+- https://www.regional.mx/files/2020_3_30_16_10_6_regional_re_2019_esp.pdf
+- https://www.regional.mx/files/2021_1_25_16_55_37_regional_rp_pr_2020_esp.pdf
+- https://www.regional.mx/files/2021_3_4_15_33_32_regional_rp_ccp_2020_ing.pdf
+- https://www.regional.mx/files/2022_0_24_10_4_regional_rp_pr_2021_dual.pdf
+- https://www.regional.mx/files/2022_2_1_19_22_regional_re_2021_esp.pdf
+- https://www.regional.mx/files/2022_2_22_46_48_regional_rp_ccp_2021_ing.pdf
+- https://www.regional.mx/files/2023_0_23_38_42_regional_rp_pr_2022_dual.pdf
+- https://www.regional.mx/files/2023_3_11_27_26_regional_re_2022_esp.pdf
+- https://www.regional.mx/files/2023_4_10_10_1_regional_rp_ccp_2022_ing.pdf
+- https://www.regional.mx/files/2024_0_29_21_34_regional_rp_qr_2023_dual.pdf
+- https://www.regional.mx/files/2024_0_29_39_51_regional_rp_pr_2023_dual.pdf
+- https://www.regional.mx/files/2025_0_13_48_54_regional_rp_ccp_2023_ing.pdf
+- https://www.regional.mx/files/2025_3_16_21_48_regional_rp_pr_2024_dual.pdf
+- https://www.regional.mx/files/2025_3_16_23_21_regional_rp_ccp_2024_ing.pdf
+- https://www.regional.mx/files/2026_0_26_54_8_regional_rp_pr_2025_dual.pdf
+- https://www.regional.mx/files/2026_0_30_57_58_hey_rp_qr_2025_esp.pdf
+- https://www.regional.mx/files/2026_10_13_37_25_regional_rp_ccp_2026_ing.pdf
+- https://www.regional.mx/files/2026_1_20_40_11_regional_rp_cp_2025_dual.pdf
+- https://www.regional.mx/files/2026_3_27_19_58_regional_rp_ccp_2026_ing.pdf
+- https://www.regional.mx/files/2026_3_30_9_22_regional_rp_ccp_2025_ing.pdf
+- https://www.regional.mx/files/2026_7_24_27_37_regional_rp_cp_2026_dual.pdf
+- https://www.regional.mx/files/2026_7_26_53_20_regional_rp_ccp_2026_ing.pdf
+- https://www.regional.mx/files/2026_9_26_34_43_regional_rp_pr_2026_dual.pdf
+- https://www.regional.mx/files/2026_9_30_3_20_hey_rp_qr_2026_esp.pdf
+- https://www.regional.mx/files/re/2013/bgf/Banregio_re_bgf_auditedfinancialstatements_2013_ESP.pdf
+- https://www.regional.mx/files/re/2015/bgf/Banregio_re_bgf_auditedfinancialstatements_2015_ESP.pdf
+- https://www.regional.mx/files/re/2017/bgf/Banregio_re_bgf_auditedfinancialstatements_2017_ESP.pdf
+- https://www.regional.mx/files/rp/pr/banregio_rp_pr_2015_pr_esp_4.pdf
+- https://www.regional.mx/files/rp/pr/banregio_rp_pr_2016_pr_esp_4.pdf
+- https://www.regional.mx/files/rp/pr/banregio_rp_pr_2017_pr_esp_4.pdf

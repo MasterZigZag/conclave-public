@@ -1,0 +1,68 @@
+# FIBRA GAP (Fideicomiso F/6597, Banco Actinver fiduciario; administrador: Grupo Aeroportuario del Pacífico). Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: FIBRAGAP
+nombre: 'FIBRA GAP (Fideicomiso F/6597, Banco Actinver fiduciario; administrador: Grupo Aeroportuario del Pacífico)'
+serie: '26'
+simbolo: null
+sector: industriales
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 0
+    difiere: 0
+    sin_dato: 36
+anos: [2023, 2024, 2025]
+anual:
+  revenue: [811.5, 810.0, 966.0]
+  ebitda: [620.8, 583.4, 667.3]
+  d_and_a: [77.0, 86.6, 104.0]
+  net_interest_expense: [109.1, -29.7, 15.7]
+  other_income: [0.0, 0.0, 0.0]
+  tax: [110.0, 128.7, 139.5]
+  minority_net_income: [0.0, 0.0, 0.0]
+  net_income: [324.6, 397.7, 408.1]
+  dps: [null, null, null]
+  capex: [300.1, 246.5, 325.3]
+  cash: [null, null, 129.3]
+  total_debt: [null, null, 307.1]
+  net_working_capital: [null, null, 15.0]
+  net_ppe: [null, null, 2084.4]
+  minority_equity: [null, null, 0.0]
+  equity: [null, null, 2118.4]
+  shares: [391.004247, 391.004247, 391.004247]
+notas:
+  revenue: '[D] 20,389.7 / 20,352.1 / 24,271.4 (prospecto: ~24,271 en 2025)'
+  ebitda: '[D] utilidad de operación + D&A: 15,596.9 / 14,657.9 / 16,766.4'
+  d_and_a: '[D] 1,935.5 / 2,176.7 / 2,613.1'
+  net_interest_expense: '[D] RIF neto 2,740.2 / -747.0 / 394.7 (incluye intereses de préstamos de GAP, capitalizados en 2026)'
+  tax: '[D] ISR 2,764.6 / 3,234.6 / 3,505.0 (antes del régimen de FIBRA E)'
+  net_income: '[D] 8,156.6 / 9,993.6 / 10,253.6'
+  dps: el fideicomiso no existía
+  capex: '[D] adiciones a bienes concesionados (IFRIC 12): 7,539.4 / 6,193.7 / 8,172.2'
+  cash: '[D] 3,248.2'
+  total_debt: '[D] préstamos de GAP de largo plazo 7,716.0 (capitalizados en 2026)'
+  net_working_capital: '[D] clientes 2,980.0 - cuentas por pagar 2,602.3'
+  net_ppe: '[D] mejoras, maquinaria, concesión, derechos de uso y anticipos: 52,371.6'
+  equity: '[D] 53,225.9'
+  shares: CBFEs de la OPI (proforma)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [null, null, null, null, null, null, null, 248.6, null, null, null]
+  utilidad_bruta: [null, null, null, null, null, null, null, null, null, null, null]
+  ebitda: [null, null, null, null, null, null, null, 171.4, null, null, null]
+  ebit: [null, null, null, null, null, null, null, 144.6, null, null, null]
+  utilidad_neta: [null, null, null, null, null, null, null, 104.0, null, null, null]
+fuentes:
+- https://www.biva.mx/emisoras/empresas/11439/emisiones?todos=true&cotizacion=true
+- https://www.biva.mx/emisoras/empresas/1800/emisiones?todos=true&cotizacion=true
+- https://www.biva.mx/emisoras/empresas/1813/emisiones?todos=true&cotizacion=true
+- https://www.biva.mx/emisoras/empresas/25032
+- https://www.biva.mx/emisoras/empresas/25032/emisiones?todos=true&cotizacion=true
+- https://www.biva.mx/quotes/instrument/isin/MXFFFG040002/period/H/quantity/2000
+- https://www.biva.mx/storage/data-listing/25032/0002474/21/6/GAP%20-%20Project%20Pac%C3%ADfico%20-%20Prospecto%20-%20Parte%201.pdf
+- https://www.biva.mx/storage/data-listing/25032/0002474/21/6/GAP%20-%20Project%20Pac%C3%ADfico%20-%20Prospecto%20-%20Parte%202.pdf
+- https://www.biva.mx/storage/data-listing/25032/0002818/20/1/GAP%20-%20Project%20Pac%C3%ADfico%20-%20Aviso%20de%20Colocaci%C3%B3n.pdf

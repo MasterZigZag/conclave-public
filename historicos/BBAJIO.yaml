@@ -1,0 +1,79 @@
+# Banco del Bajío, S.A., Institución de Banca Múltiple. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: BBAJIO
+nombre: Banco del Bajío, S.A., Institución de Banca Múltiple
+serie: O
+simbolo: BBAJIOO.MX
+sector: financiero
+tipo: banco
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 20
+    difiere: 4
+    sin_dato: 50
+    renglones_que_difieren:
+      net_interest_income: [2022, 2023, 2024, 2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  loans: [199960, 225133, 239807, 266057, 278283]
+  deposits: [184837, 208357, 231914, 247150, 273034]
+  total_assets: [275527, 310506, 344268, 363467, 392899]
+  earning_assets: [266829, 298488, 331344, 350371, 378417]
+  equity: [37930, 36963, 41541, 45518, 47839]
+  net_interest_income: [11118, 16205, 22314, 22913, 21529]
+  fee_income: [2135, 1993, 2373, 2602, 3027]
+  other_income: [-154, 355, 192, 555, 413]
+  operating_expenses: [6084, 6960, 8164, 9180, 9933]
+  provisions: [1243, 1104, 1649, 2309, 2626]
+  tax: [958, 2417, 4054, 3893, 3330]
+  minority_net_income: [0, 0, 0, 0, 0]
+  net_income: [4814, 8072, 11013, 10689, 9079]
+  dps: [null, 7.79, 5.42, 5.55, 5.39]
+  shares: [1189.93, 1189.93, 1189.93, 1189.93, 1189.93]
+notas:
+  loans: cartera total
+  deposits: captación tradicional
+  total_assets: activo total (2023 dictaminado; 2024 reexpresado; 2025 dictaminado)
+  equity: 'capital contable (2025 dictaminado: 48,193 preliminar - 354 de remedición)'
+  net_interest_income: margen financiero
+  fee_income: comisiones netas
+  other_income: intermediación + otros de la operación + participación
+  operating_expenses: gastos de administración y promoción
+  provisions: estimación preventiva (2023-2024 reclasificadas)
+  tax: impuestos a la utilidad
+  net_income: resultado neto (2023 dictaminado; preliminar 11,091)
+  dps: 'dividendo decretado en el año / acciones. 2021: [DATO PENDIENTE]'
+  shares: 1,189,931,687 sin cambios
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos_por_intereses: [10835, 10588, 10825, 10754, 10492, 9921, 9633, 9450, 9056, 9254, 9509]
+  margen_financiero: [5677, 5708, 5803, 5725, 5520, 5402, 5283, 5324, 5136, 5219, 5341]
+  estimaciones_preventivas: [385, 446, 877, 601, 565, 827, 725, 509, 394, 399, 913]
+  utilidad_neta: [2779, 2847, 2525, 2538, 2491, 2166, 2267, 2155, 2042, 2118, 1782]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1593629_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1250553_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1343675_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1527717_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1553219_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1577921_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1599280_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1593088_1.pdf
+- https://www.bmv.com.mx/docs-pub/infinbnc/bncinfin_1250547_2022-04_2.pdf
+- https://www.bmv.com.mx/docs-pub/infinbnc/bncinfin_1343672_2023-04_2.pdf
+- https://www.bmv.com.mx/docs-pub/infinbnc/bncinfin_1437565_2024-04_2.pdf
+- https://www.bmv.com.mx/docs-pub/infinbnc/bncinfin_1460289_2025-01_2.pdf
+- https://www.bmv.com.mx/docs-pub/infinbnc/bncinfin_1481073_2025-02_2.pdf
+- https://www.bmv.com.mx/docs-pub/infinbnc/bncinfin_1502001_2025-03_2.pdf
+- https://www.bmv.com.mx/docs-pub/infinbnc/bncinfin_1527714_2025-04_2.pdf
+- https://www.bmv.com.mx/docs-pub/infinbnc/bncinfin_1553208_2026-01_2.pdf
+- https://www.bmv.com.mx/docs-pub/infinbnc/bncinfin_1577916_2026-02_2.pdf
+- https://www.bmv.com.mx/docs-pub/infinbnc/bncinfin_1599408_2026-03_2.pdf
+- https://www.bmv.com.mx/docs-pub/infinbnc/infinbnc_1599408_2026-03_1.pdf
+- https://www.bmv.com.mx/docs-pub/infingps/gpsinfin_1597807_2026-03_2.pdf
+- https://www.bmv.com.mx/es/emisoras/eventosrelevantes/BBAJIO-31431-CGEN_CAPIT
+- https://www.bmv.com.mx/es/emisoras/informcioncorporativa/BBAJIO-31431-CGEN_CAPIT

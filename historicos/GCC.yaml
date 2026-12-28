@@ -1,0 +1,91 @@
+# GCC, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: GCC
+nombre: GCC, S.A.B. de C.V.
+serie: '*'
+simbolo: GCC.MX
+sector: materiales
+tipo: corporativo
+moneda: USD
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 38
+    difiere: 2
+    sin_dato: 45
+    renglones_que_difieren:
+      capex: [2024, 2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [1038.8, 1168.3, 1363.9, 1366.7, 1408.7]
+  ebitda: [337.7, 361.6, 471.5, 500.4, 491.8]
+  d_and_a: [96.6, 93.2, 89.2, 101.0, 113.7]
+  net_interest_expense: [27.8, 18.3, -25.3, -47.7, -29.6]
+  other_income: [-6.5, -47.3, -3.3, -7.3, -2.1]
+  tax: [54.9, 62.5, 108.8, 114.0, 106.8]
+  minority_net_income: [0.002, 0.003, 0.003, 0.003, 0.003]
+  net_income: [151.9, 140.3, 295.5, 325.9, 298.8]
+  dps: [0.074, 0.058, 0.0753, 0.0916, 0.0912]
+  capex: [51.5, 96.4, 163.6, 336.8, 379.3]
+  cash: [683.0, 826.2, 958.7, 830.6, 969.5]
+  total_debt: [555.8, 517.8, 524.8, 526.4, 654.4]
+  net_working_capital: [108.9, 81.3, 130.8, 120.3, 154.5]
+  net_ppe: [1209.5, 1272.3, 1438.0, 1753.4, 2094.0]
+  minority_equity: [0.63, 0.96, 0.97, 0.67, 0.68]
+  equity: [1310.4, 1422.9, 1775.8, 1963.2, 2280.2]
+  shares: [331.3, 329.9, 326.815, 327.538, 326.64]
+notas:
+  net_interest_expense: costos - ingresos financieros (negativo = ingreso neto)
+  other_income: 'otros gastos, neto + asociadas (2022: acuerdo con CIMSA)'
+  net_income: utilidad neta controladora
+  dps: dividendos pagados (24.5, 19.1, 24.6, 30.0, 29.8) / acciones promedio
+  shares: promedio ponderado (UN / UPA reportada)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [272.8, 360.3, 398.2, 335.3, 246.5, 363.9, 438.5, 359.8, 295.4, 418.4, 433.1]
+  utilidad_bruta: [90.6, 140.8, 165.7, 120.6, 76.1, 121.0, 159.3, 142.0, 89.2, 137.3, 146.7]
+  ebitda: [82.9, 133.9, 162.1, 121.5, 73.6, 118.4, 157.6, 142.5, 87.1, 132.9, 148.4]
+  ebit: [58.5, 109.3, 137.4, 94.2, 48.0, 91.0, 129.0, 110.2, 58.0, 102.8, 112.3]
+  utilidad_neta: [48.9, 89.6, 107.3, 80.0, 40.6, 73.5, 101.1, 83.9, 48.1, 74.3, 59.0]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1553224_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/cmpcxbrl/cmpcxbrl_1563830_2025_1.html
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1210540_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1456414_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1462223_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1505709_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1536661_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1555862_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1596231_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1609530_1.pdf
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1070045_2020-04_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1160239_2021-04_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1251823_2022-04_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1343670_2023-04_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1365960_2024-01_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1393487_2024-02_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1413524_2024-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1456920_2025-01_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1480705_2025-02_1.zip
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1549885_2026-01_1.zip):'
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1552389_2025-04d_1.zip
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1577501_2026-02_1.zip):'
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1598120_2026-03_1.zip
+- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1598120_2026-03_1.zip):'
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_988969_2019-04_1.zip
+- https://www.bmv.com.mx/docs-pub/infinan/infinan_1251824_2022-04_1.pdf
+- https://www.bmv.com.mx/docs-pub/prospect/GCC-prosp10-04022025-140325-1.pdf
+- https://www.bmv.com.mx/en/issuers/standard-xbrl-files
+- https://www.bmv.com.mx/es/emisoras/eventosrelevantes/GCC-5394-CGEN_CAPIT
+- https://www.bmv.com.mx/es/emisoras/informacionfinanciera/GCC-5394-CGEN_CAPIT
+- https://www.sec.gov/Archives/edgar/data/1396009/000162828026009546/vmc-20251231_htm.xml
+- https://www.sec.gov/Archives/edgar/data/1396009/000162828026068102/vmc-20260930_htm.xml
+- https://www.sec.gov/Archives/edgar/data/916076/000119312526059193/mlm-20251231_htm.xml
+- https://www.sec.gov/Archives/edgar/data/916076/000119312526447418/mlm-20260930_htm.xml
+- https://www.sec.gov/Archives/edgar/data/918646/000119312526029491/exp-20251231.htm
+- https://www.sec.gov/Archives/edgar/data/918646/000119312526230979/exp-20260331.htm
+- https://www.sec.gov/Archives/edgar/data/918646/000119312526323823/exp-20260630.htm
+- https://www.sec.gov/Archives/edgar/data/918646/000119312526447386/exp-20260930.htm

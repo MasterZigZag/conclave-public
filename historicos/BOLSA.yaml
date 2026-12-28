@@ -1,0 +1,79 @@
+# Bolsa Mexicana de Valores, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: BOLSA
+nombre: Bolsa Mexicana de Valores, S.A.B. de C.V.
+serie: A
+simbolo: BOLSAA.MX
+sector: financiero
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 32
+    difiere: 8
+    sin_dato: 45
+    renglones_que_difieren:
+      capex: [2022, 2023, 2024, 2025]
+      total_debt: [2022, 2023, 2024, 2025]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [3924.3, 4099.5, 3931.5, 4165.0, 4469.8]
+  ebitda: [2409.3, 2503.0, 2246.4, 2387.9, 2511.9]
+  d_and_a: [232.4, 219.5, 227.4, 228.9, 259.9]
+  net_interest_expense: [-150.3, -240.9, -379.8, -373.1, -244.4]
+  other_income: [6.6, 16.4, 27.9, 27.2, 26.0]
+  tax: [601.9, 694.2, 744.1, 751.0, 776.5]
+  minority_net_income: [134.7, 184.9, 174.1, 171.3, 144.0]
+  net_income: [1597.2, 1661.7, 1508.5, 1637.2, 1602.0]
+  dps: [2.02, 2.16, 2.3, 2.12, 2.05]
+  capex: [232.6, 241.8, 369.7, 424.2, 445.8]
+  cash: [3704.7, 3922.8, 3723.2, 3778.4, 3792.6]
+  total_debt: [259.0, 222.0, 383.0, 406.0, 425.4]
+  net_working_capital: [-157.0, -278.0, -383.0, -417.0, -339.0]
+  net_ppe: [1044.0, 1006.0, 1305.0, 1470.0, 1723.0]
+  minority_equity: [269.0, 369.0, 350.0, 375.0, 355.0]
+  equity: [7461.0, 7466.0, 7316.0, 7396.0, 7698.0]
+  shares: [588.271, 578.547, 569.798, 560.121, 555.86]
+notas:
+  revenue: '[R] ingresos (2022 incluye 134 no recurrentes de Indeval y SIF; 2023 incluye 58 por venta de inmueble)'
+  ebitda: '[R] EBITDA = utilidad de operación + depreciación y amortización (post-IFRS 16)'
+  d_and_a: '[R] incluye amortización de derechos de uso'
+  net_interest_expense: '[D] - resultado integral de financiamiento [R]'
+  other_income: '[D] dividendos (6.9/13.8/16.2/3.6/5.0) + asociadas (-0.3/2.6/11.7/23.7/21.0) [R]'
+  net_income: '[R] utilidad neta controladora'
+  dps: '[R] dividendo por acción pagado en el año (asambleas; Yahoo para 2021)'
+  cash: '[R] efectivo e inversiones (incluye reservas regulatorias)'
+  total_debt: '[R] arrendamientos y otros pasivos financieros (sin deuda bancaria ni bursátil)'
+  net_working_capital: '[D] clientes + impuestos por recuperar - proveedores y otras cuentas por pagar - ingresos diferidos - impuestos por pagar [R]'
+  net_ppe: '[D] activo fijo + otros activos no circulantes (intangibles y derechos de uso) [R]; el crédito mercantil (3,084) queda en "otros activos netos"'
+  minority_equity: '[R] participación no controladora'
+  equity: '[D] capital contable total - participación no controladora [R]'
+  shares: '[R] acciones en circulación al cierre'
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [966.6, 1003.6, 1057.0, 1137.8, 1128.5, 1106.6, 1101.5, 1133.2, 1211.9, 1197.6, 1161.0]
+  utilidad_bruta: [null, null, null, null, null, null, null, null, null, null, null]
+  ebitda: [551.6, 556.1, 609.1, 671.1, 647.3, 633.4, 622.7, 608.5, 685.0, 662.4, 635.5]
+  ebit: [490.0, 496.8, 551.8, 620.5, 585.4, 571.8, 558.2, 536.6, 616.4, 593.0, 555.0]
+  utilidad_neta: [375.0, 385.1, 409.9, 467.2, 436.9, 399.9, 392.9, 372.3, 437.2, 406.9, 396.9]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_{1183727,1274553,1368665,1458549,1551834,1440658,1532011,1413667,1432363,1343730}_1.zip
+- https://www.bmv.com.mx/docs-pub/reporteAnualDictaminado/13.%20Estados%20Financieros%20Dictaminados%20Consolidados.pdf
+- https://www.bmv.com.mx/docs-pub/reporteAnualDictaminado/Reporte%20Anual%202025.pdf
+- https://www.bmv.com.mx/docs-pub/reporteTrimestral/GBMV-doc-BMV_1T24_esp.pdf
+- https://www.bmv.com.mx/docs-pub/reporteTrimestral/GBMV-doc-BMV_2T26_esp.pdf
+- https://www.bmv.com.mx/docs-pub/reporteTrimestral/GBMV-doc-BMV_3T26_esp.pdf
+- https://www.bmv.com.mx/docs-pub/reporteTrimestral/GBMV-doc-BMV_4T22_esp.pdf
+- https://www.bmv.com.mx/docs-pub/reporteTrimestral/GBMV-doc-BMV_4T23_esp.pdf
+- https://www.bmv.com.mx/docs-pub/reporteTrimestral/GBMV-doc-BMV_4T24_esp.pdf
+- https://www.bmv.com.mx/docs-pub/reporteTrimestral/GBMV-doc-BMV_4T25_esp.pdf
+- https://www.bmv.com.mx/docs-pub/reporteTrimestral/PRESS%20RELEASE%201T26.pdf
+- https://www.bmv.com.mx/docs-pub/reporteTrimestral/PRESS%20RELEASE%204T21%20Esp.pdf
+- https://www.bmv.com.mx/docs-pub/resultadoOperativo/BOLSAA%27s%20Market%20Statistics%20(November%202026).xlsx
+- https://www.bmv.com.mx/es/emisoras/eventosrelevantes/BOLSA-7029-CGEN_CAPIT
+- https://www.bmv.com.mx/es/emisoras/informacionfinanciera/BOLSA-7029-CGEN_CAPIT
+- https://www.bmv.com.mx/es/relacion-con-inversionistas/resultados-operativos

@@ -1,0 +1,87 @@
+# Gentera, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: GENTERA
+nombre: Gentera, S.A.B. de C.V.
+serie: '*'
+simbolo: GENTERA.MX
+sector: financiero
+tipo: banco
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 24
+    difiere: 0
+    sin_dato: 51
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  loans: [46238, 53685, 65167, 82742, 93599]
+  deposits: [15151, 16278, 18010, 21710, 23369]
+  total_assets: [70272, 74954, 86619, 106829, 120513]
+  earning_assets: [60088, 65742, 76561, 97398, 111335]
+  equity: [21234, 23584, 25735, 31097, 35609]
+  net_interest_income: [20478, 24590, 26860, 32934, 40489]
+  fee_income: [1027, 1863, 2875, 4651, 6117]
+  other_income: [850, 103, 825, 656, 1048]
+  operating_expenses: [14659, 14941, 17027, 19818, 23644]
+  provisions: [3882, 5320, 6474, 9200, 11195]
+  tax: [1005, 1819, 2007, 2761, 4295]
+  minority_net_income: [278, 104, 330, 457, 305]
+  net_income: [2347, 4554, 4722, 6005, 8215]
+  dps: [0.0, 0.5923, 1.1527, 1.1956, 1.5209]
+  shares: [1592.86, 1582.74, 1579.24, 1579.24, 1579.24]
+notas:
+  loans: cartera total
+  deposits: 'captación tradicional (2021: captación 5,488 + instituciones 9,663)'
+  total_assets: activo total (2024 reexpresado en el 4T25)
+  earning_assets: efectivo e inversiones + cartera
+  equity: participación controladora (2024 reexpresado)
+  net_interest_income: margen financiero
+  fee_income: comisiones cobradas - pagadas
+  other_income: intermediación + otros ingresos (egresos) + participación
+  operating_expenses: gastos de administración y promoción
+  provisions: estimación preventiva
+  tax: impuestos a la utilidad
+  minority_net_income: participación no controladora (ConCrédito hasta jun-2025 y Aterna 50%)
+  net_income: 'UN controladora (incluye discontinuadas: -184 en 2021, +182 en 2022)'
+  dps: 'dividendo pagado en el año: 2021 sin dividendo; 2022 0.2957+0.2966; 2023 0.5760+0.5767; 2024 2x0.5978; 2025 2x0.7604'
+  shares: acciones en circulación al cierre
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos_por_intereses: [9345, 9693, 10210, 10984, 11206, 11805, 12421, 12961, 12704, 12967, 13247]
+  margen_financiero: [7517, 7797, 8445, 9175, 9347, 9797, 10379, 10966, 10812, 11157, 11584]
+  estimaciones_preventivas: [1750, 2287, 2487, 2676, 2408, 2649, 2849, 3289, 3036, 3437, 3753]
+  utilidad_neta: [1412, 1185, 1646, 1762, 2106, 2105, 2099, 1905, 2429, 2284, 2261]
+fuentes:
+- https://www.banorte.com/dam/jcr:268d564a-aa86-43c3-a472-0f9e95f9cd3d/Preliminares%20Trimestrales_%204T17E_0526_Preliminar_GENTERA_4T17e.pdf
+- https://www.banorte.com/dam/jcr:2e758fba-ba8c-4736-849f-9514c3e1c343/Informes%20trimestrales%204T18_0557_Gentera4T18.pdf
+- https://www.bmv.com.mx/docs-pub/acueextr/acueextr_1547835_1.pdf
+- https://www.bmv.com.mx/docs-pub/acueextr/acueextr_1564048_1.pdf
+- https://www.bmv.com.mx/docs-pub/acueorda/acueorda_1547766_1.pdf
+- https://www.bmv.com.mx/docs-pub/acueordi/acueordi_1564047_1.pdf
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1553451_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/convextr/convextr_1543189_1.pdf
+- https://www.bmv.com.mx/docs-pub/convextr/convextr_1559525_1.pdf
+- https://www.bmv.com.mx/docs-pub/convocaa/convocaa_1543188_1.pdf
+- https://www.bmv.com.mx/docs-pub/convordi/convordi_1559526_1.pdf
+- https://www.bmv.com.mx/docs-pub/derechos/
+- https://www.bmv.com.mx/docs-pub/eventemi/
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1000819_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1166806_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1256955_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1348867_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1444436_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1457229_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1481091_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1500708_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1536678_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1550312_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1576000_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1596864_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_996708_1.pdf
+- https://www.bmv.com.mx/docs-pub/infinbnc/bncinfin_1596859_2026-03_2.pdf
+- https://www.bmv.com.mx/docs-pub/infinbnc/infinbnc_1596859_2026-03_1.pdf
+- https://www.bmv.com.mx/docs-pub/sustenta/sustenta_1184066_2021_1.pdf
+- https://www.cnbv.gob.mx/Inclusi%C3%B3n/Documents/PNIF_2025_2030_Version_Accesible.pdf

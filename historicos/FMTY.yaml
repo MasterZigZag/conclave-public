@@ -1,0 +1,113 @@
+# Fibra Mty (Fideicomiso F/2157, Banco Invex). Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: FMTY
+nombre: Fibra Mty (Fideicomiso F/2157, Banco Invex)
+serie: '14'
+simbolo: FMTY14.MX
+sector: fibras
+tipo: fibra
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 14
+    difiere: 2
+    sin_dato: 49
+    renglones_que_difieren:
+      total_debt: [2022, 2023]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  gla_m2: [818.864, 818.864, 1652.673, 1871.53, 2050.396]
+  occupancy: [0.922, 0.909, 0.963, 0.962, 0.966]
+  total_revenue: [1311.622, 1501.193, 2152.23, 2733.241, 3360.084]
+  noi: [1180.286, 1325.424, 1947.452, 2476.49, 3085.112]
+  ebitda: [1057.694, 1192.952, 1785.661, 2284.745, 2829.301]
+  net_interest_expense: [139.929, 82.878, 158.061, -132.193, 240.081]
+  maintenance_capex: [49.445, -9.754, 41.377, 44.697, 99.577]
+  distribution_per_cbfi: [0.8952, 1.0047, 0.9396, 0.969, 1.0236]
+  investment_properties: [17353.0, 17639.3, 27265.2, 38115.4, 36837.8]
+  cash: [1059.6, 4277.1, 1038.9, 6198.2, 3377.1]
+  total_debt: [5470.1, 5159.0, 7597.3, 11787.6, 11087.6]
+  equity: [12572.6, 16448.4, 20778.0, 33378.7, 30711.4]
+  cbfis: [969.974606, 1255.047994, 1811.425646, 2421.068027, 2438.674664]
+notas:
+  gla_m2: ABR total al cierre (miles de m²)
+  occupancy: ocupación por ABR al cierre
+  noi: ION reportado
+  ebitda: UAFIDA ajustada reportada
+  net_interest_expense: 'UAFIDA - FFO (2024: producto financiero de la caja de la colocación > intereses)'
+  maintenance_capex: 'FFO - AFFO reportados (2022: AFFO > FFO por partidas de conciliación)'
+  cash: 2024 incluye inversiones financieras (863.0)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [605.0, 626.4, 726.3, 775.5, 844.1, 845.2, 839.4, 831.3, 812.3, 1197.6, 1881.3]
+  noi: [551.4, 561.6, 656.2, 707.2, 779.3, 767.0, 770.2, 768.6, 748.8, 1060.0, 1618.7]
+  ebitda: [508.4, 513.6, 606.1, 656.7, 711.5, 702.7, 709.4, 705.7, 680.9, 969.3, 1461.9]
+  ffo: [447.2, 602.6, 682.5, 684.7, 670.6, 653.4, 638.3, 627.0, 619.4, 891.9, 1175.6]
+  affo: [459.8, 585.6, 665.5, 661.3, 647.6, 629.7, 615.1, 597.2, 613.0, 834.5, 1026.2]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1180959_2157_2007-01_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1184109_2157_2007-01_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1206420_2157_2007-01_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1226756_2157_2007-01_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1257012_2157_2007-01_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1273956_2157_2007-01_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1298619_2157_2007-01_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1318982_2157_2007-01_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1347357_2157_2007-01_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1393931_2157_2007-01_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1393931_2157_2007-01_1.pdf):'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1413974_2157_2007-01_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1413974_2157_2007-01_1.pdf):'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1442334_2157_2007-01_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1442334_2157_2007-01_1.pdf):'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1457347_2157_2007-01_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1457347_2157_2007-01_1.pdf):'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1481085_2157_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1481085_2157_1.pdf):'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1500715_2157_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1500715_2157_1.pdf):'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1518242_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1529863_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1530727_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1534533_2157_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1534533_2157_1.pdf):'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1537395_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1540754_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1543847_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1546009_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1551136_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1553831_2157_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1553831_2157_1.pdf):'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1556981_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1563890_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1564277_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1567068_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1567937_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1570781_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1572079_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1579173_2157_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1579173_2157_1.pdf):'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1589477_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1592261_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1594762_1622_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1597256_1622_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1597261_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1597523_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1600478_2157_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1600478_2157_1.pdf):'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1600546_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1601101_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1601194_1622_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1601460_1622_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1605325_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1606090_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1607965_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1609617_1622_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1609791_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1610195_2157_1.pdf
+- https://www.bmv.com.mx/docs-pub/ofertfib/ofertfib_1593174_1.pdf
+- https://www.bmv.com.mx/docs-pub/ofertfib/ofertfib_1601097_1.pdf
+- https://www.bmv.com.mx/es/emisoras/eventosrelevantes/FMTY-31583-CGEN_CAPIT

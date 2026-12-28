@@ -1,0 +1,113 @@
+# FibraHotel (Fideicomiso F/1596, Banco Multiva). Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: FIHO
+nombre: FibraHotel (Fideicomiso F/1596, Banco Multiva)
+serie: '12'
+simbolo: FIHO12.MX
+sector: fibras
+tipo: fibra
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 12
+    difiere: 4
+    sin_dato: 49
+    renglones_que_difieren:
+      cash: [2021, 2022, 2023, 2024]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  gla_m2: [12.558, 12.558, 12.554, 12.36, 12.36]
+  occupancy: [0.473, 0.599, 0.63, 0.614, 0.597]
+  total_revenue: [3109.131, 4696.345, 5224.437, 5406.815, 5368.127]
+  noi: [867.081, 1626.566, 1742.715, 1701.786, 1583.932]
+  ebitda: [637.949, 1344.133, 1420.38, 1370.033, 1241.305]
+  net_interest_expense: [376.458, 413.427, 404.561, 334.945, 331.789]
+  maintenance_capex: [174.118, 258.32, 282.777, 332.924, 310.581]
+  distribution_per_cbfi: [0.0, 0.0, 0.5, 0.55, 0.6]
+  investment_properties: [16236.147, 16604.172, 16701.96, 16647.671, 16638.655]
+  cash: [485.617, 501.236, 608.476, 630.449, 552.488]
+  total_debt: [4985.895, 4498.775, 4390.387, 4288.285, 4508.659]
+  equity: [11407.151, 12337.493, 12612.662, 12587.642, 12192.934]
+  cbfis: [785.823444, 785.823444, 786.36422, 787.222459, 789.194295]
+notas:
+  gla_m2: miles de cuartos totales al cierre (incluye arrendados y cerrados)
+  occupancy: ocupación anual del portafolio administrado (sin arrendados)
+  noi: contribución hotelera - gastos inmobiliarios
+  ebitda: EBITDA Ajustado reportado
+  net_interest_expense: EBITDA Ajustado - AMEFIBRA FFO
+  maintenance_capex: AMEFIBRA FFO - AFFO (reserva de CAPEX +/- ajustes)
+  distribution_per_cbfi: 2021-22 sin distribución; 2025 = 4 x 0.15 (la tabla del 4T25 muestra 0.5875 por fecha de pago)
+  investment_properties: PP&E neto + prop. de inversión + desarrollo + negocios conjuntos
+  cash: efectivo, equivalentes y restringido
+  total_debt: deuda CP + bancaria LP + bursátil LP (valor en libros)
+  cbfis: CBFIs con derechos económicos al cierre (mn)
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [1286.4, 1363.9, 1302.4, 1454.1, 1352.2, 1370.1, 1270.1, 1375.8, 1235.3, 1365.2, 1203.8]
+  noi: [421.8, 427.7, 376.6, 475.6, 438.5, 408.0, 337.4, 400.1, 333.0, 379.3, 306.3]
+  ebitda: [339.1, 330.9, 303.1, 396.9, 350.9, 319.2, 250.2, 321.0, 251.6, 297.3, 228.2]
+  ffo: [257.6, 260.5, 214.2, 302.8, 268.5, 231.3, 161.5, 248.2, 153.3, 189.7, 119.1]
+  affo: [171.9, 165.8, 142.8, 221.6, 185.8, 152.9, 89.9, 170.3, 82.6, 115.3, 65.4]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/
+- https://www.bmv.com.mx/docs-pub/acuerdot/acuerdot_1552574_1.pdf
+- https://www.bmv.com.mx/docs-pub/acuerdot/acuerdot_1552694_1.pdf
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1554020_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/convocat/convocat_1545549_1.pdf
+- https://www.bmv.com.mx/docs-pub/convocat/convocat_1545761_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1165258_1596_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1255266_1596_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1317885_1596_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1348933_1596_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1348934_1596_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1364564_1596_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1364564_1596_1.pdf:'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1365652_1596_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1392311_1596_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1392311_1596_1.pdf:'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1410985_1596_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1412273_1596_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1412273_1596_1.pdf:'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1442274_1596_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1442274_1596_1.pdf):'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1453555_1596_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1459289_1596_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1459289_1596_1.pdf:'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1460535_1596_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1473183_1596_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1475271_1596_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1478203_1596_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1479306_1596_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1479306_1596_1.pdf:'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1486642_1616_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1488310_1596_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1499562_1596_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1499562_1596_1.pdf:'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1534585_1596_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1534585_1596_1.pdf):'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1541510_1596_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1549939_1596_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1550500_1596_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1550500_1596_1.pdf:'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1558564_1596_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1571116_1616_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1574632_1596_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1574632_1596_1.pdf:'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1580718_1616_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1597017_1596_1.pdf
+- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1597017_1596_1.pdf):'
+- https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1598183_1616_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1585023_1.pdf
+- https://www.bmv.com.mx/docs-pub/fibderec/fibderec_1537761_1.pdf
+- https://www.bmv.com.mx/docs-pub/fibderec/fibderec_1600354_1.pdf
+- https://www.bmv.com.mx/docs-pub/indrpfn/indrpfn_1598083_2026-03_1.pdf
+- https://www.bmv.com.mx/es/emisoras/eventosrelevantes/FIHO-30057-CGEN_CAPIT
+- https://www.fibrahotel.com/api/getDocumentsByCategory?category=
+- https://www.fibrahotel.com/documents/
+- https://www.fibrahotel.com/documents/1781072258414113/Presentacion_de_la_Asamblea.pdf
+- https://www.fibrahotel.com/documents/1781072258423092/FibraHotel_anuncia_al_publico_inversionista_sobre.pdf
+- https://www.fibrahotel.com/documents/6a304480bbacd/FIHO_Informe%20Anual%202025_vf.pdf
+- https://www.fibrahotel.com/documents/6ace5930cd4b7/FibraHotel%20-%20Presentacion%20Inversionistas%20-%20T2%202026_vf.pdf

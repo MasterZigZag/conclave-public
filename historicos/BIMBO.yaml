@@ -1,0 +1,70 @@
+# Grupo Bimbo, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: BIMBO
+nombre: Grupo Bimbo, S.A.B. de C.V.
+serie: A
+simbolo: BIMBOA.MX
+sector: consumo
+tipo: corporativo
+moneda: MXN
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 24
+    difiere: 6
+    sin_dato: 21
+    renglones_que_difieren:
+      capex: [2023, 2024, 2025]
+      total_debt: [2023, 2024, 2025]
+anos: [2023, 2024, 2025]
+anual:
+  revenue: [399879, 408335, 426952]
+  ebitda: [54942, 55473, 59456]
+  d_and_a: [18929, 23051, 24838]
+  net_interest_expense: [10447, 12579, 14001]
+  other_income: [-258, 997, -474]
+  tax: [8386, 6797, 7197]
+  minority_net_income: [1445, 1499, 1813]
+  net_income: [15477, 12544, 11133]
+  dps: [0.78, 0.94, 1.0]
+  capex: [40617, 39810, 30562]
+  cash: [6353, 8057, 8535]
+  total_debt: [146000, 194546, 195945]
+  net_working_capital: [7568, 13416, 12705]
+  net_ppe: [272105, 330504, 325695]
+  minority_equity: [3306, 1754, 743]
+  equity: [108322, 125944, 119512]
+  shares: [4418.137, 4357.25, 4304.744]
+notas:
+  ebitda: UAFIDA Ajustada (nota 26, segmentos)
+  net_interest_expense: costo integral de financiamiento (intereses netos, cambiaria, posición monetaria)
+  other_income: 'UAI (UN + minoritario + impuestos) - (UAFIDA - D&A - CIF): deterioros, MEPP, asociadas, discontinuadas'
+  dps: pagado en mayo de cada año
+  net_working_capital: clientes y otras cxc + inventarios - proveedores - partes relacionadas
+  net_ppe: activo fijo + derechos de uso + intangibles + crédito mercantil
+  shares: '2023-24: promedio ponderado (UPA); 2025: en circulación al cierre'
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [93641, 98272, 106110, 110312, 103448, 107388, 107427, 108688, 100282, 105026, 106061]
+  utilidad_bruta: [48701, 51975, 56321, 57931, 54325, 56667, 56190, 56305, 52638, 55255, 56300]
+  ebitda: [11871, 13963, 15646, 13994, 12797, 14890, 15776, 15994, 14033, 15113, 16644]
+  ebit: [6959, 8417, 9575, 7472, 6734, 8650, 9612, 9624, 8007, 9014, 10523]
+  utilidad_neta: [2413, 3316, 3695, 3121, 1785, 2826, 3364, 3158, 2362, 2935, 4108]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/acueextr/acueextr_1554387_1.pdf
+- https://www.bmv.com.mx/docs-pub/anexon/anexon_1554808_2025_1.zip
+- https://www.bmv.com.mx/docs-pub/derechos/derechos_1554405_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1506014_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1529591_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1556427_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1449893_1.pdf
+- https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1485070_1.pdf
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1481471_2025-02_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1502529_2025-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1536672_2025-04_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1576474_2026-02_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1597181_2026-03_1.zip
+- https://www.bmv.com.mx/es/emisoras/eventosrelevantes/BIMBO-5163-CGEN_CAPIT
+- https://www.bmv.com.mx/es/emisoras/informacionfinanciera/BIMBO-5163-CGEN_CAPIT

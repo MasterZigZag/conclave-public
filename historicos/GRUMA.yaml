@@ -1,0 +1,78 @@
+# Gruma, S.A.B. de C.V.. Base histórica oficial de Conclave: solo cifras reportadas.
+ticker: GRUMA
+nombre: Gruma, S.A.B. de C.V.
+serie: B
+simbolo: GRUMAB.MX
+sector: consumo
+tipo: corporativo
+moneda: USD
+unidades: millones
+ronda: null
+actualizado: '2026-12-28'
+verificacion:
+  documento_oficial: pendiente
+  cruce_yahoo:
+    coincide: 29
+    difiere: 11
+    sin_dato: 45
+    renglones_que_difieren:
+      d_and_a: [2022, 2023]
+      capex: [2022, 2023, 2024, 2025]
+      total_debt: [2022, 2023, 2024, 2025]
+      shares: [2024]
+anos: [2021, 2022, 2023, 2024, 2025]
+anual:
+  revenue: [4623.6, 5596.6, 6576.2, 6486.9, 6374.6]
+  ebitda: [735.5, 808.8, 1006.3, 1131.1, 1136.0]
+  d_and_a: [181.8, 198.7, 228.7, 240.9, 245.8]
+  net_interest_expense: [81.6, 100.1, 147.6, 78.3, 126.6]
+  other_income: [0.0, 0.0, 24.8, 0.0, 0.0]
+  tax: [169.9, 190.9, 222.1, 279.9, 244.7]
+  minority_net_income: [0.0, 0.0, 3.2, 0.2, -0.4]
+  net_income: [302.2, 319.2, 429.5, 531.9, 519.3]
+  dps: [0.271, 0.261, 0.302, 0.288, 0.282]
+  capex: [348.9, 413.5, 265.3, 308.9, 329.7]
+  cash: [255.0, 283.9, 350.0, 340.3, 411.2]
+  total_debt: [1561.8, 2034.6, 1968.7, 1755.1, 1965.0]
+  net_working_capital: [808.8, 1159.8, 1345.6, 1350.2, 1524.9]
+  net_ppe: [2131.0, 2344.0, 2477.0, 2364.1, 2613.0]
+  minority_equity: [-1.1, -0.4, 2.8, 2.8, 2.8]
+  equity: [1437.3, 1433.9, 1840.4, 1951.7, 2234.4]
+  shares: [390.875, 373.564, 369.909, 364.492, 344.552]
+notas:
+  ebitda: UAFIRDA = utilidad de operación + D&A + deterioro (cuadra con 1,131.1 y 1,136.0 del 4T25)
+  d_and_a: D&A + deterioro de activos de larga duración (EBIT = utilidad de operación)
+  net_interest_expense: costo de financiamiento, neto (intereses, fluctuación cambiaria, posición monetaria)
+  other_income: '2023: utilidad por operaciones discontinuadas (venta de Venezuela)'
+  dps: 'USD: dividendos pagados en el año / acciones promedio (se decretan en MXN)'
+  net_working_capital: cuentas por cobrar + inventarios - proveedores
+  net_ppe: activo fijo + derechos de uso + intangibles (incl. crédito mercantil)
+  shares: '2021-24: promedio ponderado (UPA); 2025: en circulación al cierre'
+trimestral:
+  periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
+  ingresos: [1647.3, 1660.9, 1623.4, 1555.3, 1548.5, 1600.7, 1635.6, 1589.8, 1624.7, 1649.9, 1650.6]
+  utilidad_bruta: [614.2, 633.3, 640.2, 610.8, 615.9, 630.7, 643.4, 602.7, 628.8, 647.3, 643.1]
+  ebitda: [264.4, 286.3, 288.0, 292.4, 276.0, 289.7, 292.7, 277.7, 261.9, 276.5, 280.3]
+  ebit: [206.0, 226.9, 227.9, 229.5, 217.2, 229.8, 230.6, 212.7, 189.1, 214.7, 218.7]
+  utilidad_neta: [111.0, 136.9, 128.7, 155.4, 125.9, 134.1, 132.6, 126.6, 100.6, 118.7, 131.6]
+fuentes:
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1457200_2025-01_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1481053_2025-02_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1500671_2025-03_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1550266_2026-01_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1552996_2025-04d_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1575958_2026-02_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1596817_2026-03_1.zip
+- https://www.bmv.com.mx/en/issuers/standard-xbrl-files
+- https://www.gruma.com/es/sala-de-prensa/noticias-y-comunicados/febrero-21-2024-gruma-reporta-crecimientos-en-ventas-netas-de-18percent-ebitda-24percent-y-de-35percent-en-utilidad-neta-en-2023.aspx
+- https://www.gruma.com/media/719564/reporte_anual_2022_gruma.pdf
+- https://www.gruma.com/media/724342/reporteanual_gruma_2023-12.pdf
+- https://www.gruma.com/media/728591/reporte_anual_gruma_2024.pdf
+- https://www.gruma.com/media/731211/4q25-gruma-e.pdf
+- https://www.gruma.com/media/731220/reportes_gruma_bmv_4q25_usd.pdf
+- https://www.gruma.com/media/732041/1q26-gruma-e.pdf
+- https://www.gruma.com/media/732262/reporte_anual_gruma_2025_xbrl.pdf
+- https://www.gruma.com/media/751190/2q26-gruma-e.pdf
+- https://www.gruma.com/media/752052/3q26-gruma-e.pdf
+- https://www.gruma.com/media/752055/reportes_gruma_bmv_3t26_usd.pdf
