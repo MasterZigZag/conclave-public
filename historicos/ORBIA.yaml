@@ -52,7 +52,6 @@ trimestral:
   ebit: [106.0, 173.0, 125.0, 35.0, 41.0, 138.0, 130.0, 61.0, 95.0, 304.0, 161.0]
   utilidad_neta: [-74.0, 195.0, 86.0, -62.0, -54.0, -126.0, -120.0, -158.0, -38.0, 15.0, 38.0]
 fuentes:
-- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_
 - https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1367266_2024-01_1.zip
 - https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1394000_2024-02_1.zip
 - https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1413782_2024-03_1.zip
@@ -60,7 +59,7 @@ fuentes:
 - https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1481108_2025-02_1.zip
 - https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1500724_2025-03_1.zip
 - https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1547820_2025-04d_1.zip
-- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1552393_2026-01_1.zip):'
-- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1576025_2026-02_1.zip):'
-- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1598130_2026-03_1.zip):'
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1552393_2026-01_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1576025_2026-02_1.zip
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1598130_2026-03_1.zip
 - https://www.bmv.com.mx/en/issuers/standard-xbrl-files

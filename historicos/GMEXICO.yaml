@@ -51,7 +51,6 @@ trimestral:
   utilidad_neta: [928.5, 1122.4, 820.1, 744.3, 1088.5, 1234.6, 1285.5, 1314.2, 1712.9, 2203.9, 2003.9]
 fuentes:
 - https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1587414_2007-01_1.pdf
-- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_
 - https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1366829_2024-01_1.zip
 - https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1393092_2024-02_1.zip
 - https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1413417_2024-03_1.zip
@@ -59,11 +58,10 @@ fuentes:
 - https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1460225_2024-04d_1.zip
 - https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1482733_2025-02_1.zip
 - https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1502240_2025-03_1.zip
-- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1552412_2026-01_1.zip):'
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1552412_2026-01_1.zip
 - https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1556636_2025-04d_1.zip
-- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1575689_2026-02_1.zip):'
+- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1575689_2026-02_1.zip
 - https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1596502_2026-03_1.zip
-- 'https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1596502_2026-03_1.zip):'
 - https://www.bmv.com.mx/docs-pub/infoanua/infoanua_1369886_2023_1.pdf
 - https://www.bmv.com.mx/docs-pub/infoanua/infoanua_1460174_2024_1.pdf
 - https://www.bmv.com.mx/docs-pub/infoanua/infoanua_1554188_2025_1.pdf

@@ -1,0 +1,105 @@
+# PEOLES - MODELO BASE DE LA RONDA A3 (corte 2026-12-24). HISTÓRICOS OFICIALES de Conclave: no se cambian.
+# Millones de USD, salvo por acción. No cambies `meta` (salvo analyst y last_update), `historical` ni lo capturado en `market`.
+# Todo null es tu juicio. Fuentes: datos_peoles.md
+#
+# DEFINICIONES COMUNES (obligatorias, para que las casas sean comparables)
+#  * `market.net_debt` es NEGATIVA: hay caja neta. Consolida el 100% de Fresnillo plc (74.99%); el resto va en la no controladora.
+#  * Deuda (`total_debt` y `net_debt`) CON pasivos por arrendamiento. Caja con inversiones de corto plazo.
+#  * Gasto financiero neto = gastos - productos financieros: INCLUYE el efecto cambiario. Tenlo en cuenta al proyectar.
+#  * EBITDA = UAFIDA reportada. Otros ingresos = otros ingresos y gastos, deterioro y asociadas.
+#  * Capital de trabajo = clientes y otras cuentas por cobrar + inventarios - proveedores y otras cuentas por pagar.
+#  * Activo fijo con derechos de uso e intangibles. El dividendo por acción va en USD.
+#
+# EL MOTOR proyecta desde el cierre de 2025, no desde `market`. Si dejas en null other_income, debt_change, buybacks,
+# share_change, acquisitions, minority_pct_net_income o minority_payout, usa 0 SIN avisar; en d_and_a, capex y nwc usa la razón de 2025.
+
+meta:
+  ticker: PEOLES
+  serie: "*"
+  name: "Industrias Peñoles, S.A.B. de C.V."
+  sector: materiales
+  model_type: corporativo
+  currency: USD
+  units: millones
+  analyst: null               # el id de tu casa
+  last_update: 2026-12-24
+  projection_years: 6
+
+market:
+  price: 702.02                # cierre del corte, Yahoo Finance
+  price_currency: MXN
+  price_date: 2026-12-24
+  balance_date: 2026-09-30
+  shares_outstanding: 397.475747   # millones
+  net_debt: -1526.3   # al corte; puente en datos_peoles.md, sección 4
+  # TU JUICIO: a libros o a valor de mercado; explica.
+  minority_interest: null
+  # TU JUICIO: asociadas y activos que no están en el EBITDA.
+  investments_associates: null
+  # TU ESTIMADO: dividendo por acción de los próximos 12 meses, en USD.
+  dividends_ntm_per_share: null
+
+historical:                    # OFICIAL. No se cambia.
+  source: "Conclave, datos_peoles.md"
+  years: [2021, 2022, 2023, 2024, 2025]
+  revenue: [5971.8, 5523.4, 5929.0, 6650.1, 8647.3]   # Ingresos
+  ebitda: [1695.8, 1070.9, 768.2, 1841.1, 3250.5]   # EBITDA
+  d_and_a: [724.8, 690.6, 690.6, 786.7, 685.8]   # D&A
+  net_interest_expense: [152.8, 158.4, 149.8, 145.1, 107.3]   # Gasto financiero neto
+  other_income: [5.3, 0.6, 16.1, 25.6, -51.2]   # Otros ingresos
+  tax: [260.9, -103.0, -342.6, 727.1, 506.4]   # Impuestos
+  minority_net_income: [171.2, 142.2, 139.4, 134.6, 527.2]   # UN no controladora
+  net_income: [391.3, 183.4, 147.1, 73.3, 1372.6]   # UN controladora
+  dps: [0.126, 0, 0, 0, 0]   # Dividendo por acción
+  capex: [762.1, 747.5, 596.0, 446.2, 545.0]   # Capex
+  cash: [1817.1, 1468.9, 1040.2, 1866.8, 3709.7]   # Caja
+  total_debt: [3044.8, 3016.0, 2869.2, 3104.2, 3150.0]   # Deuda
+  net_working_capital: [1489.5, 1807.4, 1704.3, 2242.7, 2543.2]   # Capital de trabajo
+  net_ppe: [4820.4, 4820.0, 4759.0, 4308.4, 4178.1]   # Activo fijo e intangibles
+  minority_equity: [1156.6, 1214.0, 1295.8, 1357.2, 1629.1]   # Capital no controlador
+  equity: [3867.3, 4074.3, 4210.0, 4275.2, 5660.2]   # Capital controlador
+  shares: [397.476, 397.476, 397.476, 397.476, 397.476]   # Acciones (mn)
+
+# TODO TU JUICIO. Escalar o lista con 6 valores (2026E-2031E).
+assumptions:
+  revenue_growth: [null, null, null, null, null, null]
+  ebitda_margin: [null, null, null, null, null, null]
+  d_and_a_pct_revenue: null
+  capex_pct_revenue: null
+  nwc_pct_revenue: null
+  tax_rate: null
+  cost_of_debt: null
+  cash_yield: null
+  minority_pct_net_income: null
+  minority_payout: null
+  payout_ratio: null
+  other_income: null
+  debt_change: null
+  buybacks: null
+  share_change: null
+  acquisitions: null
+  rationale: {revenue: null, margins: null, capex: null}
+
+valuation:
+  # Ke: directo en research/config.yaml (ke_mxn_fijo, nominal en MXN) o CAPM con estos campos.
+  # TASAS Y TIPO DE CAMBIO: los elige tu casa, al corte y con fuente. Escríbelos AQUÍ; si participas en A1, no edites research/macro/ antes
+  # del cierre de A1 (16-ene-2027): cambiaría los precios objetivo que ya enviaste.
+  # Con Ke directo, estos tres no mueven el resultado, pero el motor los pide: pon tu referencia.
+  risk_free_usd: null
+  mature_erp: null
+  country_risk_premium: null
+  inflation_mx: null           # inflación de largo plazo de México, para pasar el Ke entre pesos y dólares
+  inflation_us: null           # ídem, EUA
+  country_risk_lambda: null
+  beta: null
+  specific_risk_premium: null
+  cost_of_debt_pre_tax: null
+  marginal_tax_rate: null
+  target_debt_to_capital: null
+  terminal_growth: null
+  mid_year: true
+  fx_spot: null                # pesos por dólar al corte: tu elección
+  fx_12m: null                 # pesos por dólar a 12 meses: tu pronóstico; convierte el precio objetivo
+  multiples: {ev_ebitda_target: null, pe_target: null}
+  weights: {dcf: null, ev_ebitda: null}   # deben sumar 1
+  rationale: null

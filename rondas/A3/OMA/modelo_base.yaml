@@ -1,0 +1,103 @@
+# OMA - MODELO BASE DE LA RONDA A3 (corte 2026-12-24). HISTÓRICOS OFICIALES de Conclave: no se cambian.
+# Millones de MXN, salvo por acción. No cambies `meta` (salvo analyst y last_update), `historical` ni lo capturado en `market`.
+# Todo null es tu juicio. Fuentes: datos_oma.md
+#
+# DEFINICIONES COMUNES (obligatorias, para que las casas sean comparables)
+#  * Ingresos aeronáuticos + no aeronáuticos, SIN construcción (CINIIF 12). EBITDA = UAFIDA Ajustada reportada.
+#  * D&A INCLUYE la provisión de mantenimiento mayor y su actualización a valor presente (2025: 877.6 + 348.3 + 244.2). Capex INCLUYE los pagos de mantenimiento mayor.
+#  * Gasto financiero neto = costo de financiamiento, CON efecto cambiario y sin esa actualización, que ya está en D&A.
+#  * Deuda CON arrendamientos. No incluye la provisión de mantenimiento mayor (2,908.5) ni los préstamos de GGA Capital (381.7), al 30-sep-2026.
+#  * Capital de trabajo = clientes - cuentas por pagar. Activo fijo con concesiones y derechos de uso.
+#  * Acciones = series B y BB en circulación, sin las que están en tesorería.
+#
+# EL MOTOR proyecta desde el cierre de 2025, no desde `market`. Si dejas en null other_income, debt_change, buybacks,
+# share_change, acquisitions, minority_pct_net_income o minority_payout, usa 0 SIN avisar; en d_and_a, capex y nwc usa la razón de 2025.
+
+meta:
+  ticker: OMA
+  serie: "B"
+  name: "Grupo Aeroportuario del Centro Norte, S.A.B. de C.V."
+  sector: industriales
+  model_type: corporativo
+  currency: MXN
+  units: millones
+  analyst: null               # el id de tu casa
+  last_update: 2026-12-24
+  projection_years: 10
+
+market:
+  price: 247.2                # cierre del corte, Yahoo Finance
+  price_currency: MXN
+  price_date: 2026-12-24
+  balance_date: 2026-09-30
+  shares_outstanding: 386.169425   # millones
+  net_debt: 13401.2   # al corte; puente en datos_oma.md, sección 4
+  # TU JUICIO: a libros o a valor de mercado; explica.
+  minority_interest: null
+  # TU JUICIO: asociadas y activos que no están en el EBITDA.
+  investments_associates: null
+  # TU ESTIMADO: dividendo por acción de los próximos 12 meses, en MXN.
+  dividends_ntm_per_share: null
+
+historical:                    # OFICIAL. No se cambia.
+  source: "Conclave, datos_oma.md"
+  years: [2021, 2022, 2023, 2024, 2025]
+  revenue: [6931.1, 9285.3, 11559.1, 12212.8, 13651.0]   # Ingresos
+  ebitda: [5110.3, 7087.8, 9056.6, 9068.9, 10166.9]   # EBITDA
+  d_and_a: [1114.0, 1198.2, 1191.4, 1146.1, 1470.1]   # D&A
+  net_interest_expense: [160.5, 596.8, 805.3, 853.6, 1064.8]   # Gasto financiero neto
+  other_income: [0.0, 0.0, 0.0, 0.0, 0.0]   # Otros ingresos
+  tax: [972.2, 1375.5, 2039.4, 2133.0, 2266.7]   # Impuestos
+  minority_net_income: [6.4, 16.3, 8.6, 7.4, 23.6]   # UN no controladora
+  net_income: [2857.3, 3901.0, 5011.8, 4928.8, 5341.7]   # UN controladora
+  dps: [5.13, 17.0977, 9.6126, 10.89, 11.5352]   # Dividendo por acción
+  capex: [2128.9, 3324.1, 3511.7, 2979.4, 2916.9]   # Capex
+  cash: [5987.2, 3336.4, 2576.3, 1656.4, 3098.1]   # Caja
+  total_debt: [7921.3, 10392.5, 10875.5, 11460.9, 13587.0]   # Deuda
+  net_working_capital: [872.5, 933.8, 912.9, 1235.6, 1221.3]   # Capital de trabajo
+  net_ppe: [14602.1, 16671.5, 19423.4, 21954.6, 23507.1]   # Activo fijo e intangibles
+  minority_equity: [182.3, 185.4, 168.0, 159.5, 166.4]   # Capital no controlador
+  equity: [11056.0, 8369.2, 9670.5, 10384.8, 11260.2]   # Capital controlador
+  shares: [386.169, 386.169, 386.169, 386.169, 386.169]   # Acciones (mn)
+
+# TODO TU JUICIO. Escalar o lista con 10 valores (2026E-2035E).
+assumptions:
+  revenue_growth: [null, null, null, null, null, null, null, null, null, null]
+  ebitda_margin: [null, null, null, null, null, null, null, null, null, null]
+  d_and_a_pct_revenue: null
+  capex_pct_revenue: null
+  nwc_pct_revenue: null
+  tax_rate: null
+  cost_of_debt: null
+  cash_yield: null
+  minority_pct_net_income: null
+  minority_payout: null
+  payout_ratio: null
+  other_income: null
+  debt_change: null
+  buybacks: null
+  share_change: null
+  acquisitions: null
+  rationale: {revenue: null, margins: null, capex: null}
+
+valuation:
+  # Ke: directo en research/config.yaml (ke_mxn_fijo, nominal en MXN) o CAPM con estos campos.
+  # TASAS Y TIPO DE CAMBIO: los elige tu casa, al corte y con fuente. Escríbelos AQUÍ; si participas en A1, no edites research/macro/ antes
+  # del cierre de A1 (16-ene-2027): cambiaría los precios objetivo que ya enviaste.
+  # Con Ke directo, estos tres no mueven el resultado, pero el motor los pide: pon tu referencia.
+  risk_free_usd: null
+  mature_erp: null
+  country_risk_premium: null
+  inflation_mx: null           # inflación de largo plazo de México, para pasar el Ke entre pesos y dólares
+  inflation_us: null           # ídem, EUA
+  country_risk_lambda: null
+  beta: null
+  specific_risk_premium: null
+  cost_of_debt_pre_tax: null
+  marginal_tax_rate: null
+  target_debt_to_capital: null
+  terminal_growth: null
+  mid_year: true
+  multiples: {ev_ebitda_target: null, pe_target: null}
+  weights: {dcf: null, ev_ebitda: null}   # deben sumar 1
+  rationale: null

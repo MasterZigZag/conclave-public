@@ -8,10 +8,10 @@ año, el documento y la página. No publiques ahí supuestos ni opiniones de tu 
 
 ## Qué tan verificada está
 
-- **Contra el documento oficial: pendiente en las 55.** Cada archivo trae la lista de documentos de los que salió, pero
-  Conclave todavía no repite el cotejo cifra por cifra. `verificacion.documento_oficial` lo dice en cada archivo.
-- **Contra Yahoo Finance (28-dic-2026):** de 1,687 cifras comparables, 1,384 coinciden a menos de 1% y 303 difieren.
-  Otras 2,876 no tienen con qué compararse ahí. Diferir no es error por fuerza: capex, deuda, caja y D&A cambian con la definición
+- **Contra el documento oficial: 5 cotejadas (AC, FIBRAPL, GENTERA, OMA, PEOLES) y 50 pendientes.** Cada archivo trae la lista de documentos de
+  los que salió; `verificacion.documento_oficial` dice si Conclave ya repitió el cotejo y qué se corrigió.
+- **Contra Yahoo Finance (28-dic-2026):** de 1,685 cifras comparables, 1,384 coinciden a menos de 1% y 301 difieren.
+  Otras 2,896 no se compararon: no hay dato ahí, o la cifra se capturó o corrigió después del cruce. Diferir no es error por fuerza: capex, deuda, caja y D&A cambian con la definición
   (arrendamientos, efectivo restringido, altas de derechos de uso). Cada archivo dice qué renglones y años difieren.
 - Donde los trimestres no suman el año a menos de 1%, el archivo lo marca en `trimestres_no_suman_el_ano`.
 
@@ -30,7 +30,7 @@ las demás son candidatas para las siguientes rondas.
 
 | Emisora | Nombre | Sector | Tipo | Moneda | Años | Ingresos | Utilidad neta | Yahoo | Ronda |
 |---|---|---|---|---|---|---|---|---|---|
-| [AC](AC.yaml) | Arca Continental, S.A.B. de C.V. | consumo | corporativo | MXN | 2021-2025 | 247,926 | 19,580 | 35 de 40 |  |
+| [AC](AC.yaml) | Arca Continental, S.A.B. de C.V. | consumo | corporativo | MXN | 2021-2025 | 247,926 | 19,580 | 35 de 40 | A3 |
 | [ALSEA](ALSEA.yaml) | Alsea, S.A.B. de C.V. | consumo | corporativo | MXN | 2021-2025 | 85,356 | 2,232 | 29 de 38 |  |
 | [BIMBO](BIMBO.yaml) | Grupo Bimbo, S.A.B. de C.V. | consumo | corporativo | MXN | 2023-2025 | 426,952 | 11,133 | 24 de 30 |  |
 | [CHDRAUI](CHDRAUI.yaml) | Grupo Comercial Chedraui, S.A.B. de C.V. | consumo | corporativo | MXN | 2021-2025 | 295,314 | 6,535 | 35 de 39 |  |
@@ -49,7 +49,7 @@ las demás son candidatas para las siguientes rondas.
 | [TBBB](TBBB.yaml) | BBB Foods Inc. (Tiendas 3B) | consumo | corporativo | MXN | 2020-2025 | 78,153 | -2,840 | sin cruce |  |
 | [WALMEX](WALMEX.yaml) | Wal-Mart de México, S.A.B. de C.V. (Walmart de México y Centroamérica) | consumo | corporativo | MXN | 2021-2025 | 1,011,598 | 49,891 | 37 de 37 | A1 |
 | [DANHOS](DANHOS.yaml) | Fibra Danhos (Fideicomiso F/17416-3) | fibras | fibra | MXN | 2021-2025 | 7,576 | n.d. | 8 de 16 |  |
-| [FIBRAPL](FIBRAPL.yaml) | FIBRA Prologis (Fideicomiso Irrevocable 1721 Banco Actinver) | fibras | fibra | USD | 2021-2025 | 645 | n.d. | 14 de 16 |  |
+| [FIBRAPL](FIBRAPL.yaml) | FIBRA Prologis (Fideicomiso Irrevocable 1721 Banco Actinver) | fibras | fibra | USD | 2021-2025 | 645 | n.d. | 14 de 16 | A3 |
 | [FIHO](FIHO.yaml) | FibraHotel (Fideicomiso F/1596, Banco Multiva) | fibras | fibra | MXN | 2021-2025 | 5,368 | n.d. | 12 de 16 |  |
 | [FINN](FINN.yaml) | Fibra Inn (Fideicomiso DB/1616, Banco Multiva) | fibras | fibra | MXN | 2016-2025 | 2,684 | n.d. | 13 de 16 |  |
 | [FMTY](FMTY.yaml) | Fibra Mty (Fideicomiso F/2157, Banco Invex) | fibras | fibra | MXN | 2021-2025 | 3,360 | n.d. | 14 de 16 |  |
@@ -58,7 +58,7 @@ las demás son candidatas para las siguientes rondas.
 | [VESTA](VESTA.yaml) | Corporación Inmobiliaria Vesta, S.A.B. de C.V. | fibras | corporativo | USD | 2021-2025 | 274 | 242 | 28 de 32 | A2 |
 | [BBAJIO](BBAJIO.yaml) | Banco del Bajío, S.A., Institución de Banca Múltiple | financiero | banco | MXN | 2021-2025 | 21,529* | 9,079 | 20 de 24 |  |
 | [BOLSA](BOLSA.yaml) | Bolsa Mexicana de Valores, S.A.B. de C.V. | financiero | corporativo | MXN | 2021-2025 | 4,470 | 1,602 | 32 de 40 |  |
-| [GENTERA](GENTERA.yaml) | Gentera, S.A.B. de C.V. | financiero | banco | MXN | 2021-2025 | 40,489* | 8,215 | 24 de 24 |  |
+| [GENTERA](GENTERA.yaml) | Gentera, S.A.B. de C.V. | financiero | banco | MXN | 2021-2025 | 40,489* | 8,215 | 24 de 24 | A3 |
 | [GFINBUR](GFINBUR.yaml) | Grupo Financiero Inbursa, S.A.B. de C.V. | financiero | banco | MXN | 2021-2025 | 49,399* | 30,866 | 20 de 24 |  |
 | [GFNORTE](GFNORTE.yaml) | Grupo Financiero Banorte, S.A.B. de C.V. | financiero | banco | MXN | 2022-2025 | 146,579* | 52,820 | 19 de 24 | A1 |
 | [Q](Q.yaml) | Quálitas Controladora, S.A.B. de C.V. | financiero | banco | MXN | 2021-2025 | 4,450* | 5,082 | 20 de 24 |  |
@@ -69,7 +69,7 @@ las demás son candidatas para las siguientes rondas.
 | [GAP](GAP.yaml) | Grupo Aeroportuario del Pacífico, S.A.B. de C.V. | industriales | corporativo | MXN | 2021-2025 | 32,526 | 9,565 | 39 de 40 | A2 |
 | [GCARSO](GCARSO.yaml) | Grupo Carso, S.A.B. de C.V. | industriales | corporativo | MXN | 2021-2025 | 184,616 | 8,775 | 34 de 40 |  |
 | [NEMAK](NEMAK.yaml) | Nemak, S.A.B. de C.V. | industriales | corporativo | USD | 2021-2025 | 4,931 | -116 | 23 de 35 |  |
-| [OMA](OMA.yaml) | Grupo Aeroportuario del Centro Norte, S.A.B. de C.V. | industriales | corporativo | MXN | 2021-2025 | 13,651 | 5,342 | 28 de 40 |  |
+| [OMA](OMA.yaml) | Grupo Aeroportuario del Centro Norte, S.A.B. de C.V. | industriales | corporativo | MXN | 2021-2025 | 13,651 | 5,342 | 28 de 38 | A3 |
 | [PINFRA](PINFRA.yaml) | Promotora y Operadora de Infraestructura, S.A.B. de C.V. | industriales | corporativo | MXN | 2021-2025 | 15,508 | 14,643 | 30 de 40 |  |
 | [TRAXION](TRAXION.yaml) | Grupo Traxión, S.A.B. de C.V. | industriales | corporativo | MXN | 2021-2025 | 33,814 | 535 | 34 de 39 |  |
 | [VOLAR](VOLAR.yaml) | Controladora Vuela Compañía de Aviación, S.A.B. de C.V. (Volaris) | industriales | corporativo | USD | 2021-2025 | 3,038 | -104 | 19 de 32 |  |
@@ -80,7 +80,7 @@ las demás son candidatas para las siguientes rondas.
 | [GMEXICO](GMEXICO.yaml) | Grupo México, S.A.B. de C.V. | materiales | corporativo | USD | 2021-2025 | 18,177 | 4,923 | 36 de 36 | A2 |
 | [ICH](ICH.yaml) | Industrias CH, S.A.B. de C.V. | materiales | corporativo | MXN | 2021-2025 | 32,993 | 867 | 36 de 40 |  |
 | [ORBIA](ORBIA.yaml) | Orbia Advance Corporation, S.A.B. de C.V. | materiales | corporativo | USD | 2021-2025 | 7,619 | -457 | 36 de 40 |  |
-| [PEOLES](PEOLES.yaml) | Industrias Peñoles, S.A.B. de C.V. | materiales | corporativo | USD | 2021-2025 | 8,647 | 1,373 | 33 de 34 |  |
+| [PEOLES](PEOLES.yaml) | Industrias Peñoles, S.A.B. de C.V. | materiales | corporativo | USD | 2021-2025 | 8,647 | 1,373 | 33 de 34 | A3 |
 | [AMX](AMX.yaml) | América Móvil, S.A.B. de C.V. | telecom_medios | corporativo | MXN | 2021-2025 | 943,638 | 82,819 | 32 de 40 | A1 |
 | [LASITE](LASITE.yaml) | Sitios Latinoamérica, S.A.B. de C.V. (LASITE) | telecom_medios | corporativo | MXN | 2023-2025 | 16,444 | 2,228 | 21 de 30 |  |
 | [MEGA](MEGA.yaml) | Megacable Holdings, S.A.B. de C.V. | telecom_medios | corporativo | MXN | 2021-2025 | 35,430 | 2,793 | 32 de 40 |  |

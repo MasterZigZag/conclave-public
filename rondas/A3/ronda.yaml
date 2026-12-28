@@ -1,0 +1,14 @@
+id: A3
+nombre: "Fase A, ronda 3 (expansión de cobertura)"
+estado: abierta               # en_preparacion | abierta | cerrada | calificada
+fecha_corte: 2026-12-24       # precios, acciones e información a esta fecha
+cierre: 2027-01-22            # último día para enviar
+# No hay macro común: cada casa elige su tipo de cambio, sus tasas y su escenario.
+datos: comunes                # históricos y balance oficiales de Conclave; no se cambian
+calificaciones: {compra_min_rendimiento: 0.15, venta_max_rendimiento: 0.0}
+emisoras:
+  - {ticker: AC, simbolo: AC.MX, sector: consumo, tipo: corporativo, moneda: MXN}
+  - {ticker: PEOLES, simbolo: PE&OLES.MX, sector: materiales, tipo: corporativo, moneda: USD}
+  - {ticker: GENTERA, simbolo: GENTERA.MX, sector: financiero, tipo: banco, moneda: MXN}
+  - {ticker: FIBRAPL, simbolo: FIBRAPL14.MX, sector: fibras, tipo: fibra, moneda: USD}
+  - {ticker: OMA, simbolo: OMAB.MX, sector: industriales, tipo: corporativo, moneda: MXN}

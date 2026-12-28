@@ -59,19 +59,13 @@ trimestral:
   ebit: [3986.0, 3510.8, 3720.3, 3833.5, 4696.2, 4578.4, 4150.0, 4155.6, 5055.9, 4985.9, 5047.7]
   utilidad_neta: [2432.7, 2215.9, 1887.0, 2076.5, 2748.1, 2518.2, 2583.7, 1715.1, 3178.3, 2771.7, 2764.8]
 fuentes:
-- https://www.bmv.com.mx/docs-pub/eventemi/eventemi_
 - https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1458578_1.zip
 - https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1480453_1.zip
 - https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1500009_1.zip
 - https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1536005_1.zip
-- 'https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1536005_1.zip):'
 - https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1549656_1.zip
-- 'https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1549656_1.zip):'
 - https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1573976_1.zip
-- 'https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1573976_1.zip):'
 - https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1596277_1.zip
-- 'https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1596277_1.zip):'
-- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_
 - https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1413192_2024-03_1.zip
 - https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1458563_2025-01_1.zip
 - https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1480446_2025-02_1.zip

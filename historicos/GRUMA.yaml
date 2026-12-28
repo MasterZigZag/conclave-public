@@ -56,7 +56,6 @@ trimestral:
   ebit: [206.0, 226.9, 227.9, 229.5, 217.2, 229.8, 230.6, 212.7, 189.1, 214.7, 218.7]
   utilidad_neta: [111.0, 136.9, 128.7, 155.4, 125.9, 134.1, 132.6, 126.6, 100.6, 118.7, 131.6]
 fuentes:
-- https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_
 - https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1457200_2025-01_1.zip
 - https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1481053_2025-02_1.zip
 - https://www.bmv.com.mx/docs-pub/ifrsxbrl/ifrsxbrl_1500671_2025-03_1.zip

@@ -1,0 +1,103 @@
+# AC - MODELO BASE DE LA RONDA A3 (corte 2026-12-24). HISTÓRICOS OFICIALES de Conclave: no se cambian.
+# Millones de MXN, salvo por acción. No cambies `meta` (salvo analyst y last_update), `historical` ni lo capturado en `market`.
+# Todo null es tu juicio. Fuentes: datos_ac.md
+#
+# DEFINICIONES COMUNES (obligatorias, para que las casas sean comparables)
+#  * Deuda (`total_debt` y `net_debt`) CON pasivos por arrendamiento; la que publica la empresa los excluye. Sin derivados.
+#  * Gasto financiero neto = resultado integral de financiamiento: INCLUYE efecto cambiario y posición monetaria. Tenlo en cuenta al proyectar.
+#  * Ingresos = ventas netas sin NPSG. EBITDA = el que reporta la empresa, antes de no recurrentes y con asociadas operativas.
+#  * Capital de trabajo = clientes y otras cuentas por cobrar + inventarios - proveedores, con los saldos por cobrar y por pagar a partes relacionadas.
+#  * Activo fijo con intangibles, crédito mercantil y derechos de uso.
+#  * Capex sin intangibles. Acciones: la definición cambia entre años (sección 1 de la hoja de datos).
+#
+# EL MOTOR proyecta desde el cierre de 2025, no desde `market`. Si dejas en null other_income, debt_change, buybacks,
+# share_change, acquisitions, minority_pct_net_income o minority_payout, usa 0 SIN avisar; en d_and_a, capex y nwc usa la razón de 2025.
+
+meta:
+  ticker: AC
+  serie: "*"
+  name: "Arca Continental, S.A.B. de C.V."
+  sector: consumo
+  model_type: corporativo
+  currency: MXN
+  units: millones
+  analyst: null               # el id de tu casa
+  last_update: 2026-12-24
+  projection_years: 10
+
+market:
+  price: 251.65                # cierre del corte, Yahoo Finance
+  price_currency: MXN
+  price_date: 2026-12-24
+  balance_date: 2026-09-30
+  shares_outstanding: 1696.170061   # millones
+  net_debt: 37973.6   # al corte; puente en datos_ac.md, sección 4
+  # TU JUICIO: a libros o a valor de mercado; explica.
+  minority_interest: null
+  # TU JUICIO: asociadas y activos que no están en el EBITDA.
+  investments_associates: null
+  # TU ESTIMADO: dividendo por acción de los próximos 12 meses, en MXN.
+  dividends_ntm_per_share: null
+
+historical:                    # OFICIAL. No se cambia.
+  source: "Conclave, datos_ac.md"
+  years: [2021, 2022, 2023, 2024, 2025]
+  revenue: [183366.4, 207785.2, 213631.9, 237004.5, 247926.0]   # Ingresos
+  ebitda: [35405.5, 39621.9, 42381.8, 48695.2, 50179.6]   # EBITDA
+  d_and_a: [9500.4, 8942.5, 8231.4, 9351.1, 10208.0]   # D&A
+  net_interest_expense: [3293.0, 3506.5, 3784.2, 4381.8, 4313.2]   # Gasto financiero neto
+  other_income: [-539.7, 320.8, 637.8, 24.9, -513.7]   # Otros ingresos
+  tax: [6983.1, 8703.3, 9848.8, 11187.0, 11175.0]   # Impuestos
+  minority_net_income: [2807.3, 3287.3, 3650.9, 4236.9, 4389.3]   # UN no controladora
+  net_income: [12282.0, 15503.0, 17504.2, 19563.0, 19580.0]   # UN controladora
+  dps: [5.54, 6.18, 5.72, 6.3, 8.62]   # Dividendo por acción
+  capex: [7175.6, 9755.3, 12622.5, 16255.1, 18708.9]   # Capex
+  cash: [32117.0, 27761.3, 22128.0, 29544.6, 28572.7]   # Caja
+  total_debt: [52225.5, 48178.8, 46201.4, 50079.8, 64333.5]   # Deuda
+  net_working_capital: [7962.3, 11514.5, 13665.1, 14241.7, 17106.9]   # Capital de trabajo
+  net_ppe: [187215.8, 184019.5, 169164.1, 206035.7, 207944.3]   # Activo fijo e intangibles
+  minority_equity: [29760.3, 30229.3, 28822.7, 36109.0, 33266.6]   # Capital no controlador
+  equity: [120376.8, 117624.6, 105493.9, 137795.2, 129935.9]   # Capital controlador
+  shares: [1764.3, 1749.3, 1726.7, 1702.6, 1694.33]   # Acciones (mn)
+
+# TODO TU JUICIO. Escalar o lista con 10 valores (2026E-2035E).
+assumptions:
+  revenue_growth: [null, null, null, null, null, null, null, null, null, null]
+  ebitda_margin: [null, null, null, null, null, null, null, null, null, null]
+  d_and_a_pct_revenue: null
+  capex_pct_revenue: null
+  nwc_pct_revenue: null
+  tax_rate: null
+  cost_of_debt: null
+  cash_yield: null
+  minority_pct_net_income: null
+  minority_payout: null
+  payout_ratio: null
+  other_income: null
+  debt_change: null
+  buybacks: null
+  share_change: null
+  acquisitions: null
+  rationale: {revenue: null, margins: null, capex: null}
+
+valuation:
+  # Ke: directo en research/config.yaml (ke_mxn_fijo, nominal en MXN) o CAPM con estos campos.
+  # TASAS Y TIPO DE CAMBIO: los elige tu casa, al corte y con fuente. Escríbelos AQUÍ; si participas en A1, no edites research/macro/ antes
+  # del cierre de A1 (16-ene-2027): cambiaría los precios objetivo que ya enviaste.
+  # Con Ke directo, estos tres no mueven el resultado, pero el motor los pide: pon tu referencia.
+  risk_free_usd: null
+  mature_erp: null
+  country_risk_premium: null
+  inflation_mx: null           # inflación de largo plazo de México, para pasar el Ke entre pesos y dólares
+  inflation_us: null           # ídem, EUA
+  country_risk_lambda: null
+  beta: null
+  specific_risk_premium: null
+  cost_of_debt_pre_tax: null
+  marginal_tax_rate: null
+  target_debt_to_capital: null
+  terminal_growth: null
+  mid_year: true
+  multiples: {ev_ebitda_target: null, pe_target: null}
+  weights: {dcf: null, ev_ebitda: null}   # deben sumar 1
+  rationale: null

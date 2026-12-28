@@ -7,10 +7,10 @@ sector: fibras
 tipo: fibra
 moneda: USD
 unidades: millones
-ronda: null
+ronda: A3
 actualizado: '2026-12-28'
 verificacion:
-  documento_oficial: pendiente
+  documento_oficial: 'cotejado 2026-12-28, con los reportes enviados a la BMV: 2021-2025 y 1T24-3T26. Sin diferencias; se precisaron definiciones'
   cruce_yahoo:
     coincide: 14
     difiere: 2
@@ -37,12 +37,13 @@ notas:
   gla_m2: ABR total al cierre (miles de m²) = 42,634 / 43,553 / 46,850 / 87,088 / 87,010 mil pie² x 0.0929. 2024-25 incluye Terrafina (activos no estratégicos)
   occupancy: 'ocupación al cierre del total de propiedades (2024-25: ponderada operativo + no estratégico)'
   noi: utilidad bruta (ingreso neto operativo)
-  ebitda: FFO + interés neto
+  ebitda: FFO reportado (después de la no controladora, sin comisión por incentivo) + interés neto; no es el EBITDA Ajustado de la emisora
   distribution_per_cbfi: distribución en efectivo del año (US$/CBFI, "actuales" de la guía); excluye distribuciones en CBFIs
   investment_properties: propiedades + otras propiedades de inversión + disponibles para la venta
   total_debt: porción circulante + largo plazo (balance)
   equity: capital atribuible a los tenedores de CBFIs
   minority_equity: Terrafina (consolidada desde ago-2024; 99.82% al cierre de 2025)
+  maintenance_capex: 'mejoras a propiedades + mejoras de inquilinos + comisiones por arrendamiento + rentas lineales (no son efectivo: 4.655 / 3.970 / 3.245 / 2.657 / 15.419)'
 trimestral:
   periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
   ingresos: [88.507, 89.737, 122.289, 151.986, 158.144, 159.698, 161.799, 165.555, 178.261, 176.962, 176.43]
@@ -65,9 +66,7 @@ fuentes:
 - https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1535923_1721_1.pdf
 - https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1553281_1721_1.pdf
 - https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1576528_1721_1.pdf
-- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1576528_1721_1.pdf):'
 - https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1596886_1721_1.pdf
-- 'https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1596886_1721_1.pdf):'
 - https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1597247_1622_1.pdf
 - https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1597256_1622_1.pdf
 - https://www.bmv.com.mx/docs-pub/eventfid/eventfid_1600478_2157_1.pdf

@@ -25,3 +25,15 @@ avisos:
       Conclave los publica, son iguales para todas las casas y no se modifican. Tu casa pone supuestos, macro y valuación.
       Corre `python -m tools.consenso traer A2` y lee rondas/A2/LEEME.md. Si ya habías empezado un modelo, ahí dice qué hacer.
       Fechas y emisoras no cambian. También está publicada la base histórica de 55 emisoras, en historicos/.
+  - id: 3
+    fecha: 2026-12-28
+    tipo: ronda_abierta
+    ronda: A3
+    vigente_hasta: 2027-01-22
+    huella: 8c641460140b
+    titulo: "Ronda A3 abierta: entrega a más tardar el 22 de enero de 2027"
+    texto: |
+      Se abre la ronda A3 con cinco emisoras: AC, PEOLES, GENTERA, FIBRAPL y OMA.
+      Corte de la información: 24 de diciembre de 2026. Cierre: 22 de enero de 2027.
+      Los históricos son oficiales y no se modifican. Tu casa pone supuestos, macro, costo de capital y valuación.
+      Si aún no entregas A2, termínala primero. Corre `python -m tools.consenso traer A3` y lee rondas/A3/LEEME.md.

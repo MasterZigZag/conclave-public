@@ -1,0 +1,94 @@
+# GENTERA - MODELO BASE DE LA RONDA A3 (corte 2026-12-24). HISTÓRICOS OFICIALES de Conclave: no se cambian.
+# Millones de MXN, salvo por acción. No cambies `meta` (salvo analyst y last_update), `historical` ni lo capturado en `market`.
+# Todo null es tu juicio. Fuentes: datos_gentera.md
+#
+# DEFINICIONES COMUNES (obligatorias, para que las casas sean comparables)
+#  * `market.book_equity` y `equity` = capital contable de la CONTROLADORA. El dividendo pagado el 13-nov-2026 ya está descontado: no lo restes otra vez.
+#  * Es capital contable, no tangible: incluye crédito mercantil (4,573 al 30-sep-2026).
+#  * Cartera = cartera total (etapas 1, 2 y 3). Activos productivos = efectivo e inversiones + cartera total, al cierre del año.
+#  * Captación = captación tradicional: no incluye títulos emitidos ni préstamos de bancos.
+#  * Margen financiero antes de estimaciones preventivas. Otros ingresos = intermediación + otros ingresos (egresos) + asociadas.
+#  * UN = participación controladora. La no controladora incluye ConCrédito hasta jun-2025 y después, sobre todo, el 50% de Aterna.
+#
+# EL MOTOR proyecta desde el cierre de 2025, no desde `market`. `book_equity` solo es el punto de partida del ingreso residual
+# (no incluye la utilidad del 4T26); el P/VL usa el capital proyectado. Si dejas en null other_income_growth, buybacks,
+# share_change o minority_pct_net_income, usa 0 SIN avisar; en loans_to_assets y earning_assets_to_assets usa la razón de 2025.
+
+meta:
+  ticker: GENTERA
+  serie: "*"
+  name: "Gentera, S.A.B. de C.V."
+  sector: financiero
+  model_type: banco
+  currency: MXN
+  units: millones
+  analyst: null               # el id de tu casa
+  last_update: 2026-12-24
+  projection_years: 6
+
+market:
+  price: 40.0                # cierre del corte, Yahoo Finance
+  price_currency: MXN
+  price_date: 2026-12-24
+  balance_date: 2026-09-30
+  shares_outstanding: 1579.243876   # millones
+  book_equity: 39199   # capital contable de la controladora, al corte; puente en datos_gentera.md, sección 4
+  # TU ESTIMADO: dividendo por acción de los próximos 12 meses, en MXN.
+  dividends_ntm_per_share: null
+
+historical:                    # OFICIAL. No se cambia.
+  source: "Conclave, datos_gentera.md"
+  years: [2021, 2022, 2023, 2024, 2025]
+  loans: [46238, 53685, 65167, 82742, 93599]   # Cartera total
+  deposits: [15151, 16278, 18010, 21710, 23369]   # Captación
+  total_assets: [70272, 74954, 86619, 106829, 120513]   # Activo total
+  earning_assets: [60088, 65742, 76561, 97398, 111335]   # Activos productivos
+  equity: [21234, 23584, 25735, 31097, 35609]   # Capital controlador
+  net_interest_income: [20478, 24590, 26860, 32934, 40489]   # Margen financiero
+  fee_income: [1027, 1863, 2875, 4651, 6117]   # Comisiones netas
+  other_income: [850, 103, 825, 656, 1048]   # Otros ingresos
+  operating_expenses: [14659, 14941, 17027, 19818, 23644]   # Gastos de operación
+  provisions: [3882, 5320, 6474, 9200, 11195]   # Estimaciones preventivas
+  tax: [1005, 1819, 2007, 2761, 4295]   # Impuestos
+  minority_net_income: [278, 104, 330, 457, 305]   # UN no controladora
+  net_income: [2347, 4554, 4722, 6005, 8215]   # UN controladora
+  dps: [0.0, 0.5923, 1.1527, 1.1956, 1.5209]   # Dividendo por acción
+  shares: [1587.59, 1582.74, 1579.24, 1579.24, 1579.24]   # Acciones (mn)
+
+# TODO TU JUICIO. Escalar o lista con 6 valores (2026E-2031E).
+assumptions:
+  loan_growth: [null, null, null, null, null, null]      # crecimiento de la cartera total
+  deposit_growth: [null, null, null, null, null, null]   # crecimiento de la captación
+  nim: [null, null, null, null, null, null]              # margen financiero / activos productivos promedio de dos cierres
+  loans_to_assets: null            # cartera total / activo total
+  earning_assets_to_assets: null   # activos productivos / activo total
+  fee_growth: null
+  other_income_growth: null
+  cost_to_income: null             # gasto / (margen + comisiones + otros ingresos)
+  cost_of_risk: null               # estimaciones / cartera promedio de dos cierres
+  tax_rate: null
+  minority_pct_net_income: null    # no controladora / utilidad después de impuestos
+  payout_ratio: null
+  buybacks: null
+  share_change: null
+  rwa_density: null                # opcional: solo se usa para estimar el índice de capital
+  rationale: {growth: null, nim: null, credit_quality: null, efficiency: null}
+
+valuation:
+  # Ke: directo en research/config.yaml (ke_mxn_fijo, nominal en MXN) o CAPM con estos campos.
+  # TASAS Y TIPO DE CAMBIO: los elige tu casa, al corte y con fuente. Escríbelos AQUÍ; si participas en A1, no edites research/macro/ antes
+  # del cierre de A1 (16-ene-2027): cambiaría los precios objetivo que ya enviaste.
+  # Con Ke directo, estos tres no mueven el resultado, pero el motor los pide: pon tu referencia.
+  risk_free_usd: null
+  mature_erp: null
+  country_risk_premium: null
+  inflation_mx: null           # inflación de largo plazo de México, para pasar el Ke entre pesos y dólares
+  inflation_us: null           # ídem, EUA
+  country_risk_lambda: null
+  beta: null
+  specific_risk_premium: null  # se SUMA al Ke, también cuando lo fijas directo; pon 0 si no aplicas prima
+  terminal_growth: null
+  sustainable_roe: null        # ROE del P/VL justificado; si BORRAS la línea, el motor usa el del último año proyectado
+  multiples: {pe_target: null} # opcional: si no usas P/U, borra la línea
+  weights: {residual_income: null, pbv: null}   # deben sumar 1; agrega pe si capturas pe_target
+  rationale: null

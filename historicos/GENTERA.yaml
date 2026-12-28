@@ -7,10 +7,10 @@ sector: financiero
 tipo: banco
 moneda: MXN
 unidades: millones
-ronda: null
+ronda: A3
 actualizado: '2026-12-28'
 verificacion:
-  documento_oficial: pendiente
+  documento_oficial: 'cotejado 2026-12-28, con los reportes enviados a la BMV: 2021-2025 y 1T24-3T26. Se corrigieron las acciones de 2021'
   cruce_yahoo:
     coincide: 24
     difiere: 0
@@ -31,7 +31,7 @@ anual:
   minority_net_income: [278, 104, 330, 457, 305]
   net_income: [2347, 4554, 4722, 6005, 8215]
   dps: [0.0, 0.5923, 1.1527, 1.1956, 1.5209]
-  shares: [1592.86, 1582.74, 1579.24, 1579.24, 1579.24]
+  shares: [1587.59, 1582.74, 1579.24, 1579.24, 1579.24]
 notas:
   loans: cartera total
   deposits: 'captación tradicional (2021: captación 5,488 + instituciones 9,663)'
@@ -47,7 +47,7 @@ notas:
   minority_net_income: participación no controladora (ConCrédito hasta jun-2025 y Aterna 50%)
   net_income: 'UN controladora (incluye discontinuadas: -184 en 2021, +182 en 2022)'
   dps: 'dividendo pagado en el año: 2021 sin dividendo; 2022 0.2957+0.2966; 2023 0.5760+0.5767; 2024 2x0.5978; 2025 2x0.7604'
-  shares: acciones en circulación al cierre
+  shares: acciones en circulación al cierre (2021 después de cancelar 5.263 mn en abril)
 trimestral:
   periodos: [1T24, 2T24, 3T24, 4T24, 1T25, 2T25, 3T25, 4T25, 1T26, 2T26, 3T26]
   ingresos_por_intereses: [9345, 9693, 10210, 10984, 11206, 11805, 12421, 12961, 12704, 12967, 13247]

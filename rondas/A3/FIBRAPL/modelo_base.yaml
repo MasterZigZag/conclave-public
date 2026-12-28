@@ -1,0 +1,100 @@
+# FIBRAPL - MODELO BASE DE LA RONDA A3 (corte 2026-12-24). HISTÓRICOS OFICIALES de Conclave: no se cambian.
+# Millones de USD, salvo por CBFI. No cambies `meta` (salvo analyst y last_update), `historical` ni lo capturado en `market`.
+# Todo null es tu juicio. Fuentes: datos_fibrapl.md
+#
+# DEFINICIONES COMUNES (obligatorias, para que las casas sean comparables)
+#  * `ebitda` = FFO reportado + interés neto. Ese FFO ya va DESPUÉS de la no controladora: no hay serie `minority_ffo` y no hay que volver a restarla.
+#  * FFO sin comisión por incentivo. La comisión se ha pagado con CBFIs: 25.06 mn aprobados y sin emitir al 30-sep-2026, fuera de `shares_outstanding`.
+#  * `maintenance_capex` = mejoras a propiedades + mejoras de inquilinos + comisiones por arrendamiento + rentas lineales (estas últimas no son efectivo; desglose en la sección 5).
+#  * El AFFO del motor = FFO - `maintenance_capex`. No es el AFFO que reporta la emisora: ambos están en la hoja de datos.
+#  * `distribution_per_cbfi` = solo efectivo, en USD, asignada al ejercicio. Parte de la distribución se ha pagado además en CBFIs.
+#  * Propiedades a valor razonable, con las no estratégicas y las disponibles para la venta. Deuda = balance, sin negocios en conjunto.
+#  * El NAV del motor ya suma los otros activos netos de 2025 (187.3), que incluyen los negocios en conjunto (191.2) netos de su deuda: no agregues esa deuda en `net_debt_adjustment` ni sumes otra vez su valor.
+#  * La razón de 2025 de `admin_pct_revenue` (10.9%) ya resta 11.0 de la no controladora; sin ellos es 9.2%. Si además capturas `minority_pct_ffo`, la restas dos veces.
+#  * Terrafina se consolida desde ago-2024: el ingreso por m² de 2025 que usa el motor parte de los ABR de cierre de 2024 y 2025.
+#  * `net_debt` solo entra al cap rate implícito; el NAV y las distribuciones parten del cierre de 2025 y de tus supuestos.
+#
+# EL MOTOR proyecta desde el cierre de 2025, no desde `market`. Si dejas en null development_capex, debt_change,
+# property_revaluation, equity_issuance, cbfi_change o minority_pct_ffo, usa 0 SIN avisar; en noi_margin y admin_pct_revenue usa la razón de 2025.
+
+meta:
+  ticker: FIBRAPL
+  serie: "14"
+  name: "FIBRA Prologis (Fideicomiso Irrevocable 1721 Banco Actinver)"
+  sector: fibras
+  model_type: fibra
+  currency: USD
+  units: millones
+  analyst: null               # el id de tu casa
+  last_update: 2026-12-24
+  projection_years: 6
+
+market:
+  price: 89.53                # cierre del corte, Yahoo Finance
+  price_currency: MXN
+  price_date: 2026-12-24
+  balance_date: 2026-09-30
+  shares_outstanding: 1668.20431   # millones de CBFIs
+  net_debt: 2308.2   # al corte; puente en datos_fibrapl.md, sección 4
+  minority_interest: 1.976   # participación no controladora en libros al 30-sep-2026
+  # TU ESTIMADO: distribución por CBFI de los próximos 12 meses, en USD.
+  dividends_ntm_per_share: null
+
+historical:                    # OFICIAL. No se cambia.
+  source: "Conclave, datos_fibrapl.md"
+  years: [2021, 2022, 2023, 2024, 2025]
+  gla_m2: [3960.8, 4046.2, 4352.5, 8090.7, 8083.5]   # ABR (miles de m²)
+  occupancy: [0.979, 0.986, 0.997, 0.961, 0.964]   # Ocupación al cierre
+  total_revenue: [241.862, 274.974, 314.627, 452.519, 645.196]   # Ingresos totales
+  noi: [210.097, 239.184, 269.619, 383.754, 560.647]   # NOI
+  ebitda: [182.618, 205.548, 230.649, 316.894, 490.309]   # EBITDA
+  net_interest_expense: [37.517, 44.263, 23.257, 47.633, 114.323]   # Interés neto
+  maintenance_capex: [31.865, 36.56, 38.482, 46.56, 75.562]   # Capex de mantenimiento
+  distribution_per_cbfi: [0.1075, 0.1147, 0.13, 0.141, 0.15]   # Distribución por CBFI
+  investment_properties: [3476.131, 3890.657, 4940.685, 9022.232, 9358.847]   # Propiedades de inversión
+  cash: [16.695, 139.689, 196.692, 111.323, 114.353]   # Caja
+  total_debt: [1061.048, 924.555, 919.601, 2263.374, 2447.166]   # Deuda
+  equity: [2424.912, 3098.541, 4230.916, 6824.761, 7208.971]   # Patrimonio controlador
+  minority_equity: [0, 0, 0, 218.054, 4.363]   # Participación no controladora
+  cbfis: [856.419497, 1021.869492, 1155.323953, 1605.627494, 1640.854396]   # CBFIs (mn)
+
+# TODO TU JUICIO. Escalar o lista con 6 valores (2026E-2031E).
+assumptions:
+  gla_growth: [null, null, null, null, null, null]         # crecimiento del ABR al cierre
+  occupancy: [null, null, null, null, null, null]          # ocupación al cierre (0-1)
+  rent_growth: [null, null, null, null, null, null]        # crecimiento del ingreso total por m² ocupado
+  noi_margin: null                 # NOI / ingresos totales
+  admin_pct_revenue: null          # (NOI - EBITDA) / ingresos totales
+  minority_pct_ffo: null           # parte del FFO que va a la no controladora
+  cost_of_debt: null               # sobre la deuda inicial del año
+  cash_yield: null
+  maintenance_capex_pct_noi: null  # define el AFFO del motor
+  development_capex: null          # monto por año; una venta de propiedades va en negativo. No mueve el ABR: eso va en gla_growth
+  property_revaluation: null
+  payout_affo: null                # distribución en efectivo / AFFO del motor
+  debt_change: null
+  equity_issuance: null            # solo emisiones que entran en efectivo; los CBFIs dados como distribución o comisión van en cbfi_change
+  cbfi_change: null                # millones por año, incluidos los que se entreguen como distribución o comisión
+  rationale: {rents: null, occupancy: null, pipeline: null}
+
+valuation:
+  # Ke: directo en research/config.yaml (ke_mxn_fijo, nominal en MXN) o CAPM con estos campos.
+  # TASAS Y TIPO DE CAMBIO: los elige tu casa, al corte y con fuente. Escríbelos AQUÍ; si participas en A1, no edites research/macro/ antes
+  # del cierre de A1 (16-ene-2027): cambiaría los precios objetivo que ya enviaste.
+  # Con Ke directo, estos tres no mueven el resultado, pero el motor los pide: pon tu referencia.
+  risk_free_usd: null
+  mature_erp: null
+  country_risk_premium: null
+  inflation_mx: null           # inflación de largo plazo de México, para pasar el Ke entre pesos y dólares
+  inflation_us: null           # ídem, EUA
+  country_risk_lambda: null
+  beta: null
+  specific_risk_premium: null  # se SUMA al Ke, también cuando lo fijas directo; pon 0 si no aplicas prima
+  fx_spot: null                # pesos por dólar al corte: tu elección
+  fx_12m: null                 # pesos por dólar a 12 meses: tu pronóstico; convierte el precio objetivo
+  terminal_growth: null        # de las distribuciones, nominal en la moneda del modelo
+  mid_year: true
+  cap_rate: null               # NAV: sobre el NOI de los 12 meses siguientes a la fecha objetivo
+  affo_yield_target: null      # sobre el AFFO por CBFI de los 12 meses siguientes a la fecha objetivo
+  weights: {ddm: null, nav: null, affo_yield: null}   # deben sumar 1; si no usas un método, quita su peso y su parámetro
+  rationale: null
