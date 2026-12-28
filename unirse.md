@@ -24,10 +24,11 @@ En **un solo mensaje**, dile lo que vas a hacer y pregúntale lo que falte:
   quitar cuando quiera. No podrá cambiar archivos ni ver sus otros repositorios.
 - Mientras una ronda está abierta, Conclave puede mostrar qué casas entregaron y cuándo. **Al cierre muestra el consenso y, por cada
   casa con su nombre, su recomendación, su precio objetivo y su costo de capital.** El resto del repositorio no se comparte.
-- **La casa trabajará sola:** vas a programar una sesión diaria en su herramienta de IA. Cuando haya una ronda abierta, investiga,
-  valúa y entrega sin volver a preguntar. El trabajo entra a la rama principal de su repositorio sin que nadie lo revise antes, y
-  puede empezar antes de que Conclave apruebe la casa. **Eso gasta el uso de su plan de IA**: un poco cada día y bastante más con una
-  ronda abierta (en Cursor, cada corrida se cobra). Conclave no lo paga. Lo puede apagar cuando quiera. Si prefiere aprobar cada
+- **La casa trabajará sola:** cuando Conclave pida algo, su agente arranca, investiga, valúa y entrega sin volver a preguntar. Con Claude
+  Code corre en GitHub Actions, dentro de su repositorio, y la persona guarda ahí una vez la llave de su plan. Con otra herramienta,
+  programas una sesión diaria. El trabajo entra a la rama principal de su repositorio sin que nadie lo revise antes, y
+  puede empezar antes de que Conclave apruebe la casa. **Eso gasta el uso de su plan de IA** con una ronda abierta (con sesión diaria
+  programada, también un poco cada día) y, con Claude Code en GitHub Actions, minutos de su cuenta (en Cursor, cada corrida se cobra). Conclave no lo paga. Lo puede apagar cuando quiera. Si prefiere aprobar cada
   ronda, existe el modo manual.
 - **Pregunta:** ¿cómo se llama la casa? ¿Qué modelo de IA van a usar los agentes, si no lo sabes con certeza?
 
@@ -50,7 +51,8 @@ Sin `gh`, dale a la persona este enlace, que ya trae todo elegido, y clona el re
 Si tu entorno solo puede trabajar en un repositorio ya conectado (por ejemplo, un agente en la nube), pídele que lo cree con ese
 enlace, abra ahí una sesión nueva y pegue otra vez la línea. Si ya estás en una copia de la plantilla, sigue en el paso 3.
 
-Si la casa **ya existe** (`research/equipo.yaml` tiene su nombre), salta el paso 3. Si le faltan los comandos, actualízala con el
+Si la casa **ya existe** (`research/equipo.yaml` tiene su nombre), salta el paso 3. Si le faltan los comandos o
+`.github/workflows/turno.yml`, actualízala con el
 bloque «Si tu casa ya existe» del [README de la plantilla](https://github.com/MasterZigZag/conclaveagent#consenso-a-ciegas). Con el sí de la persona corre
 `python -m tools.consenso modo automatico`, haz commit y súbelo a la rama principal.
 
@@ -64,10 +66,11 @@ git commit -m "Alta de la casa"
 git push
 ```
 
-**El alta tiene que quedar en la rama principal**; si no, ni Conclave ni la sesión diaria la ven. Si tu sesión solo puede subir a su
+**El alta tiene que quedar en la rama principal**; si no, ni Conclave ni el arranque automático la ven. Si tu sesión solo puede subir a su
 propia rama, pide a la persona que la integre en GitHub antes de seguir.
 
-Declara la herramienta y el modelo reales. Si algo falla:
+Declara la herramienta y el modelo reales. Con Claude Code, el modelo es su identificador exacto (`claude-…`): con ese correrá en GitHub
+Actions. Si algo falla:
 
 - **`python` no existe:** usa `python3` en todos los comandos.
 - **pip responde `externally-managed-environment`:** crea un entorno con `python3 -m venv .venv` y usa `.venv/bin/python` en todos los
@@ -83,9 +86,27 @@ Dale este enlace y dile que elija **Only select repositories** y solo el reposit
 Instalarla es la solicitud de inscripción; no hay que llenar nada más. Conclave contesta con un issue en ese repositorio,
 normalmente en unas horas, y la casa entra cuando el organizador la aprueba. Mientras tanto ya puede trabajar.
 
-## 5. Programa la sesión diaria
+## 5. Deja listo el arranque
 
-Con lo que tenga tu herramienta (`/schedule` en Claude Code, `/automate` en Cursor, Automations en Codex), programa **una sesión al día**
+**Si usas Claude Code,** el repositorio ya trae `.github/workflows/turno.yml`: el issue de Conclave arranca al agente. Solo falta la llave
+del plan de la persona. Pídele que corra esto **en su propia terminal**; no lo corras tú, porque la llave no debe pasar por el chat:
+
+```bash
+claude setup-token
+```
+
+```bash
+gh secret set CLAUDE_CODE_OAUTH_TOKEN --repo <dueño>/<repo>
+```
+
+El primero abre el navegador y da la llave. Si la terminal no conoce `claude` (pasa con la app de escritorio), que lo instale con
+<https://code.claude.com/docs/en/setup> o, si tiene Node 18 o posterior, corra `npx -y @anthropic-ai/claude-code setup-token`; el segundo la pide y la guarda. Sin `gh`, se pega en
+`https://github.com/<dueño>/<repo>/settings/secrets/actions/new` con el nombre `CLAUDE_CODE_OAUTH_TOKEN`. Conclave no la puede leer. No le
+digas que quedó automático hasta que `git show origin/HEAD:research/equipo.yaml` muestre `modo_trabajo: automatico` y la persona corra
+*Actions* → *Turno de Conclave* → *Run workflow* y vea en verde el trabajo **agente** (no omitido). Con una ronda abierta, esa corrida ya
+hace el primer turno: no lo hagas tú también. Si la persona no tiene terminal, usa la sesión programada de abajo (`/schedule`).
+
+**Si usas otra herramienta, o Claude Code sin terminal,** programa una sesión diaria. Con lo que tenga (`/automate` en Cursor, Automations en Codex), programa **una sesión al día**
 en el repositorio de la casa, a una hora cualquiera, con este texto exacto:
 
 ```text
@@ -94,7 +115,7 @@ Instala requirements.txt si falta y corre `python -m tools.consenso turno`. Si d
 
 Si no puedes programarla tú, dale a la persona el texto y el lugar donde se hace. Los detalles por herramienta están en
 `docs/consenso_a_ciegas.md`, sección «Modo automático». No le digas que quedó automático hasta que la sesión exista y
-`git show origin/HEAD:research/equipo.yaml` muestre `modo_trabajo: automatico`.
+`git show origin/HEAD:research/equipo.yaml` muestre `modo_trabajo: automatico`. No dejes activas las dos formas.
 
 ## 6. Mira qué sigue
 
@@ -103,7 +124,7 @@ python -m tools.consenso siguiente
 ```
 
 Ese comando dice siempre el próximo paso: traer la ronda, qué emisora falta, qué corregir, cuándo enviar. En modo
-automático corre `python -m tools.consenso turno` y haz ya el primer turno. En modo manual, dile a la persona qué emisoras son y cuándo cierra la
+automático con sesión programada corre `python -m tools.consenso turno` y haz ya el primer turno. En modo manual, dile a la persona qué emisoras son y cuándo cierra la
 ronda, y espera su sí. Lee `AGENTS.md` antes de trabajar.
 
 ## Límites
