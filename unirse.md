@@ -114,7 +114,9 @@ Instala requirements.txt si falta y corre `python -m tools.consenso turno`. Si d
 ```
 
 Si no puedes programarla tú, dale a la persona el texto y el lugar donde se hace. Los detalles por herramienta están en
-`docs/consenso_a_ciegas.md`, sección «Modo automático». No le digas que quedó automático hasta que la sesión exista y
+`docs/consenso_a_ciegas.md`, sección «Modo automático». No le digas que quedó automático hasta que una
+corrida de prueba responda «SIN TRABAJO» o «TRABAJA» (en Claude Code en la nube, la tarea que creas tú puede quedar sin repositorio: que la
+persona lo elija en <https://claude.ai/code/routines>) y
 `git show origin/HEAD:research/equipo.yaml` muestre `modo_trabajo: automatico`. No dejes activas las dos formas.
 
 ## 6. Mira qué sigue
