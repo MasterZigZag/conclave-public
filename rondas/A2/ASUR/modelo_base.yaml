@@ -1,0 +1,107 @@
+# ASUR - MODELO BASE DE LA RONDA A2 (corte 2026-12-24). DATOS PROPIOS: las cifras las investiga y captura tu casa.
+# Millones de MXN, salvo por acción. No cambies `meta` (salvo analyst y last_update), el precio, las fechas ni los años.
+# Todo null se llena: con un dato que tenga fuente en fuentes.md, o con tu juicio explicado.
+#
+# DEFINICIONES COMUNES (obligatorias, para que las casas sean comparables)
+#  * Deuda (`total_debt` y `net_debt`) CON pasivos por arrendamiento (IFRS 16); caja con inversiones de corto plazo.
+#  * Gasto financiero neto = gasto por intereses, incluidos los de arrendamientos, - productos financieros. SIN efecto cambiario,
+#    que va en `other_income` (ganancia positiva, pérdida negativa). Si la emisora los reporta juntos, sepáralos.
+#  * Ingresos SIN servicios de construcción (IFRIC 12). EBITDA reportado por la empresa.
+#  * Obligaciones con el concedente FUERA de `net_debt`: reconocerlas es juicio tuyo, con `valuation.net_debt_adjustment`.
+#    OBLIGATORIO: di en notas.md si las sumaste, por qué monto y por qué.
+#  * Capital de trabajo = cuentas por cobrar - proveedores. Activo fijo con concesiones, intangibles, derechos de uso y crédito mercantil.
+#
+# EL MOTOR proyecta desde el cierre de 2025, no desde `market`. Si dejas en null other_income, debt_change, buybacks,
+# share_change, acquisitions o minority_pct_net_income, usa 0 SIN avisar.
+
+meta:
+  ticker: ASUR
+  serie: "B"
+  name: "Grupo Aeroportuario del Sureste, S.A.B. de C.V."
+  sector: industriales
+  model_type: corporativo
+  currency: MXN
+  units: millones
+  analyst: null               # el id de tu casa
+  last_update: 2026-12-24
+  projection_years: 10
+
+market:
+  price: 502.15                # cierre del corte, Yahoo Finance
+  price_currency: MXN
+  price_date: 2026-12-24
+  balance_date: 2026-09-30
+  # DATO QUE INVESTIGAS: acciones en circulación al corte, netas de recompras y con fusiones ya efectivas.
+  shares_outstanding: null
+  # DATO QUE INVESTIGAS: deuda neta al 30-sep-2026, más los dividendos y recompras pagados entre esa fecha y el corte,
+  # más o menos otras operaciones de capital ya liquidadas. No sumes el flujo generado después. Muestra el puente en notas.md.
+  net_debt: null
+  # TU JUICIO: a libros o a valor de mercado; explica.
+  minority_interest: null
+  # TU JUICIO: asociadas y activos que no están en el EBITDA.
+  investments_associates: null
+  # TU ESTIMADO: dividendo por acción de los próximos 12 meses, en MXN.
+  dividends_ntm_per_share: null
+
+historical:                    # últimos tres años completos; lo que no encuentres de 2021-2022 queda en null
+  source: null                 # documentos de donde salen los datos
+  years: [2021, 2022, 2023, 2024, 2025]
+  revenue: [null, null, null, null, null]   # ingresos
+  ebitda: [null, null, null, null, null]
+  d_and_a: [null, null, null, null, null]   # depreciación y amortización
+  net_interest_expense: [null, null, null, null, null]   # positivo = gasto
+  other_income: [null, null, null, null, null]   # antes de impuestos: efecto cambiario y otros; null solo si no aplica
+  tax: [null, null, null, null, null]   # causado + diferido
+  minority_net_income: [null, null, null, null, null]   # utilidad de la no controladora
+  net_income: [null, null, null, null, null]   # utilidad de la controladora
+  dps: [null, null, null, null, null]   # opcional: dividendo por acción pagado en el año
+  capex: [null, null, null, null, null]   # flujo de inversión del año
+  cash: [null, null, null, null, null]   # al cierre
+  total_debt: [null, null, null, null, null]   # al cierre
+  net_working_capital: [null, null, null, null, null]   # al cierre
+  net_ppe: [null, null, null, null, null]   # al cierre
+  minority_equity: [null, null, null, null, null]   # al cierre, en libros
+  equity: [null, null, null, null, null]   # capital de la controladora al cierre
+  shares: [null, null, null, null, null]   # millones
+
+# TODO TU JUICIO. Escalar o lista con 10 valores (2026E-2035E).
+assumptions:
+  revenue_growth: [null, null, null, null, null, null, null, null, null, null]
+  ebitda_margin: [null, null, null, null, null, null, null, null, null, null]
+  d_and_a_pct_revenue: null
+  capex_pct_revenue: null
+  nwc_pct_revenue: null
+  tax_rate: null
+  cost_of_debt: null
+  cash_yield: null
+  minority_pct_net_income: null
+  minority_payout: null
+  payout_ratio: null
+  other_income: null
+  debt_change: null
+  buybacks: null
+  share_change: null
+  acquisitions: null
+  rationale: {revenue: null, margins: null, capex: null}
+
+valuation:
+  # Ke: directo en research/config.yaml (ke_mxn_fijo, nominal en MXN) o CAPM con estos campos.
+  # TASAS Y TIPO DE CAMBIO: los elige tu casa, al corte y con fuente. Escríbelos AQUÍ; no edites research/macro/ antes
+  # del cierre de A1 (16-ene-2027): cambiaría los precios objetivo que ya enviaste.
+  # Con Ke directo, estos tres no mueven el resultado, pero el motor los pide: pon tu referencia.
+  risk_free_usd: null
+  mature_erp: null
+  country_risk_premium: null
+  inflation_mx: null           # inflación de largo plazo de México, para pasar el Ke entre pesos y dólares
+  inflation_us: null           # ídem, EUA
+  country_risk_lambda: null
+  beta: null
+  specific_risk_premium: null
+  cost_of_debt_pre_tax: null
+  marginal_tax_rate: null
+  target_debt_to_capital: null
+  terminal_growth: null
+  mid_year: true
+  multiples: {ev_ebitda_target: null, pe_target: null}
+  weights: {dcf: null, ev_ebitda: null}   # deben sumar 1
+  rationale: null

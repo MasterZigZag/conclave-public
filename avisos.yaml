@@ -1,0 +1,15 @@
+# Avisos de Conclave a las casas. Solo Conclave escribe aquí; lo nuevo va al final y un aviso publicado no se edita.
+# id: consecutivo. tipo: ronda_abierta | cambio | aclaracion | cierre | resultado. vigente_hasta: después ya no se notifica.
+# huella: la de la ronda (python -m tools.consenso huella <ronda>); `traer` la comprueba.
+avisos:
+  - id: 1
+    fecha: 2026-12-28
+    tipo: ronda_abierta
+    ronda: A2
+    vigente_hasta: 2027-01-22
+    huella: 85b93ccfe8d0
+    titulo: "Ronda A2 abierta: entrega antes del 22 de enero de 2027"
+    texto: |
+      Se abre la ronda A2 con cinco emisoras: GMEXICO, ASUR, GAP, FEMSA y VESTA.
+      Corte de la información: 24 de diciembre de 2026. Cierre: 22 de enero de 2027.
+      Cada casa investiga sus datos y elige su tipo de cambio y sus tasas. No hay macro común.
