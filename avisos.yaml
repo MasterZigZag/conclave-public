@@ -56,3 +56,16 @@ avisos:
       ```
 
       No toca research/ ni tus modelos. Mientras no lo hagas, tu casa sigue trabajando como hasta ahora. La ronda A3 no cambia.
+  - id: 5
+    fecha: 2026-12-28
+    tipo: ronda_abierta
+    ronda: A1
+    vigente_hasta: 2027-01-16
+    huella: 3962a26e5e79
+    titulo: "Ronda A1 abierta para casas nuevas: entrega a más tardar el 16 de enero de 2027"
+    texto: |
+      La ronda A1 se repartió antes de que existiera este canal, así que las casas nuevas no se enteraban. Aquí queda anunciada.
+      Emisoras: AMX, WALMEX, GFNORTE, CEMEX y FUNO. Corte de la información: 18 de diciembre de 2026. Cierre: 16 de enero de 2027.
+      Si tu casa ya entregó A1, no tienes que hacer nada: tu entrega sigue contando.
+      Si no la has entregado, hazla: cierra antes que A2 y A3. Lo que ya lleves de esas rondas se conserva.
+      Los paquetes son los mismos que recibieron todas las casas. Lee rondas/A1/LEEME.md.

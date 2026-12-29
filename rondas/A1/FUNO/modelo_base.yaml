@@ -1,0 +1,257 @@
+# Modelo FIBRA FUNO (Fibra Uno, serie 11) - BASE COMÚN DEL PAQUETE DE INSUMOS (fecha de corte 2026-12-18)
+# Cifras en millones de MXN; ABR en miles de m². Los bloques `meta`, `market` (salvo los null) e `historical` son DATOS
+# REPORTADOS, iguales para todas las casas: no los cambies. Los null y los bloques `assumptions` y `valuation` son tu juicio.
+# Detalle y fuentes de cada cifra: datos_funo.md (misma carpeta del paquete).
+#
+# CONVENCIONES COMUNES (para que los estimados de todas las casas sean comparables):
+#   * "total_revenue" = "Ingresos totales" del estado de resultados (rentas, mantenimiento, dividendos de derechos
+#     fiduciarios, ingresos de activos financieros de propiedades y comisiones).
+#   * "noi" = NOI QUE REPORTA FUNO = ingresos totales - gastos corporativos y de administración - gastos de
+#     mantenimiento - predial - seguros. Va DESPUÉS del gasto corporativo y ANTES de los honorarios del asesor.
+#     No es el NOI a nivel propiedad (3T26: 6,876.2 a nivel propiedad contra 6,374.2 reportado).
+#   * "ebitda" = "Utilidad antes de gastos e ingresos por intereses" = NOI - honorarios del asesor (2021-2025).
+#     COMISIÓN DEL ASESOR: la diferencia NOI - EBITDA de 2021-2025 son los honorarios del asesor (882.1 / 920.2 /
+#     1,013.9 / 982.6 / 1,056.2). El asesor se internalizó con efectos al 1-ene-2026: en 9M26 el estado de resultados
+#     ya no trae esa línea y NOI = EBITDA (18,202.6).
+#   * "net_interest_expense" = gastos por intereses - ingresos por intereses. No incluye resultado cambiario,
+#     valuación de derivados ni amortización de comisiones bancarias; 2023 excluye 168.9 de liquidación anticipada
+#     de instrumentos (FUNO tampoco lo incluye en su FFO).
+#   * FFO: EBITDA - interés neto - "minority_ffo" = FFO QUE REPORTA FUNO ("consistente con AMEFIBRA"), después de
+#     la participación no controladora; cuadra en 2021-2025 y en 9M26 (0.1 de redondeo). Ese FFO excluye (suma de vuelta) la
+#     provisión del plan de compensación en CBFIs y la amortización de comisiones bancarias. Es el "FFO atribuible"
+#     del motor.
+#   * AFFO Y CAPEX DE MANTENIMIENTO: hay dos definiciones y NO coinciden.
+#       - AFFO que reporta FUNO = FFO + utilidad en venta de propiedades; desde 2026 además resta el "ajuste NEXT
+#         capex de mantenimiento y comisión mercantil". No resta capex del resto del portafolio.
+#       - AFFO del motor = FFO atribuible - capex de mantenimiento x (1 - minoritario).
+#     "maintenance_capex" histórico = "inversión en portafolio operativo" de los suplementos (expansiones y mejoras,
+#     consolidada): es la serie reportada más cercana, pero FUNO no la resta en su AFFO. Por eso el AFFO histórico que
+#     muestra el motor NO es el AFFO reportado (el reportado está en datos_funo.md). El AFFO proyectado de tu envío es
+#     el del motor, con el capex de mantenimiento que tú supongas; `affo_yield_target` va sobre esa misma base.
+#     DATO DUDOSO: "maintenance_capex" 2022 = 967.0. El suplemento 4T22 lo rotula "Inversión 4T22" y no se pudo
+#     confirmar con fuente si es el año 2022 completo o solo el cuarto trimestre (los suplementos 1T22-3T22 no traen
+#     la tabla; el 1T23 rotula "Inversión 1T23" una cifra de un solo trimestre y desde el 2T23 dice "acumulada").
+#     Se deja como está en la fuente; 2023-2025 sí son acumulados del año. Detalle en datos_funo.md, sección 3.
+#   * "investment_properties" = propiedades de inversión a VALOR RAZONABLE (avalúo de terceros una vez al año y ajuste
+#     interno trimestral; desarrollos y terrenos a costo). El patrimonio está, por tanto, a valor razonable: el "NAV
+#     contable" del motor (patrimonio de la controladora / CBFIs) es el NAV por CBFI que publica FUNO (50.81 al 3T26).
+#     No incluye inversiones en asociadas (Torre Mayor, Torre Diana, Antea) ni activos financieros de propiedades:
+#     en el motor quedan en "otros activos netos", que es constante.
+#   * SALDO INICIAL 2025: "investment_properties" 2025 suma 12,358.7 de "activo disponible para la venta" y
+#     "total_debt" 2025 incluye 1,856.4 de pasivos relacionados con ese activo. Son las propiedades (Samara, Midtown
+#     Jalisco, Montes Urales 620) entregadas el 1-ene-2026 como pago de la internalización, sin efectivo. Salen del
+#     balance en 2026: cómo lo reflejas (development_capex, debt_change, equity_issuance) es parte de tu modelo.
+#   * "total_debt" = préstamos de corto y largo plazo del balance (a costo amortizado, netos de costos de transacción).
+#     No incluye derivados, intereses por pagar ni cuentas por pagar por adquisiciones.
+#   * "equity" = patrimonio de la CONTROLADORA; "minority_equity" = participación no controladora (Fibra NEXT se
+#     consolida desde nov-2025). FFO, AFFO y distribución por CBFI son los atribuibles a los tenedores de FUNO.
+#   * "distribution_per_cbfi" = distribuciones DEVENGADAS por los cuatro trimestres del año (la del 4T se paga en
+#     febrero del año siguiente), no las pagadas en el año calendario.
+#   * HECHOS ENTRE EL BALANCE Y EL CORTE (convención 1 de la ronda): el precio del 2026-12-18 es EX-DERECHO de la
+#     distribución del 3T26 (0.6800 por CBFI; 2,610.4 mn; ex-derecho 6-nov, pagada el 9-nov-2026). Por eso
+#     `market.net_debt` = deuda neta reportada al 30-sep-2026 (150,707.6) MÁS esa salida de caja ya ocurrida (2,610.4)
+#     = 153,318.0. FUNO no publicó avisos de recompra de CBFIs propios entre el 30-sep y el corte y el aviso de
+#     derechos del 29-oct-2026 paga sobre los mismos 3,838,823,784 CBFIs del balance: `shares_outstanding` no cambia.
+#     No se suma el flujo generado después del balance ni las distribuciones y recompras de Fibra NEXT frente a
+#     terceros (datos_funo.md, sección 5). En el motor fibra `market.net_debt` solo entra al cap rate implícito a
+#     precio actual; el NAV y el DDM parten de la serie `historical` (cierre de 2025) y de tus supuestos.
+#   * TIPO DE CAMBIO: el balance del 30-sep-2026 convierte la deuda en dólares a 17.8413 pesos por dólar; el FIX de la
+#     fecha de corte es 20.0927. Deuda por moneda y coberturas en datos_funo.md, sección 6.
+#   * BASE DE `rent_growth` EN EL MOTOR [D]: el motor aplica `rent_growth` al ingreso total por m² ocupado de 2025, que
+#     calcula como ingresos 2025 / (promedio del ABR de cierre 2024 y 2025 x promedio de la ocupación de cierre 2024 y
+#     2025) = 30,508.8 / (11,847.55 x 95.55%) = 2,695.0 MXN por m² ocupado al año. Cada año proyectado: ingresos =
+#     ese ingreso por m² x promedio del ABR inicial y final x promedio de la ocupación inicial y final. Hechos sobre esa
+#     base: el ABR de cierre de 2025 (12,558.6) es 12.8% mayor que el de 2024 (11,136.5) y Fibra NEXT, con el
+#     portafolio que aportó, se consolida desde nov-2025 (datos_funo.md, sección 8); el 1-ene-2026 salieron 259.9 mil m²
+#     por el pago en especie de la internalización (sección 9).
+#
+# QUÉ HACE EL MOTOR CON UN NULL O UN RENGLÓN BORRADO (modelo tipo fibra). El paquete no trae ningún valor por defecto; el
+# motor sí. Lista comprobada corriendo copias de este modelo con cada campo en null y borrado, en los dos caminos de
+# costo de capital (Ke directo y CAPM):
+#   * Un null DENTRO de una lista de `assumptions` (cualquier supuesto) -> el motor se detiene ("Falta el dato ...").
+#   * assumptions.gla_growth, occupancy, rent_growth, cost_of_debt, cash_yield, maintenance_capex_pct_noi, payout_affo:
+#     null escalar o renglón borrado -> el motor se detiene ("Falta el supuesto ...").
+#   * assumptions.noi_margin, admin_pct_revenue: null escalar o renglón borrado -> el motor NO se detiene; usa la razón
+#     de 2025 (NOI / ingresos 75.03%; (NOI - EBITDA) / ingresos 3.46%, año que todavía tiene honorarios del asesor) y
+#     solo lo dice en una alerta.
+#   * assumptions.development_capex, property_revaluation, debt_change, equity_issuance, cbfi_change, minority_pct_ffo:
+#     null escalar o renglón borrado -> el motor NO se detiene y usa 0 SIN avisar. (FUNO sí tiene participación no
+#     controladora en su FFO, serie `minority_ffo`: un 0 ahí es una decisión, no un dato.)
+#   * valuation.beta, terminal_growth: null o borrados -> el motor se detiene (también con Ke directo).
+#   * valuation.risk_free_usd, mature_erp, country_risk_premium: en null el motor se detiene; si BORRAS el renglón toma
+#     el valor del macro (igual que la palabra macro) SIN avisar.
+#   * valuation.country_risk_lambda, specific_risk_premium: en null el motor se detiene; si BORRAS el renglón toma
+#     "beta" (lambda = beta) y 0, respectivamente, SIN avisar.
+#   * valuation.mid_year: en null equivale a false (descuento a fin de año) SIN avisar; si BORRAS el renglón equivale a
+#     true.
+#   * valuation.cap_rate / affo_yield_target en null o borrados -> ese método no se calcula. Si su peso en `weights`
+#     trae un número distinto de 0, el motor se detiene ("Pesos para métodos inexistentes"); si su peso está en null,
+#     en 0 o borrado, el motor corre SIN avisar con los métodos restantes. El DDM se calcula siempre.
+#   * valuation.weights: un peso en null o en 0 saca ese método del precio objetivo SIN avisar, aunque su parámetro
+#     tenga valor; los pesos restantes deben sumar 1 o el motor se detiene. `weights` en null, borrado o con todos sus
+#     pesos en null -> el motor se detiene.
+#   * market.dividends_ntm_per_share: en null o borrado el motor NO se detiene: prorratea por tiempo las distribuciones
+#     por CBFI que proyecta tu modelo para 2026E y 2027E SIN avisar. DEBE SER UN NÚMERO (convención 8 de la ronda):
+#     `python -m tools.consenso verificar` rechaza el envío si sigue en null.
+#   * market.net_debt, minority_interest, shares_outstanding (son datos comunes: no los cambies): en null el motor se
+#     detiene; si se BORRA el renglón toma la deuda neta, la participación no controladora y los CBFIs del cierre de
+#     2025 de `historical` SIN avisar.
+#   * assumptions.rationale, valuation.rationale y meta.analyst: el motor no los revisa (corre con null o sin ellos).
+#   * valuation.net_debt_adjustment (opcional; convención 12(d) del LEEME de la ronda): si no agregas el renglón vale 0;
+#     un monto positivo resta valor (en el motor fibra, solo en el NAV); en null el motor se detiene ("Falta el dato ...")
+#     y con un texto también ("... debe ser numérico").
+# Llena todos de forma explícita (aunque tu decisión sea 0) y justifícalos.
+#
+# MECÁNICA DEL MOTOR FIBRA. Hechos de tools/modelo/fibra.py, comprobados corriendo copias de este modelo llenas con
+# valores de prueba y moviendo un campo a la vez. Fórmulas, comprobaciones y cifras: datos_funo.md, sección 16.
+#   * IDENTIDADES DE CADA AÑO PROYECTADO (saldos de cierre; "inicial" = cierre del año anterior; m = minority_pct_ffo):
+#       propiedades  = inicial x (1 + property_revaluation) + development_capex + capex de mantenimiento
+#       caja         = inicial + FFO consolidado - capex de mantenimiento - development_capex - distribución a tenedores
+#                      - distribución a la participación no controladora + debt_change + equity_issuance
+#       deuda        = inicial + debt_change
+#       patrimonio de la controladora = inicial + FFO atribuible + revaluación x (1 - m) - distribución a tenedores
+#                      + equity_issuance
+#       participación no controladora = inicial + FFO consolidado x m + revaluación x m - su distribución
+#       CBFIs        = inicial + cbfi_change
+#     donde: interés neto = cost_of_debt x deuda inicial - cash_yield x caja inicial; FFO consolidado = EBITDA - interés
+#     neto; FFO atribuible = FFO consolidado x (1 - m); capex de mantenimiento = NOI x maintenance_capex_pct_noi; AFFO =
+#     (FFO consolidado - capex de mantenimiento) x (1 - m); distribución a tenedores = AFFO x payout_affo (0 si el AFFO
+#     es negativo); distribución a la participación no controladora = (FFO consolidado - capex de mantenimiento) x m x
+#     payout_affo (0 si es negativa); revaluación = propiedades iniciales x property_revaluation. "Otros activos netos"
+#     (13,531.6 al cierre de 2025) no cambia en ningún año.
+#   * CAMPO -> EFECTO EN EL AÑO EN QUE SE CAPTURA (un monto negativo hace lo inverso):
+#       development_capex    -> propiedades + monto; caja - monto. No mueve deuda, patrimonio, CBFIs ni participación no
+#                               controladora. No mueve el ABR, los ingresos ni el NOI de ningún año (esos salen solo de
+#                               gla_growth, occupancy, rent_growth y noi_margin).
+#       debt_change          -> deuda + monto; caja + monto. Nada más.
+#       equity_issuance      -> caja + monto; patrimonio de la controladora + monto (todo el monto, con cualquier m). No
+#                               mueve los CBFIs ni la participación no controladora.
+#       cbfi_change          -> CBFIs de cierre + número. No mueve caja ni patrimonio. FFO, AFFO y distribución por CBFI
+#                               del año se dividen entre el promedio de los CBFIs iniciales y finales; el "NAV contable
+#                               por CBFI" de cada año, entre los CBFIs de cierre; el método NAV (precio objetivo), entre
+#                               los CBFIs interpolados a la fecha objetivo (entre los cierres de 2026E y 2027E).
+#       property_revaluation -> propiedades + (propiedades iniciales x %); patrimonio de la controladora + esa cifra x
+#                               (1 - m); participación no controladora + esa cifra x m. No mueve caja, NOI, FFO, AFFO ni
+#                               distribuciones. No mueve el DDM ni el método de rendimiento AFFO. El método NAV no lee
+#                               las propiedades del balance: la revaluación solo le llega por la participación no
+#                               controladora (con m = 0 no lo mueve).
+#       minority_pct_ffo     -> no mueve propiedades, caja, deuda ni CBFIs del año (con FFO consolidado - capex de
+#                               mantenimiento >= 0); reparte FFO, AFFO y revaluación entre controladora (1 - m) y
+#                               participación no controladora (m); la participación no controladora cobra su parte con el mismo
+#                               payout_affo. Con m = 0 la participación no controladora queda en 47,084.9 todos los años.
+#     Desde el año siguiente cambia además el interés neto, porque se calcula sobre la deuda y la caja iniciales.
+#   * LÍMITE (participación no controladora): el motor no tiene un campo que aumente la participación no controladora
+#     por una emisión de la subsidiaria, ni uno para valuarla distinto de libros. Su saldo solo se mueve por m (FFO y
+#     revaluación) y por su distribución. El método NAV resta el saldo EN LIBROS proyectado a la fecha objetivo (parte
+#     de 47,084.9 del cierre de 2025; `market.minority_interest` no entra al NAV).
+#   * BASE DEL CAP RATE: NAV por CBFI = (NOI de los 12 meses siguientes a la fecha objetivo / cap_rate - deuda neta
+#     - net_debt_adjustment + otros activos netos - participación no controladora) / CBFIs. El NOI es el proyectado por
+#     el motor (ingresos x noi_margin, consolidado al 100%): 13/365 del NOI 2027E + 352/365 del NOI 2028E. El motor
+#     no distingue definiciones de NOI: proyecta ingresos x el noi_margin que captures (`historical.noi` no entra a la
+#     proyección si noi_margin y admin_pct_revenue están capturados). La serie `historical.noi` del paquete y la
+#     definición de noi_margin de este modelo base usan el NOI que reporta FUNO, después del gasto corporativo. El cap
+#     rate que publica FUNO (avalúos) está medido sobre el NOI A NIVEL PROPIEDAD del último trimestre x 4. 3T26: NOI
+#     reportado 6,374.2
+#     (x 4 = 25,496.8); NOI a nivel propiedad 6,876.2 (x 4 = 27,504.8); razón 0.927 (1.079 al revés). Para los cap
+#     rates de adquisiciones y de pares el paquete no trae la definición del NOI. Detalle: datos_funo.md, sección 16.3.
+#   * BASE DE `payout_affo`: se aplica al AFFO DEL MOTOR (que resta el capex de mantenimiento de todo el portafolio), no
+#     al AFFO que reporta FUNO (que no lo resta). 2025: AFFO del motor 7,644.8 contra 9,722.2 reportado; la misma
+#     distribución de 2.4000 es 119.6% del AFFO por CBFI del motor y 94.0% del reportado. `payout_affo` fija las
+#     distribuciones proyectadas (DDM); `market.dividends_ntm_per_share` es un campo aparte que el motor no concilia
+#     con ellas: se resta del PO del DDM y da el rendimiento por distribución del rendimiento total esperado.
+#   * PESO DEL VALOR TERMINAL: `output/resumen.md` trae el renglón "Peso del valor terminal en el método de flujos" =
+#     VP del valor terminal / valor por CBFI hoy del DDM (también en resumen.json, `terminal_value_weight`). El motor
+#     fibra no emite alerta por ese peso.
+
+meta:
+  ticker: FUNO
+  serie: "11"
+  name: "Fibra Uno (Fideicomiso F/1401)"
+  sector: fibras
+  model_type: fibra
+  currency: MXN
+  units: millones
+  analyst: null               # el id de tu casa
+  last_update: 2026-12-21
+  projection_years: 6          # 2026E (ya se conocen 9M26) + 5 años completos 2027E-2031E. No lo cambies
+
+market:
+  price: 35.07                # cierre 2026-12-18 (Yahoo Finance chart API, FUNO11.MX)
+  price_currency: MXN
+  price_date: 2026-12-18
+  shares_outstanding: 3838.823784   # CBFIs en circulación al 30-sep-2026 (3,838,823,784; suplemento 3T26); mismo número en el aviso de derechos BMV del 29-oct-2026; sin avisos de recompra de FUNO entre el 30-sep y el corte
+  balance_date: 2026-09-30
+  net_debt: 153318.0           # deuda neta reportada al 30-sep-2026 150,707.6 (préstamos CP 11,257.4 + LP 143,815.7 - efectivo 4,365.5; deuda en USD a 17.8413) + distribución del 3T26 pagada el 9-nov-2026 2,610.4 (0.6800 x 3,838.823784 mn; aviso de derechos BMV fibderec_1599738). Sin recompras de CBFIs de FUNO en el lapso. Puente en datos_funo.md, sección 5
+  minority_interest: 53576.3   # participación no controladora EN LIBROS (balance 3T26). En el motor fibra solo entra al cap rate implícito a precio actual; el NAV usa la trayectoria de minority_equity
+  dividends_ntm_per_share: null  # TU JUICIO: distribución por CBFI a pagar en los 12 meses siguientes al corte. Reportado: 0.6700 + 0.6200 + 0.6398 + 0.6800 = 2.6098 pagados en los últimos 12 meses (historia en datos_funo.md); la de 0.6800 del 3T26 ya se pagó (9-nov-2026) y no entra en los 12 meses siguientes. DEBE SER UN NÚMERO: con null el motor correría (prorratea sin avisar tus distribuciones proyectadas de 2026E y 2027E), pero `verificar` lo rechaza (convención 8 de la ronda)
+
+historical:
+  source: >-
+    Suplementos informativos de FUNO 4T21, 4T22, 4T23, 4T24, 4T25 (estados financieros, indicadores y
+    conciliación de FFO) de funo.mx; suplemento 3T26 (BMV eventfid_1599236_1401_1 y funo.mx). Paquete de insumos
+    común FUNO, corte 2026-12-18; URLs y detalle en datos_funo.md.
+  years: [2021, 2022, 2023, 2024, 2025]
+  gla_m2: [10881.1, 10987.3, 11063.6, 11136.5, 12558.6]          # ABR total al cierre ('000 m²)
+  occupancy: [0.922, 0.937, 0.950, 0.956, 0.955]                 # ocupación total al cierre
+  total_revenue: [21868.7, 23900.7, 26057.3, 28324.7, 30508.8]   # ingresos totales (estado de resultados)
+  noi: [17421.7, 18819.8, 20165.2, 21296.1, 22889.4]             # NOI reportado (= EBITDA + honorarios del asesor)
+  ebitda: [16539.6, 17899.6, 19151.3, 20313.5, 21833.2]          # utilidad antes de gastos e ingresos por intereses
+  net_interest_expense: [7285.4, 8294.6, 9721.7, 10802.3, 11847.6]   # gastos por intereses - ingresos por intereses (2023 excluye 168.9 de liquidación anticipada)
+  minority_ffo: [254.7, 353.6, 511.4, 306.4, 315.7]              # participación no controladora en la conciliación de FFO
+  maintenance_capex: [null, 967.0, 2586.3, 1492.9, 2025.1]       # "inversión en portafolio operativo" (expansiones y mejoras). FUNO NO la resta en su AFFO. 2021 sin dato; 2022 DATO DUDOSO: la fuente lo rotula "Inversión 4T22", sin confirmar si es el año o solo el trimestre (encabezado y datos_funo.md, sección 3)
+  distribution_per_cbfi: [1.7123, 2.7012, 2.2455, 1.9983, 2.4000]   # devengadas por los trimestres del año (tabla de distribuciones del suplemento 3T26)
+  investment_properties: [286470.3, 300989.6, 312270.9, 327172.6, 373117.0]   # valor razonable. 2025 = 360,758.4 + activo disponible para la venta 12,358.7 (entregado el 1-ene-2026 por la internalización)
+  cash: [6739.5, 6887.1, 2826.6, 4518.6, 13721.8]
+  total_debt: [136026.2, 139439.1, 128555.6, 148657.3, 150862.5]  # préstamos CP + LP (2025 incluye 1,856.4 de pasivos relacionados con el activo disponible para la venta)
+  equity: [165630.3, 179927.9, 188037.4, 186345.2, 202423.0]     # patrimonio de la CONTROLADORA
+  minority_equity: [5309.5, 6223.1, 6725.2, 1433.8, 47084.9]     # participación no controladora (2025: consolidación de Fibra NEXT)
+  cbfis: [3800.0, 3779.0, 3807.3, 3809.0, 3810.65]               # CBFIs en circulación al cierre (mn)
+
+# ------------------------------------------------------------------ DE AQUÍ PARA ABAJO, TODO ES TU JUICIO
+# Supuestos: escalar (se repite cada año) o lista con un valor por año proyectado (6 valores: 2026E-2031E).
+# El paquete no trae ningún valor por defecto, pero EL MOTOR SÍ RELLENA algunos null: un null DENTRO de una lista hace
+# fallar `validar`; un renglón borrado o dejado como null escalar NO lo hace fallar en development_capex,
+# property_revaluation, debt_change, equity_issuance, cbfi_change y minority_pct_ffo (usa 0 sin avisar) ni en noi_margin
+# y admin_pct_revenue (usa la razón de 2025 y solo lo dice en una alerta). Lista completa en el encabezado del archivo.
+assumptions:
+  gla_growth: [null, null, null, null, null, null]         # crecimiento del ABR al cierre
+  occupancy: [null, null, null, null, null, null]          # ocupación al cierre (0-1)
+  rent_growth: [null, null, null, null, null, null]        # crecimiento del ingreso total por m² ocupado promedio (inflación, renovaciones, tipo de cambio, mezcla). Base del motor: 2,695.0 MXN por m² ocupado al año en 2025 (encabezado)
+  noi_margin: [null, null, null, null, null, null]         # NOI (definición de FUNO) / ingresos totales
+  admin_pct_revenue: [null, null, null, null, null, null]  # (NOI - EBITDA) / ingresos: en la historia son los honorarios del asesor
+  minority_pct_ffo: [null, null, null, null, null, null]   # parte del FFO consolidado (EBITDA - interés neto) que va a la participación no controladora
+  cost_of_debt: [null, null, null, null, null, null]       # tasa sobre la deuda inicial del año
+  cash_yield: null             # rendimiento sobre la caja inicial del año
+  maintenance_capex_pct_noi: null   # capex de mantenimiento / NOI: define el AFFO del motor
+  development_capex: [null, null, null, null, null, null]  # inversión neta en desarrollo y adquisiciones por año, monto
+  property_revaluation: [null, null, null, null, null, null]   # revaluación anual de propiedades, % del valor
+  payout_affo: [null, null, null, null, null, null]        # distribución / AFFO del motor (no el AFFO que reporta FUNO; encabezado, BASE DE `payout_affo`)
+  debt_change: [null, null, null, null, null, null]        # emisión (+) / amortización (-) neta por año
+  equity_issuance: [null, null, null, null, null, null]    # emisión (+) / reducción (-) de patrimonio por año, monto
+  cbfi_change: [null, null, null, null, null, null]        # cambio en CBFIs por año, millones
+  rationale:
+    rents: null
+    occupancy: null
+    pipeline: null
+
+valuation:
+  # Costo de capital: lo decide tu casa. Dos caminos (docs/consenso_a_ciegas.md, sección 3):
+  #  (a) Ke directo: tu Ke nominal en MXN en research/config.yaml -> costo_capital.ke_mxn_fijo (una tasa en decimales);
+  #  (b) CAPM de Damodaran: deja ke_mxn_fijo: null y captura aquí beta, lambda y prima específica.
+  # En ambos casos el motor necesita `beta`, `country_risk_lambda` y `specific_risk_premium` como números. Con (a), beta y
+  # lambda son solo referencia (no entran al Ke), pero `specific_risk_premium` SÍ se suma al Ke de tu casa.
+  # Ojo (lista completa en el encabezado): si BORRAS `country_risk_lambda` el motor usa lambda = beta y si borras
+  # `specific_risk_premium` usa 0, sin avisar; `mid_year: null` equivale a false; un método con peso en null o en 0, o
+  # con `cap_rate` / `affo_yield_target` en null y sin peso, sale del precio objetivo sin avisar.
+  risk_free_usd: macro         # "macro" = toma el valor del macro de referencia de la ronda; puedes capturar el tuyo
+  mature_erp: macro
+  country_risk_premium: macro
+  country_risk_lambda: null    # exposición al riesgo país: la palabra beta (lambda = beta) o un número
+  beta: null
+  specific_risk_premium: null
+  terminal_growth: null        # crecimiento de las distribuciones a perpetuidad, nominal en MXN
+  mid_year: true               # convención de descuento a mitad de año (la de la plantilla del motor); con false o null descuenta a fin de año
+  cap_rate: null               # NAV: se aplica al NOI proyectado por el motor (ingresos x noi_margin) de los 12 meses siguientes a la fecha objetivo; el motor no tiene serie de NOI a nivel propiedad (encabezado, BASE DEL CAP RATE)
+  affo_yield_target: null      # se aplica al AFFO por CBFI del motor de los 12 meses siguientes a la fecha objetivo
+  weights: {ddm: null, nav: null, affo_yield: null}   # tu decisión; deben sumar 1. Si no usas un método, quita su peso y su parámetro
+  rationale: null

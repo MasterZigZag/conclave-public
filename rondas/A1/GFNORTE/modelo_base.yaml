@@ -1,0 +1,224 @@
+# Modelo de banco / grupo financiero GFNORTE (Grupo Financiero Banorte, serie O) - BASE COMÚN DEL PAQUETE DE INSUMOS (fecha de corte 2026-12-18)
+# Cifras en millones de MXN (salvo por acción). Los bloques `meta`, `market` (salvo los null) e `historical` son DATOS
+# REPORTADOS, iguales para todas las casas: no los cambies. Los null y los bloques `assumptions` y `valuation` son tu juicio.
+# Detalle y fuente de cada cifra: datos_gfnorte.md (misma carpeta del paquete).
+#
+# CONVENCIONES COMUNES (para que los estimados de todas las casas sean comparables):
+#
+# 1. PERÍMETRO Y CRITERIO CONTABLE. GFNorte consolidado (Banco Mercantil del Norte, Seguros, Pensiones, Casa de Bolsa,
+#    Operadora de Fondos, Arrendadora y Factor, Almacenadora; Afore XXI Banorte por método de participación), con el
+#    formato de la "Información Financiera" trimestral de la emisora (criterios contables de la CNBV para grupos
+#    financieros; NIF convergentes con IFRS 9 desde 2022). 2024 y 2025 están RE-EXPRESADOS por la desconsolidación de
+#    Bineo y Tarjetas del Futuro (operaciones discontinuadas, reporte 4T25); 2022 y 2023 están como se reportaron en
+#    4T23 y 4T24 (2022 con las reclasificaciones de 2023), sin esa re-expresión.
+#
+# 2. UTILIDAD AL ACCIONISTA COMÚN (tratamiento de las notas perpetuas AT1 y del minoritario). GFNorte reporta su
+#    "Utilidad Neta" ANTES de los cupones de las obligaciones subordinadas perpetuas (AT1), que carga directo a capital
+#    ("Intereses de obligaciones subordinadas" del estado de cambios en el capital). En este modelo:
+#      * `net_income` = Utilidad Neta controladora reportada - cupones AT1 del año (UN reportada: 2023 52,418; 2024
+#        56,188; 2025 58,788; cupones 3,988 / 3,867 / 5,968).
+#      * `minority_net_income` = participación no controladora reportada + cupones AT1.
+#      * El supuesto `minority_pct_net_income` es, por lo tanto, (no controladora + cupones AT1) / utilidad después de
+#        impuestos. El principal de las AT1 (USD 5,450 mn al 3T26) está en el PASIVO (obligaciones subordinadas), no en
+#        el capital contable.
+#      * La UPA, el ROE y el payout del motor quedan sobre la utilidad al común; cualquier P/U objetivo debe estar en
+#        esta misma base (la UPA que publica la emisora es sobre la UN reportada, antes de cupones).
+#
+# 3. CAPITAL. `equity` y `market.book_equity` = capital contable MAYORITARIO (total - participación no controladora).
+#    Es capital CONTABLE, no tangible: incluye crédito mercantil (27,521 al 3T26) y activos intangibles (10,127). El
+#    P/VL del motor y cualquier ROE sostenible van sobre esta base. El capital tangible está en datos_gfnorte.md.
+#    `market.book_equity` lleva además el ajuste de la convención 8 (dividendo pagado después del balance).
+#
+# 4. ACCIONES. Acciones en circulación registradas en el RNV (2,813.2 mn; exactas 2,813,156,594), la base con la que la
+#    emisora calcula su UPA y su valor en libros por acción. No son las "contables" (2,779.8 mn, netas del fideicomiso
+#    del plan de acciones).
+#
+# 5. MARGEN (MIN). `net_interest_income` = Ingresos de Intereses Netos del grupo, que INCLUYEN el margen de Seguros y
+#    Pensiones (inversiones en UDIs: se mueve con la inflación). `earning_assets` = Activos Productivos PROMEDIO del
+#    cuarto trimestre que publica la emisora (no el saldo de cierre ni el promedio anual). El motor calcula
+#    MIN = margen del año / promedio de dos `earning_assets` consecutivos, y proyecta activos productivos =
+#    (cartera / loans_to_assets) x earning_assets_to_assets. El supuesto `nim` va sobre ESA base, que no coincide
+#    exactamente con el MIN que publica la emisora (ambos, año por año, en datos_gfnorte.md).
+#
+# 6. OTROS INGRESOS, EFICIENCIA E IMPUESTOS. `other_income` = Ingresos No Financieros reportados - comisiones netas
+#    (es decir: primas netas - reservas técnicas - costo de adquisición - siniestros + intermediación + otros ingresos
+#    y egresos de la operación) + participación en el resultado de subsidiarias no consolidadas (Afore) + operaciones
+#    discontinuadas (Bineo y TDF, netas de impuestos). Es suma de líneas reportadas, y es NEGATIVO en todos los años.
+#    Por construcción, el índice de eficiencia del motor (gasto / (margen + comisiones + other_income)) y su tasa de
+#    impuestos (impuestos / utilidad antes de impuestos del motor) difieren poco de los que publica la emisora
+#    (gasto / ingreso total; impuestos / resultado de operación). Ambas bases están en datos_gfnorte.md.
+#
+# 7. CARTERA Y COSTO DE RIESGO. `loans` = Cartera Total (etapas 1, 2 y 3 + partidas diferidas + cartera de seguros y
+#    fianzas), la base del costo de riesgo de la emisora. `deposits` = Depósitos Total del grupo. El motor calcula
+#    costo de riesgo = provisiones / promedio de la Cartera Total de dos cierres.
+#
+# 8. HECHOS ENTRE LA FECHA DEL BALANCE (30-sep-2026) Y LA DEL PRECIO (18-dic-2026). Convención 1 de la ronda (LEEME.md):
+#    los dividendos ya pagados en ese lapso están fuera del precio y se ajustan en `market`. La asamblea del 1-dic-2026
+#    decretó un dividendo extraordinario de MXN 11,758 mn (4.179646 por acción), pagado el 10-dic-2026; el precio de
+#    corte ya es ex-dividendo (ex 9-dic-2026). Por eso `market.book_equity` es el capital mayoritario PRO FORMA de ese
+#    pago: 259,276 reportado al 30-sep-2026 - 11,758 = 247,518 (87.98 por acción; el reportado es 92.17). Es el único
+#    pago a accionistas decretado o pagado en el lapso; las acciones en circulación no cambiaron (el dividendo se pagó
+#    sobre 2,813,156,594 acciones). NO se suma lo generado después del balance (utilidad, ORI y cupones AT1 del 4T26):
+#    no está reportado. Puente y detalle en datos_gfnorte.md, secciones 1 y 9.
+#    Mecánica del motor: `book_equity` es el capital de partida del valor por ingreso residual (valor = `book_equity`
+#    + valor presente de los ingresos residuales). La trayectoria de capital proyectada (de la que salen el VL por
+#    acción del P/VL justificado y el ROE) NO parte de `book_equity`: parte de `historical.equity` de dic-2025
+#    (249,090) y avanza con la convención 9, de modo que ahí los dividendos de 2026 (ordinario 29,394 y extraordinario
+#    11,758, ambos ya pagados) solo salen del capital a través de tu `payout_ratio` de 2026E.
+#    Lo generado entre el 1-oct y el 18-dic-2026: el motor descuenta a fin de año y cuenta el ingreso residual de
+#    2026E solo por la fracción del año posterior al precio (13/365). Ese lapso no está en `book_equity` (capital del
+#    30-sep) ni en el ingreso residual, y el motor no tiene campo para sumarlo; `book_equity` es dato común. Es una
+#    limitación del método de ingreso residual igual para todas las casas. En el método P/VL sí entra, por la
+#    trayectoria de capital proyectada (utilidad y payout de 2026E, año completo). Los nueve meses ya reportados no se
+#    cuentan dos veces.
+#
+# 9. MOVIMIENTOS DE CAPITAL EN EL MOTOR. Capital = capital previo + `net_income` - dividendos (payout x net_income) -
+#    `buybacks`. No hay campo para otros resultados integrales (ORI) ni para otros movimientos; los reportados en 9M26
+#    están en datos_gfnorte.md.
+#
+# 10. QUÉ HACE EL MOTOR CON UN NULL O UN RENGLÓN BORRADO (modelo tipo banco; comprobado corriendo el motor con una
+#     copia rellenada, con Ke directo y con CAPM). El paquete no trae ningún valor por defecto; el motor sí:
+#     assumptions
+#     * loan_growth, deposit_growth, nim, fee_growth, cost_to_income, cost_of_risk, tax_rate, payout_ratio: en null o
+#       borrados -> el motor se detiene. Una lista con un null en cualquiera de sus años también lo detiene.
+#     * loans_to_assets, earning_assets_to_assets: en null o borrados -> usa la razón del último año histórico (2025:
+#       49.8% y 91.5%), CON alerta.
+#     * other_income_growth, minority_pct_net_income, buybacks, share_change: en null o borrados -> usa 0 SIN avisar.
+#       Con minority_pct_net_income en 0 la utilidad proyectada no descuenta ni la no controladora ni los cupones AT1;
+#       con other_income_growth en 0, `other_income` se queda en el nivel de 2025 (-6,491) todos los años.
+#     * rwa_density: en null, borrado o 0 -> no se calcula el capital / APR aproximado; el PO no cambia. Con valor, el
+#       motor solo lo usa para ese indicador (alerta si resulta menor a 11%).
+#     * rationale: el motor no lo lee, pero `tools.consenso verificar` rechaza el modelo si no trae texto.
+#     valuation
+#     * risk_free_usd, mature_erp, country_risk_premium: en null -> se detiene; si BORRAS el renglón toma el dato del
+#       macro (igual que con la palabra macro) SIN avisar. Se resuelven también con Ke directo.
+#     * beta: en null o borrado -> se detiene, también con Ke directo (camino (a)), donde no entra en el PO.
+#     * country_risk_lambda: en null -> se detiene; si BORRAS el renglón toma lambda = beta SIN avisar.
+#     * specific_risk_premium: en null -> se detiene; si BORRAS el renglón toma 0 SIN avisar. Con número, se SUMA al Ke
+#       en los dos caminos, también al Ke directo de research/config.yaml.
+#     * terminal_growth: en null o borrado -> se detiene (también si Ke - g es menor a 2 pp).
+#     * sustainable_roe: en null -> se detiene; si BORRAS el renglón toma utilidad del último año proyectado / capital
+#       al INICIO de ese año (no el ROE sobre capital promedio que muestra la hoja Ratios) SIN avisar. Solo entra al
+#       método P/VL: el valor terminal del ingreso residual usa siempre ese ROE del último año proyectado.
+#     * multiples.pe_target (o todo `multiples`): en null o borrado -> el método pe no se calcula; si `weights` le deja
+#       peso, el motor se detiene.
+#     * weights: en null, borrado o con todos los pesos en null -> se detiene. Un peso en null o en 0 deja ese método
+#       sin peso; si los demás no suman 1, se detiene.
+#     * rationale: como en assumptions (el motor no lo lee; `verificar` lo exige).
+#     * mid_year: este tipo de modelo no lo lee (el ingreso residual se descuenta a fin de año).
+#     market
+#     * dividends_ntm_per_share: en null o borrado el motor NO se detiene: prorratea por tiempo el DPA que proyecta tu
+#       modelo (13/365 del de 2026E + 352/365 del de 2027E, según tu payout) SIN avisar. `tools.consenso verificar` no
+#       acepta el null: DEBE SER UN NÚMERO.
+#     * Lo demás de `market`, todo `historical` y `meta` (ticker, serie, sector, model_type, currency, units,
+#       projection_years) es dato común: `verificar` rechaza cualquier cambio. Para referencia: book_equity borrado ->
+#       capital de dic-2025 CON alerta;
+#       shares_outstanding borrado -> acciones de dic-2025 SIN avisar; cualquiera de los dos en null -> se detiene.
+#     Llena todos de forma explícita (aunque tu decisión sea 0) y justifícalos.
+
+meta:
+  ticker: GFNORTE
+  serie: O
+  name: Grupo Financiero Banorte, S.A.B. de C.V.
+  sector: financiero
+  model_type: banco
+  currency: MXN
+  units: millones
+  analyst: null                # el id de tu casa
+  last_update: 2026-12-21
+  projection_years: 6          # 2026E (ya se conocen 9M26) + 5 años completos 2027E-2031E. No lo cambies
+
+market:
+  price: 201.36                # cierre 2026-12-18 (Yahoo Finance chart API, GFNORTEO.MX, barra diaria). Ex-dividendo extraordinario (ex 9-dic-2026)
+  price_currency: MXN
+  price_date: 2026-12-18
+  shares_outstanding: 2813.2   # acciones en circulación RNV al 3T26 (Información Financiera 3T26; convención 4)
+  balance_date: 2026-09-30
+  book_equity: 247518          # PRO FORMA (convención 8) = 259,276 capital mayoritario reportado al 3T26 (262,608 total - 3,332 no controladora) - 11,758 dividendo extraordinario pagado el 10-dic-2026
+  dividends_ntm_per_share: null    # TU JUICIO: dividendo por acción que esperas se PAGUE en los 12 meses siguientes al 2026-12-18
+                                   # (historia y política en datos_gfnorte.md). El extraordinario de 4.18 ya se pagó: no entra.
+                                   # DEBE SER UN NÚMERO: `tools.consenso verificar` no acepta el null (el motor sí correría,
+                                   # prorrateando el DPA anual de tu payout, pero el envío se rechaza). Convención 8 del LEEME.
+
+historical:
+  # `source` se conserva literal del modelo del organizador: "fuentes.md" es su bitácora interna. Para las casas, el
+  # detalle y la fuente de cada cifra están en datos_gfnorte.md.
+  source: >-
+    GFNorte, Información Financiera trimestral (RI, investors.banorte.com): 4T25 (cifras 2024-2025 re-expresadas
+    por desconsolidación de Bineo/TDF), 4T24 (2023), 4T23 (2022), 3T26/2T26/1T26 (2026 y capital); estados de
+    cambios en el capital contable (cupones de obligaciones subordinadas). Detalle por cifra en fuentes.md.
+  years: [2022, 2023, 2024, 2025]
+  loans: [935084, 1048706, 1197726, 1294927]                  # Cartera Total (4T23, 4T24, 4T25)
+  deposits: [897192, 1056417, 1133500, 1242008]               # Depósitos Total (4T23, 4T24, 4T25)
+  total_assets: [2070072, 2274859, 2471209, 2598663]          # Activo Total (4T23, 4T24, 4T25)
+  earning_assets: [1878325, 2118661, 2262414, 2378321]        # Activos Productivos Promedio del 4T (convención 5)
+  equity: [236041, 249353, 249409, 249090]                    # capital contable mayoritario (convención 3)
+  net_interest_income: [116160, 127482, 138316, 146579]       # Ingresos de Intereses Netos
+  fee_income: [15809, 16954, 19787, 20711]                    # Comisiones por Servicios Netas
+  other_income: [-14560, -8938, -11194, -6491]                # ver convención 6
+  operating_expenses: [43538, 48582, 52255, 57779]            # Gasto No Financiero
+  provisions: [11881, 15942, 18122, 21589]                    # Provisiones para crédito
+  tax: [15963, 17832, 19532, 21772]                           # Impuestos
+  minority_net_income: [5385, 4712, 4680, 6839]               # no controladora + cupones AT1 (2022: 617 + 4,768; 2023: 724 + 3,988; 2024: 813 + 3,867; 2025: 871 + 5,968)
+  net_income: [40640, 48430, 52321, 52820]                    # UN reportada - cupones AT1 (convención 2). 2022: 45,408 - 4,768
+  dps: [11.89, 13.08, 12.64, 16.98]                           # "Dividendo por Acción del periodo": decretado y pagado en el año
+  shares: [2883.5, 2883.5, 2812.2, 2813.2]                    # acciones en circulación al cierre (convención 4)
+
+# ------------------------------------------------------------------ DE AQUÍ PARA ABAJO, TODO ES TU JUICIO
+# Ningún campo trae valor sugerido. Supuestos: escalar (se repite cada año) o lista con un valor por año proyectado
+# (6 valores: 2026E-2031E). 2026E es año completo: sus 9 primeros meses ya están reportados (datos_gfnorte.md).
+#
+# OJO con los null y los renglones borrados que el motor NO reclama (toma un valor por omisión sin detener la
+# corrida): la lista completa, campo por campo, está en la convención 10 del encabezado. En `assumptions`:
+#   loans_to_assets y earning_assets_to_assets -> usa la razón del último año histórico (con alerta);
+#   other_income_growth, minority_pct_net_income, buybacks y share_change -> usa 0 SIN avisar. En particular, con
+#   minority_pct_net_income en 0 la utilidad proyectada no descuenta ni la no controladora ni los cupones AT1;
+#   rwa_density -> opcional (sin él no se calcula el capital / APR aproximado).
+assumptions:
+  loan_growth: [null, null, null, null, null, null]      # crecimiento de la Cartera Total
+  deposit_growth: [null, null, null, null, null, null]   # crecimiento de Depósitos Total
+  loans_to_assets: null            # Cartera Total / Activo Total
+  earning_assets_to_assets: null   # activos productivos (base del MIN, convención 5) / Activo Total
+  nim: [null, null, null, null, null, null]              # MIN sobre el promedio de activos productivos del motor (convención 5)
+  fee_growth: null                 # crecimiento de comisiones netas
+  other_income_growth: null        # crecimiento de `other_income`. La base 2025 es NEGATIVA (-6,491): un crecimiento positivo la hace más negativa
+  cost_to_income: null             # gasto / (margen + comisiones + other_income) (convención 6)
+  cost_of_risk: null               # provisiones / Cartera Total promedio (convención 7)
+  tax_rate: null                   # impuestos / utilidad antes de impuestos del motor (convención 6)
+  minority_pct_net_income: null    # (no controladora + cupones AT1) / utilidad después de impuestos (convención 2)
+  payout_ratio: null               # dividendos del año / `net_income` (utilidad al común). El de 2026E incluye lo ya decretado en 2026 (datos_gfnorte.md)
+  buybacks: null                   # monto por año que sale del capital sin pasar por resultados (recompras netas u otros movimientos que decidas modelar)
+  share_change: null               # cambio en el número de acciones por año (millones)
+  rwa_density: null                # APR / Activo Total (opcional). La emisora publica APR e índices solo del Banco, no del grupo
+  rationale:
+    growth: null
+    nim: null
+    credit_quality: null
+    efficiency: null
+    other_income: null
+    tax: null
+    minority_and_at1: null
+    payout: null
+
+valuation:
+  # Costo de capital: lo decide tu casa. Dos caminos (ver docs/consenso_a_ciegas.md, sección 3):
+  #  (a) Ke directo: tu Ke nominal en MXN en research/config.yaml -> costo_capital.ke_mxn_fijo;
+  #  (b) CAPM de Damodaran: ke_mxn_fijo: null y aquí beta, lambda y prima específica.
+  # En ambos casos el motor exige número en `beta` (con (a) solo queda como referencia). `specific_risk_premium` NO
+  # queda como referencia: se SUMA al Ke también en el camino (a); pon 0 si tu Ke directo ya es el definitivo. Si
+  # borras `country_risk_lambda` o `specific_risk_premium`, el motor usa lambda = beta y prima = 0 sin avisar; en null
+  # da error (convención 10 del encabezado). Los tres primeros campos traen
+  # el puntero macro (toma el dato del macro de referencia de la ronda, research/macro/supuestos_macro.yaml): es
+  # convención de la plantilla, no un valor sugerido; puedes cambiarlo por tu propio número, explicándolo.
+  risk_free_usd: macro         # macro | número
+  mature_erp: macro            # macro | número
+  country_risk_premium: macro  # macro | número
+  country_risk_lambda: null    # la palabra beta (lambda igual a tu beta) | número
+  beta: null
+  specific_risk_premium: null  # número (0 si no aplicas prima). Se suma al Ke en los dos caminos
+  terminal_growth: null        # nominal en MXN
+  sustainable_roe: null        # ROE para el P/VL justificado. Si prefieres que el motor use el ROE del último año proyectado, BORRA esta línea (en null da error)
+  multiples:
+    pe_target: null            # opcional: P/U sobre UPA al común de los próximos 12 meses a la fecha objetivo (convención 2). Si no lo usas, bórralo
+  weights: {residual_income: null, pbv: null}   # tu decisión; deben sumar 1. Métodos disponibles: residual_income, pbv y, si capturas pe_target, pe
+  rationale: null

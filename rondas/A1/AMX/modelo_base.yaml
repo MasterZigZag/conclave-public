@@ -1,0 +1,188 @@
+# Modelo corporativo AMX (América Móvil, serie B) - BASE COMÚN DEL PAQUETE DE INSUMOS (fecha de corte 2026-12-18)
+# Cifras en millones de MXN. Los bloques `meta`, `market` (salvo los null) e `historical` son DATOS REPORTADOS,
+# iguales para todas las casas: no los cambies. Los null y los bloques `assumptions` y `valuation` son tu juicio.
+# Detalle y fuentes de cada cifra: datos_amx.md (misma carpeta del paquete).
+#
+# CONVENCIÓN COMÚN DE ARRENDAMIENTOS (IFRS 16), para que los estimados de todas las casas sean comparables:
+#   * "ebitda" = EBITDAaL = EBITDA reportado - depreciación de derechos de uso - intereses de arrendamientos.
+#   * "d_and_a" = D&A reportada SIN depreciación de derechos de uso.
+#   * "capex" = capex reportado = compras de planta y equipo + adquisición de intangibles EN EFECTIVO: SÍ incluye las
+#     licencias y el espectro pagados. No incluye altas de derechos de uso (arrendamientos) ni los derechos anuales
+#     por uso de espectro, que van en costos. Detalle: datos_amx.md, sección 10.
+#   * Deuda = deuda FINANCIERA, sin pasivos por arrendamiento (218,991 al 3T26 quedan fuera: su costo ya está en el EBITDAaL).
+#   * "net_interest_expense" = costo integral de financiamiento reportado - intereses de arrendamientos (incluye cambiario y otros financieros).
+#   * Cualquier múltiplo objetivo VE/EBITDA debe estar en esta misma base (VE con deuda neta financiera / EBITDAaL).
+#
+# CONVENCIÓN COMÚN DE DEUDA NETA Y ACCIONES (LEEME.md de la ronda, convenciones 1 y 2):
+#   * El precio del 2026-12-18 es EX-DERECHO de la segunda exhibición del dividendo 2026 (pagada el 11-nov-2026) y las
+#     acciones en circulación ya descuentan las recompras hechas después del balance. Por eso `market.net_debt` es la deuda
+#     neta financiera reportada al 30-sep-2026 MÁS esas dos salidas de caja ya ocurridas (puente en el comentario del campo
+#     y en datos_amx.md, sección 12.1), y `market.shares_outstanding` son las acciones del último aviso de recompra.
+#   * NO está ajustado (son hechos con su monto en datos_amx.md; ajustarlos o no es tu juicio): la revaluación de la deuda
+#     en moneda extranjera al tipo de cambio del corte (la deuda va a los tipos del 30-sep; sección 6.2), el valor razonable
+#     de los derivados (sección 6.3), la compra de Desktop cerrada el 1-oct-2026 (sección 12) y el flujo generado por la
+#     operación después del 30-sep (no se ha reportado).
+#   * Ningún dividendo decretado queda pendiente de pago al corte.
+#
+# DE DÓNDE PARTE EL MOTOR (LEEME.md de la ronda, convención 7):
+#   * La proyección de caja, deuda, capital contable, minoritario y acciones arranca del cierre de dic-2025 en `historical`
+#     (deuda 524,907; caja 77,384; 60,263.5 mn de acciones) y rueda con tus supuestos. No arranca de `market`.
+#   * `market.net_debt` y `market.shares_outstanding` SOLO entran al flujo descontado (DCF). El método VE/EBITDA usa la deuda
+#     neta y las acciones PROYECTADAS a la fecha objetivo; el de P/U, la utilidad por acción proyectada. Cambiar esos dos
+#     campos de `market` no mueve el resultado de los múltiplos.
+#   * `market.minority_interest` y `market.investments_associates` entran a los dos métodos (DCF y VE/EBITDA). En el
+#     VE/EBITDA el minoritario se escala con el crecimiento del capital minoritario en libros que proyecta tu modelo.
+#   * Lo ya ocurrido en 2026 (dividendos pagados, recompras, cambio de deuda, dividendos al minoritario, adquisiciones) no
+#     entra al método de múltiplos si no lo capturas en tus supuestos de 2026E (`debt_change`, `buybacks`, `share_change`,
+#     `payout_ratio` y los opcionales de abajo). Los hechos están en datos_amx.md, secciones 4.1, 5, 7 y 12.
+#
+# QUÉ HACE EL MOTOR CON UN NULL O UN RENGLÓN BORRADO (el paquete no trae ningún valor por defecto; el motor sí).
+# Lista completa para el modelo corporativo, comprobada campo por campo contra el motor de la ronda:
+#   assumptions
+#   * revenue_growth, ebitda_margin, tax_rate, cost_of_debt, cash_yield, payout_ratio: en null o borrados el motor se detiene.
+#   * d_and_a_pct_revenue, capex_pct_revenue, nwc_pct_revenue: en null o borrados usa la razón del último año histórico
+#     (2025), con alerta.
+#   * other_income, debt_change, buybacks, share_change, minority_pct_net_income: en null o borrados usa 0 SIN avisar.
+#     (AMX sí tiene participación no controladora y sí recompra acciones: un 0 ahí es una decisión, no un dato.)
+#   * Campos opcionales que NO vienen en la plantilla y valen 0 SIN avisar si no los agregas: `acquisitions` (monto por año;
+#     sale de la caja y entra al activo, no al flujo descontado), `minority_payout` (dividendos al minoritario / utilidad
+#     minoritaria; salen de la caja y del capital minoritario) y `hybrid_coupons`. Definición en docs/metodologia_valuacion.md.
+#   * Si das una lista (un valor por año), un null DENTRO de la lista detiene el motor, también en los campos anteriores.
+#     La lista debe traer 6 valores.
+#   * rationale: en null el motor corre; el verificador de la ronda exige el razonamiento escrito.
+#   valuation
+#   * beta, cost_of_debt_pre_tax, target_debt_to_capital, terminal_growth: en null o borrados el motor se detiene (beta
+#     también si usas Ke directo).
+#   * marginal_tax_rate, country_risk_lambda, specific_risk_premium: en null el motor se detiene; si BORRAS el renglón toma
+#     0.30, "beta" (lambda = beta) y 0, respectivamente, SIN avisar.
+#   * risk_free_usd, mature_erp, country_risk_premium: en null el motor se detiene; borrados toman el valor de tu macro
+#     (igual que "macro") SIN avisar.
+#   * mid_year: en null se toma como false (flujos a fin de año) SIN avisar; borrado se toma como true.
+#   * multiples.ev_ebitda_target / pe_target: en null o borrados ese método no se calcula, y si le dejas peso el motor se detiene.
+#   * weights: el renglón en null, borrado o con todos los pesos en null o 0 detiene el motor. Un peso en null o 0 descarta
+#     ese método SIN avisar; un múltiplo capturado sin peso se calcula pero no cuenta. Los pesos restantes deben sumar 1 (si
+#     no, el motor se detiene).
+#   * Opcionales que no vienen en la plantilla: `excess_cash` (0 si no lo agregas) y `excess_cash_yield` (el `cash_yield`
+#     del primer año).
+#   * rationale: en null el motor corre; el verificador de la ronda exige el razonamiento escrito.
+#   market (los campos ya capturados son dato común: no los borres)
+#   * minority_interest: en null el motor se detiene; si BORRAS el renglón toma el capital minoritario en libros del último
+#     cierre anual (65,602 a dic-25) SIN avisar.
+#   * dividends_ntm_per_share: DEBE SER UN NÚMERO (LEEME.md, convención 8). En null o borrado el motor NO se detiene:
+#     prorratea por tiempo el dividendo por acción que proyecta tu modelo (payout) SIN avisar, pero el verificador de la
+#     ronda lo rechaza. Si tu decisión es no esperar dividendo, captura 0. El motor resta este dividendo del precio objetivo
+#     del DCF y lo suma al rendimiento total esperado.
+#   * price, price_date, net_debt, shares_outstanding, investments_associates: en null el motor se detiene. Borrados:
+#     price y price_date detienen el motor; net_debt toma la deuda neta de dic-25 (447,523) con alerta; shares_outstanding
+#     toma las acciones de dic-25 (60,263.5) e investments_associates toma 0, ambos SIN avisar.
+#   * balance_date: en null o borrado el motor corre SIN avisar y escala el minoritario del método VE/EBITDA desde dic-25
+#     en vez de desde el 30-sep-2026. price_currency: borrado se toma MXN; en null el motor se detiene.
+#   meta
+#   * projection_years: borrado, el motor proyecta 5 años en vez de 6 SIN avisar (se detiene solo si alguna lista trae 6
+#     valores); en null falla. currency: borrado se toma MXN; en null el motor se detiene. analyst y last_update no entran
+#     al cálculo.
+# Llena todos de forma explícita (aunque tu decisión sea 0) y justifícalos.
+
+meta:
+  ticker: AMX
+  serie: "B"
+  name: "América Móvil, S.A.B. de C.V."
+  sector: telecom_medios
+  model_type: corporativo
+  currency: MXN
+  units: millones
+  analyst: null               # el id de tu casa
+  last_update: 2026-12-21
+  projection_years: 6          # 2026E (ya se conocen 9M26) + 5 años completos 2027E-2031E. No lo cambies
+
+market:
+  price: 24.78                 # cierre 2026-12-18 (Yahoo Finance chart API, AMXB.MX)
+  price_currency: MXN
+  price_date: 2026-12-18
+  shares_outstanding: 59679.55  # acciones en circulación tras las operaciones del 17-dic-2026, último aviso publicado antes del corte (aviso de recompra BMV recompra_1613251: 59,679,550,000; en tesorería 490,450,000). Al 30-sep-2026: 59,747.00
+  balance_date: 2026-09-30
+  # Deuda neta financiera reportada 3T26 (reporte 3T26): deuda CP 85,275 + LP 398,634 - caja e inversiones 83,829
+  #   (incluye acciones de Verizon) = 400,080. SIN arrendamientos. (La tabla de deuda del reporte imprime 400,081, por redondeo.)
+  # + dividendo pagado el 11-nov-2026: 0.27 por acción x 59,702.0 mn de acciones = 16,120 [cálculo; AMX no publica el monto]
+  #   (aviso de derechos BMV derechos_1596739; acciones del aviso de recompra recompra_1603113, operaciones del 10-nov)
+  # + recompras del 1-oct al 17-dic-2026: 1,475 (remanente del fondo: 12,169.3 mn al 30-sep; 10,694.4 mn al 17-dic;
+  #   avisos de recompra BMV recompra_1592358 y recompra_1613251)
+  # = 417,675 [cálculo]. Deuda en moneda extranjera a los tipos de cambio del 30-sep; sin derivados ni Desktop.
+  #   Ver "CONVENCIÓN COMÚN DE DEUDA NETA Y ACCIONES" arriba y datos_amx.md, sección 12.1.
+  net_debt: 417675
+  minority_interest: null      # TU JUICIO: a libros (64,974 al 3T26) o a mercado (datos de A1 y EuroTeleSites en datos_amx.md, sección 7); justifica
+  investments_associates: 25375  # "Inversiones en afiliadas y otras inversiones" del balance 3T26
+  dividends_ntm_per_share: null  # TU JUICIO: dividendo por acción que esperas del 2026-12-18 al 2027-12-18. Al corte no hay ninguno decretado pendiente de pago (las dos exhibiciones de 0.27 de 2026 ya se pagaron y están fuera del precio). Historia en datos_amx.md, sección 2. Captura un número: el verificador de la ronda no acepta null
+
+historical:
+  source: "Reportes trimestrales 4T21, 4T22, 4T23, 4T24, 4T25 y 3T26 de América Móvil (s22.q4cdn.com), Form 20-F 2025 (nota 15 de arrendamientos) y estados dictaminados en XBRL de la BMV (4D21 a 4D25: capex del estado de flujos, acciones, arrendamientos 2021-2022). Paquete de insumos común AMX, corte 2026-12-18; detalle en datos_amx.md"
+  years: [2021, 2022, 2023, 2024, 2025]
+  # --- estado de resultados (base EBITDAaL en los cinco años). 2021 = cifras reexpresadas por operaciones discontinuadas
+  #     (venta de Tracfone y Panamá, escisión de Sitios Latinoamérica, desconsolidación de Claro Chile), como las presenta el reporte 4T22
+  revenue: [830687, 844501, 816013, 869221, 943638]
+  ebitda: [291204, 291617, 277082, 295231, 316826]        # EBITDAaL = EBITDA rep. (323,859 / 329,505 / 319,570 / 344,228 / 372,209) - dep. derechos de uso (25,525 / 28,985 / 31,839 / 32,402 / 39,226) - intereses arrend. (7,129 / 8,903 / 10,649 / 16,595 / 16,157). Diferencias de 1 por redondeo
+  d_and_a: [130778, 129649, 119947, 131726, 141579]       # D&A rep. (156,303 / 158,634 / 151,786 / 164,128 / 180,805) - dep. derechos de uso
+  net_interest_expense: [55734, 25887, 36429, 95496, 33554] # CIF rep. (62,863 / 34,790 / 47,078 / 112,091 / 49,711) - intereses arrend.; incluye cambiario y otros financieros
+  other_income: [114, -1811, -5372, -5179, 294]           # participación en resultados de asociadas
+  tax: [32717, 46044, 34544, 35238, 53870]
+  minority_net_income: [3903, 5347, 4679, 4689, 5298]
+  net_income: [192423, 76159, 76111, 22902, 82819]        # controladora; 2021 incluye 124,236 de operaciones discontinuadas (venta de Tracfone); 2022, -6,719
+  dps: [0.40, 0.44, 0.46, 0.48, 0.52]                     # dividendo ordinario decretado en el año (pagado en dos exhibiciones)
+  # --- flujo
+  capex: [152992, 157854, 156339, 130835, 130817]         # estado de flujos dictaminado: compras de PP&E + compras de intangibles. 2021 reexpresado por operaciones discontinuadas (comparativo de los estados 2022)
+  # --- balance al cierre (dic-21: balance original, anterior a la escisión de Sitios Latinoamérica)
+  cash: [156383, 122129, 100353, 83336, 77384]
+  total_debt: [564030, 510589, 500677, 567586, 524907]    # deuda financiera (CP + LP), sin arrendamientos
+  net_working_capital: [null, 60680, 74192, 99845, 116854] # CxC + inventarios - proveedores. 2021 nulo: AMX reclasificó proveedores en 2022 (no comparable)
+  net_ppe: [874423, 786119, 750150, 855521, 826512]       # PP&E neto + intangibles (sin crédito mercantil ni derechos de uso)
+  minority_equity: [64407, 64025, 54990, 63099, 65602]
+  equity: [389635, 373805, 366713, 369085, 362070]
+  shares: [64689.74, 63325, 62450, 61000, 60263.5]        # acciones en circulación al cierre, XBRL dictaminado de la BMV (4D21 a 4D25)
+
+# ------------------------------------------------------------------ DE AQUÍ PARA ABAJO, TODO ES TU JUICIO
+# Supuestos: escalar (se repite cada año) o lista con un valor por año proyectado (6 valores: 2026E-2031E).
+# 2026E = 9M26 reportado + tu estimado del 4T26 (los nueve meses y el 4T25 están en datos_amx.md, sección 4).
+# El balance proyectado arranca de dic-2025: lo ya ocurrido en 2026 va en tus supuestos de 2026E (encabezado, "DE DÓNDE PARTE EL MOTOR").
+# El paquete no trae ningún valor por defecto, pero EL MOTOR SÍ RELLENA algunos null: lee el encabezado del archivo.
+assumptions:
+  revenue_growth: [null, null, null, null, null, null]
+  ebitda_margin: [null, null, null, null, null, null]   # margen EBITDAaL
+  d_and_a_pct_revenue: null
+  capex_pct_revenue: null
+  nwc_pct_revenue: null
+  tax_rate: null
+  cost_of_debt: null          # tasa sobre deuda inicial para gasto financiero
+  cash_yield: null            # rendimiento sobre caja inicial
+  minority_pct_net_income: null  # utilidad minoritaria / utilidad neta consolidada (historia en historical y datos_amx.md, sección 7)
+  payout_ratio: null
+  other_income: null          # otros resultados debajo del EBIT, por año; en historical es la participación en asociadas (0 si no proyectas ninguno)
+  debt_change: null           # emisión (+) / amortización (-) neta de deuda por año (0 si no proyectas)
+  buybacks: null              # monto de recompras por año (0 si no proyectas)
+  share_change: null          # cambio en número de acciones por año, en millones; negativo si recompras (0 si no proyectas)
+  rationale:
+    revenue: null
+    margins: null
+    capex: null
+
+valuation:
+  # Costo de capital: lo decide tu casa. Dos caminos (LEEME.md de la ronda y docs/consenso_a_ciegas.md, sección 3):
+  #  (a) Ke directo: tu Ke nominal en MXN en research/config.yaml -> costo_capital.ke_mxn_fijo (una tasa en decimales);
+  #  (b) CAPM de Damodaran: ke_mxn_fijo: null y captura aquí beta, lambda y prima específica.
+  # En ambos casos el motor necesita `beta`, `country_risk_lambda` y `specific_risk_premium`. Con (a), beta y lambda son
+  # solo referencia (no mueven el precio objetivo), pero `specific_risk_premium` SÍ se suma a tu Ke directo.
+  risk_free_usd: macro        # "macro" = toma el valor del macro de referencia (research/macro/supuestos_macro.yaml)
+  mature_erp: macro
+  country_risk_premium: macro # el macro trae la prima de México
+  country_risk_lambda: null   # "beta" o un número; tu decisión
+  beta: null
+  specific_risk_premium: null # 0 si no aplicas ninguna
+  cost_of_debt_pre_tax: null
+  marginal_tax_rate: null     # tu decisión
+  target_debt_to_capital: null
+  terminal_growth: null       # nominal en MXN
+  mid_year: true              # convención de la plantilla: flujos a mitad de año (false = a fin de año; null se toma como false)
+  multiples:
+    ev_ebitda_target: null    # VE (deuda neta financiera, sin arrendamientos) / EBITDAaL de los próximos 12 meses a la fecha objetivo. Ojo con la base de los múltiplos observados: datos_amx.md, sección 9
+    pe_target: null           # opcional: si no usas P/U, borra esta línea y no le des peso
+  weights: {dcf: null, ev_ebitda: null}   # tu decisión, con justificación; deben sumar 1 (agrega `pe` solo si usas pe_target)
+  rationale: null

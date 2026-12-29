@@ -1,0 +1,187 @@
+# ESCENARIO MACRO DE REFERENCIA DE LA RONDA DE CONSENSO A CIEGAS A1 (fecha de corte: 2026-12-18).
+# Es el mismo archivo para todas las casas participantes; va en research/macro/supuestos_macro.yaml de cada casa.
+#
+# QUÉ ES DATO Y QUÉ ES ESCENARIO
+#   1. DATOS OBSERVADOS AL CORTE (2026-12-18), con fuente y fecha en cada línea: el bloque `mercado`, salvo
+#      `usdmxn_12m` (pronóstico) y `embi_mexico_pb` (último dato disponible: 2-nov-2026; no hay dato al corte).
+#      Más monedas (EUR, BRL, COP, PEN, CLP, ARS), cierres de periodo, promedios y tasas: `mercado_al_corte.md`.
+#   2. ESCENARIO DE PRONÓSTICOS CON FECHA 2-dic-2026, SIN ACTUALIZAR: `mercado.usdmxn_12m`, todo `pronosticos` y todo
+#      `largo_plazo`. Se elaboró con un FIX de 19.65 y antes de las decisiones de la Reserva Federal (9-dic) y de
+#      Banxico (17-dic). Los pronósticos que quedaron desfasados frente a lo observado al corte están listados,
+#      sin corregir, en `mercado_al_corte.md` (sección 6).
+#   3. REFERENCIA DE COSTO DE CAPITAL CON FECHA 1-dic-2026: bloque `damodaran` (ERP implícita mensual y tabla de
+#      riesgo país de julio de 2026, ambas de A. Damodaran). No se actualizó al corte: la fuente publica el día 1 de cada mes.
+#
+# NO ES UNA RECOMENDACIÓN NI UN CONSENSO: es un punto de partida común. Cada casa puede discrepar de cualquier
+# valor. Si lo hace, edita este archivo en su repositorio (o captura el valor en su modelo), explica el porqué en
+# `rationale` y en `notas.md`, y lo envía (docs/consenso_a_ciegas.md, sección 3).
+#
+# QUÉ LEE EL MOTOR (tools/modelo) DE ESTE ARCHIVO
+#   mercado.usdmxn_spot, mercado.usdmxn_12m      conversión USD -> MXN de las emisoras que reportan en dólares
+#   damodaran.rf_usd_ajustada, .erp_madura, .prima_riesgo_pais_mexico     Ke por CAPM, si la casa elige ese camino
+#   largo_plazo.inflacion, largo_plazo.inflacion_eua      paso del Ke entre pesos y dólares
+#   largo_plazo.crecimiento_nominal               referencia para la alerta de crecimiento terminal
+#   El resto es información para los supuestos de cada casa.
+#
+# Convención: decimales (7.25% = 0.0725); EMBI en pb; USDMXN en pesos por dólar; EURUSD en dólares por euro.
+# estado: sin_inicializar | preliminar | vigente. Mientras no esté 'vigente', los modelos corren con alerta.
+# [P] documento o serie primaria; [S] agregador o prensa; [D] cálculo aritmético con sus componentes.
+
+estado: vigente
+fecha_actualizacion: 2026-12-18   # fecha de corte de los datos observados (archivo preparado el 21-dic-2026); pronósticos con fecha 2-dic-2026
+responsable: macro-economist      # organizador de la ronda A1
+fuentes:
+  # --- DATOS OBSERVADOS AL CORTE 2026-12-18 (consultadas el 21-dic-2026) ---
+  - "[P] Banxico SIE API, FIX SF43718 (fecha de determinación; 18-dic-2026: 20.0927, máximo de 2026; prom. 2-ene a 18-dic-2026 = 17.7526, 243 obs.), euro en pesos SF46410 (18-dic: 21.5263) y dólar en pesos SF46405: https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718,SF46410,SF46405/datos/2025-01-01/2026-12-21"
+  - "[P] Banxico SIE API, tasa objetivo SF61745 (6.25% al 18-dic), TIIE 28 SF43783 (6.4946% al 18-dic), TIIE de fondeo SF331451 (6.25% al 18-dic), Cetes 28 por fecha de subasta SF60633 (6.21% el 15-dic), Bono M 10a subasta SF44071 (9.14%, fecha de la serie 17-dic): https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF61745,SF43783,SF331451,SF60633,SF44071/datos/2026-11-15/2026-12-21"
+  - "[P] Banxico SIE, vector de precios de títulos gubernamentales 'on the run' (cuadro CF300): Bonos 7 a 10 años, plazo SF45430 (3,352 días), precio limpio SF45454 (92.463174), precio sucio SF45455 (94.818730), cupón SF45478 (8.00%), al 18-dic-2026; Cetes 28 días tasa SF45470 (6.45% al 18-dic): https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF45430,SF45454,SF45455,SF45478,SF45470/datos/2026-11-17/2026-12-21"
+  - "[P] Banxico, anuncio de política monetaria del 17-dic-2026 (tasa objetivo sin cambio en 6.25%, por mayoría 4-1; un voto por subir a 6.50%; consigna el alza de 25 pb de la Reserva Federal en diciembre): https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/%7B14AC4FB4-390E-3B0C-BA3D-C035E78959FF%7D.pdf"
+  - "[S] Reserva Federal, decisión del 9-dic-2026 (rango de fondos federales 4.00%-4.25%, +25 pb). Comunicado oficial (no se pudo abrir desde el entorno de trabajo; el dato se tomó del comunicado de Banxico del 17-dic y de titulares de prensa): https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  - "[P] Banxico SIE API, INPC SP1 (nov-2026: 148.176; anual 3.88%, SP30578) y subyacente SP74625 (nov-2026: 147.072; anual 3.65% [D]): https://www.banxico.org.mx/SieAPIRest/service/v1/series/SP1,SP30578,SP74625/datos/2025-11-01/2026-12-21"
+  - "[P] Yahoo Finance chart API (Cboe ^TNX), UST 10a cierre 18-dic-2026 4.979%: https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?period1=1735603200&period2=1798156800&interval=1d"
+  - "[P] Yahoo Finance chart API, S&P/BMV IPC (^MXX) cierre 18-dic-2026 69,837.42 y S&P 500 (^GSPC) 7,301.33: https://query1.finance.yahoo.com/v8/finance/chart/%5EMXX?period1=1735603200&period2=1798156800&interval=1d"
+  - "[P] Yahoo Finance chart API, monedas contra el dólar (EURUSD=X, BRL=X, COP=X, PEN=X, CLP=X, ARS=X; cierres diarios, fecha en hora de Londres): https://query1.finance.yahoo.com/v8/finance/chart/BRL%3DX?period1=1735603200&period2=1798156800&interval=1d"
+  - "[P] Banxico SIE API, tipos de cambio para revalorización de balance del Banco de México (fin de mes; BRL SF57766/SF57767, COP SF57776/SF57777, PEN SF57874/SF57875, CLP SF57772/SF57773, ARS SF57750/SF57751, EUR SF57922/SF57923, USD SF57805): https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF57750,SF57766,SF57772,SF57776,SF57874,SF57922,SF57805,SF57751,SF57767,SF57773,SF57777,SF57875,SF57923/datos/2025-08-01/2026-12-21"
+  # --- FUENTES DEL ESCENARIO DE PRONÓSTICOS (consultadas el 2-dic-2026) ---
+  - "Banxico SIE API, FIX SF43718 (diario; prom. 2-ene a 1-dic-2026 = 17.6340, 230 obs.; último 19.6533 el 1-dic): https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718/datos/2026-01-01/2026-12-02"
+  - "Banxico SIE API, FIX promedio mensual SF17908 (ene 17.6449 ... oct 18.4340, nov 18.9643): https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF17908/datos/2025-01-01/2026-12-02"
+  - "Banxico SIE API, canasta DEG: euro en pesos SF46410 y dólar en pesos SF46405 (EURUSD = SF46410/SF46405; 1-dic: 21.4614/19.6533 = 1.0920): https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF46410,SF46405/datos/2025-12-01/2026-12-02"
+  - "Banxico SIE API, tasa objetivo SF61745 (6.25% al 2-dic), TIIE 28 SF43783 (6.7056% al 2-dic), TIIE de fondeo SF331451 (6.30% al 1-dic): https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF61745,SF43783,SF331451/datos/2026-11-01/2026-12-02"
+  - "Banxico SIE API, Cetes 28 por fecha de subasta SF60633 (6.20% el 1-dic) y Bono M 10a subasta SF44071 (9.28% el 19-nov): https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF60633,SF44071/datos/2026-11-01/2026-12-02"
+  - "Banxico SIE API, remesas totales SE27803 (oct-2026 USD 6,068.7 mn; ene-oct 53,255.3 mn, +2.6%; 2025 revisado 62,471.7 mn): https://www.banxico.org.mx/SieAPIRest/service/v1/series/SE27803/datos/2024-01-01/2026-12-02"
+  - "Banxico SIE API, INPC índice SP1 e inflación anual SP30578 (oct-2026 147.026; 3.75%): https://www.banxico.org.mx/SieAPIRest/service/v1/series/SP1/datos/2025-09-01/2026-12-01"
+  - "Banxico, Encuesta a especialistas noviembre 2026 (publicada 1-dic-2026; levantada 18-27 nov): https://www.banxico.org.mx/publicaciones-y-prensa/encuestas-sobre-las-expectativas-de-los-especialis/%7BB513CE17-CDAB-AF7A-F415-24AE1870D2FA%7D.pdf"
+  - "Banxico, Informe Trimestral jul-sep 2026, resumen ejecutivo (26-nov-2026; PIB 2026 1.9%, 2027 2.0%, 2028 2.5%; inflación 4T26 3.7%, 4T27 3.0%): https://www.banxico.org.mx/publicaciones-y-prensa/informes-trimestrales/%7B2C781836-9A1C-98FB-B6C9-A1363949F96A%7D.pdf"
+  - "Banxico, Minuta 128 (decisión del 5-nov-2026; publicada 19-nov): https://www.banxico.org.mx/publicaciones-y-prensa/minutas-de-las-decisiones-de-politica-monetaria/%7BFF5D1AD4-3138-F1D7-ACE6-2D54E7072094%7D.pdf"
+  - "Banxico, calendario 2026 de anuncios de política monetaria (diciembre: 17-dic-2026): https://www.banxico.org.mx/politica-monetaria/d/%7B3B4BDA5B-E7E8-E414-2066-DA0CB3F7C36F%7D.pdf"
+  - "INEGI, INPC octubre 2026 (boletín 684/26; próxima publicación mensual 9-dic-2026): https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/inpc/inpc_2q2026_11.pdf"
+  - "INEGI, IGAE septiembre 2026 (-0.7% m/m, +3.0% a/a): https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/igae/igae2026_11.pdf"
+  - "INEGI, IOAE octubre 2026 (+0.2% m/m, +2.3% a/a): https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/ioae/ioae2026_11.pdf"
+  - "Yahoo Finance (Cboe ^TNX), UST 10a cierre 1-dic-2026 5.054%: https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=1mo&interval=1d"
+  - "Yahoo Finance, S&P/BMV IPC (^MXX) cierre 1-dic-2026 71,686.26: https://query1.finance.yahoo.com/v8/finance/chart/%5EMXX?range=1mo&interval=1d"
+  - "Kalshi, FOMC 9-dic-2026 (alza de 25 pb ~91% de probabilidad implícita, consultado vía búsqueda 2-dic): https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec"
+  - "Robinhood prediction markets, decisión Fed 9-dic-2026 (fecha de la reunión): https://invest.robinhood.com/us/en/prediction-markets/economics/events/fed-rate-decision-in-december-2026-dec-09-2026/"
+  - "BCE vía Banco de España, decisión 29-oct-2026 (facilidad de depósito 2.50%): https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/ComunicadosBCE/DecisionesPoliticaMonetaria/26/mp261029.pdf"
+  - "BCE vía Banco de España, declaración de política monetaria 29-oct-2026 (inflación zona euro sep-2026 3.8%, energía 18.9%): https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/ComunicadosBCE/DecisionesPoliticaMonetaria/26/mps261029.pdf"
+  - "Bloomberg Línea, Diputados aprueban LIF 2027 (RFSP 3.9% del PIB 2027): https://www.bloomberglinea.com/latinoamerica/mexico/diputados-aprueban-ley-de-ingresos-2027-con-bolsa-de-mxn106-billones-y-complejo-deficit-fiscal/"
+  - "Expansión, Senado aprueba LIF 2027 (27-oct-2026): https://expansion.mx/economia/2026/10/27/senado-aprueba-ley-ingresos-derechos"
+  - "Crónica, Diputados aprueban PEF 2027 por MXN 10.6 billones (11-nov-2026): https://www.cronica.com.mx/nacional/2026/11/11/diputados-aprueban-presupuesto-2027-por-106-billones-de-pesos/"
+  - "Excélsior, PEF 2027 aprobado en lo particular, sin modificaciones: https://www.excelsior.com.mx/nacional/diputados-aprueban-particular-pef-2027-maratonica-sesion-20-horas"
+  - "Crónica, salario mínimo 2027 sin anuncio oficial (17-nov-2026): https://www.cronica.com.mx/nacional/2026/11/17/salario-minimo-2027-en-mexico-de-cuanto-sera-el-aumento-del-pago-a-trabajadores/"
+  # --- Fuentes del escenario de pronósticos (consultadas en nov-2026) ---
+  - "Banxico, comunicado de política monetaria 5-nov-2026 (recorte a 6.25%, votación 3-2): https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/%7B43236252-D06E-5231-27E8-058810A86A52%7D.pdf"
+  - "Excélsior, Banxico recorta a 6.25% (pronósticos de inflación 4T26 3.7%): https://www.excelsior.com.mx/finanzas/banxico-recorta-tasa-interes-6-25-votacion-dividida-preven-mantener-tasa"
+  - "El Financiero, peso cierra en 19.59 el 25-nov-2026 (cierre de jornada Banxico 19.5948): https://www.elfinanciero.com.mx/mercados/2026/11/25/peso-dolar-tipo-de-cambio-hoy-25-de-noviembre-de-2026/"
+  - "Milenio, cierre 25-nov-2026 (bono 10 años 9.28%): https://www.milenio.com/negocios/cierre-del-dolar-cotizacion-peso-mexicano-hoy-25-noviembre-2026"
+  - "Banxico SIE CF102 tipo de cambio: https://www.banxico.org.mx/SieInternet/consultarDirectorioInternetAction.do?sector=6&accion=consultarCuadro&idCuadro=CF102&locale=es"
+  - "Banxico SIE CF86 tipo de cambio promedio mensual: https://www.banxico.org.mx/SieInternet/consultarDirectorioInternetAction.do?accion=consultarCuadro&idCuadro=CF86"
+  - "Mundo Ejecutivo / cetes.app, subasta Cetes 24-nov-2026 (28d 6.20%): https://cetes.app/cetes-hoy"
+  - "DOF, TIIE 28 días y TIIE de fondeo (indicadores): https://sidof.segob.gob.mx/historicoIndicadores"
+  - "DOF, TIIE 28 días 19-nov-2026: https://dof.gob.mx/nota_detalle.php?codigo=5804325&fecha=19%2F11%2F2026"
+  - "Stockmarketwatch / Investing, UST 10a 4.85% al 25-nov-2026: https://stockmarketwatch.com/bonds/10-year-treasury-yield"
+  - "Bloomberg Línea, EMBI México 228 pb al 2-nov-2026 (JPMorgan): https://www.bloomberglinea.com/mercados/riesgo-pais-en-latinoamerica-comienza-noviembre-con-venezuela-al-alza-y-argentina-y-ecuador-lejos-de-sus-minimos/"
+  - "Federal Reserve, FOMC 28-oct-2026 (3.75%-4.00%): https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+  - "St. Louis Fed, FOMC SEP septiembre 2026: https://fredblog.stlouisfed.org/2026/09/fomc-summary-of-economic-projections-september-2026/"
+  - "BEA vía IndexBox, PIB EUA 3T26 2a estimación 4.3%: https://www.indexbox.io/blog/us-gdp-growth-accelerates-to-43-in-third-quarter-bea-second-estimate-shows/"
+  - "INEGI, INPC 1a quincena nov-2026 (3.96%, subyacente 3.68%): https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/inpc/inpc_1q2026_11.pdf"
+  - "INEGI, boletines INPC 2026 (serie mensual): https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/inpc/inpc_2q2026_09.pdf"
+  - "Zeta Tijuana / INEGI, inflación oct-2026 3.75%: https://zetatijuana.com/2026/11/inegi-reporta-inflacion-anual-de-3-75-por-ciento-en-octubre-su-nivel-mas-alto-desde-mayo/"
+  - "INEGI, PIB 3T26 cifras revisadas (0.9% t/t, 3.3% a/a): https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/pibt/pib_Pconst2026_11.pdf"
+  - "Infobae, PIB 3T26 3.3% anual (23-nov-2026): https://www.infobae.com/mexico/2026/11/23/pib-de-mexico-crece-33-anual-en-el-tercer-trimestre-de-2026-informa-inegi/"
+  - "INEGI, PIB estimación oportuna 3T26 (ene-sep 1.9%): https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/pibo/pib_eo2026_10.pdf"
+  - "Expansión, PIB 4T25 y 2025: https://expansion.mx/economia/2026/02/23/el-pib-crecio-1-8-al-cierre-de-2025-y-supero-la-estimacion-preliminar"
+  - "INEGI, consumo privado ago-2026 (1.4% a/a): https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/imcp/imcpmi2026_11.pdf"
+  - "Crónica / INEGI, inversión fija ago-2026 (ene-ago +2.2%): https://www.cronica.com.mx/negocios/2026/11/05/inversion-fija-bruta-registra-en-agosto-caida-de-18-reporta-inegi/"
+  - "N+ / Banxico, remesas ene-sep 2026: https://www.nmas.com.mx/economia/remesas-a-mexico-crecen-21-de-enero-a-septiembre-de-2026-banxico/"
+  - "El Imparcial / Banxico, remesas 2025 USD 61,791 mn: https://www.elimparcial.com/dinero/2026/02/03/mientras-donald-trump-va-contra-los-migrantes-en-estados-unidos-mexico-recibio-61-mil-791-millones-de-dolares-en-remesas-en-2025-reporto-banco-de-mexico/"
+  - "UnoTV, salario mínimo 2027 (CONASAMI, sin anuncio oficial): https://www.unotv.com/nacional/salario-minimo-2027-conasami-abrira-sesion-permanente-entre-23-y-27-de-noviembre/"
+  - "El Financiero, Encuesta Citi 20-nov-2026: https://www.elfinanciero.com.mx/economia/2026/11/20/economistas-esperan-inflacion-alta-y-depreciacion-del-peso-para-el-cierre-de-2026-encuesta-citi/"
+  - "Revista Fortuna, Encuesta Citi 20-nov-2026 (tasa 6.25% 2026-2027): https://revistafortuna.com.mx/2026/11/20/ven-analistas-inflaciones-mas-altas-en-2026-y-2027-y-una-mayor-debilidad-en-el-tipo-de-cambio-este-ano-sondeo-citi-mexico/"
+  - "Infobae, Encuesta Banxico especialistas (publicada 3-nov-2026): https://www.infobae.com/mexico/2026/11/03/encuesta-de-banxico-ve-un-peso-mas-debil-en-el-futuro-pero-mejora-la-perspectiva-de-crecimiento-economico/"
+  - "Expansión, Paquete Económico 2027 / CGPE: https://expansion.mx/economia/2026/09/08/paquete-economico-2027-hacienda-pib-economia-criterios"
+  - "Excélsior, CGPE 2027 marco macro: https://www.excelsior.com.mx/finanzas/paquete-economico-2027-hacienda-proyecta-pib-hasta-2-5"
+  - "México, ¿cómo vamos?, Paquete Económico 2027: https://mexicocomovamos.mx/publicaciones/2026/09/un-primer-vistazo-al-paquete-economico-2027/"
+  - "El CEO, calificaciones soberanas 2026: https://elceo.com/economia/estas-son-las-calificaciones-crediticias-de-mexico-en-2026-segun-sp-fitch-y-moodys/"
+  - "Proceso, Sección 301 / México fuera por ahora (25-nov-2026): https://www.proceso.com.mx/economia/2026/11/25/mexico-libra-por-ahora-otro-arancel-de-trump-podria-ir-en-el-t-mec-384357.html"
+  - "Freightspot, estado de la revisión del T-MEC: https://www.freightspot.com/blog/revision-tmec-2026-estado-negociacion-mexico-estados-unidos"
+  - "EY, Suprema Corte EUA sobre IEEPA (20-feb-2026): https://globaltaxnews.ey.com/news/2026-0486"
+  - "Damodaran, Country Risk 2026 Edition: https://aswathdamodaran.substack.com/p/country-risk-determinants-measures"
+  - "InvestLog, CRP México jul-2026 (Damodaran): https://tools.theinvestlog.com/indicators/country-risk-premiums/"
+  - "Damodaran ctryprem ene-2026: https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html"
+  - "Damodaran Online, home page (implied ERP 1-nov-2026 = 4.41%, T-bond 4.94%): https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm"
+  - "Damodaran, histimpl (fila 2025: S&P 6845.50, T-bond 4.18%, ERP 4.23%): https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histimpl.html"
+  - "Philadelphia Fed, SPF 4T-2026 (CPI 10a 2.49%, PCE 10a 2.23%): https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/spf-q4-2026"
+  - "TIPSWatch, subasta TIPS 10a 19-nov-2026 (breakeven 2.15%): https://tipswatch.com/2026/11/19/10-year-tips-auction-gets-real-yield-of-2-903-highest-in-24-years/"
+  - "FRED T10YIE (breakeven 10a): https://fred.stlouisfed.org/series/T10YIEM/"
+  - "Stocktwits, S&P 500 cierre 30-oct-2026 7,580.07: https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-third-straight-week-lower-as-investors-move-away-from-tech-ai-amzn-intc-lly-rblx-in-focus/cZUKKlTR9cJ"
+  - "Neuberger Berman, recompras S&P 500 12m a jun-2026 USD 1.10 billones: https://www.nb.com/insights/market-signals-equity-buybacks-shifting-buyer-base-drives-record-high-activity"
+  - "Monex, Reporte Bursátil mayo-2026 (P/U IPC 15.5x): https://www.monex.com.mx/portal/download/reportes/Mdos%20y%20Emi%20Msual%20Mayo%202026.pdf"
+
+mercado:             # DATOS OBSERVADOS AL CORTE 2026-12-18 (fecha y fuente de cada dato en su comentario), salvo usdmxn_12m y embi_mexico_pb
+  usdmxn_spot: 20.0927           # [P] FIX determinado el 18-dic-2026 (Banxico SIE SF43718); máximo de 2026. Al 1-dic-2026: 19.6533
+  usdmxn_12m: 20.00              # PRONÓSTICO del escenario de referencia (2-dic-2026), SIN ACTUALIZAR: nivel a 12 meses (nov-2027 ~20.00; dic-2027 ~20.10). El motor lo usa para convertir el precio objetivo de emisoras que reportan en USD. Queda por debajo del spot al corte (20.0927)
+  tasa_banxico: 0.0625           # [P] tasa objetivo 6.25% al 18-dic-2026 (SIE SF61745). Decisión del 17-dic-2026: sin cambio, por mayoría 4-1 (un voto por subir a 6.50%). Recorte previo de 25 pb el 5-nov-2026
+  tiie_28: 0.0649                # [P] TIIE 28 días 6.4946% al 18-dic-2026 (SIE SF43783); al 2-dic: 6.7056%. TIIE de fondeo 6.25% al 18-dic (SIE SF331451)
+  cetes_28: 0.0621               # [P] subasta primaria del 15-dic-2026 (SIE SF60633); subasta del 1-dic: 6.20%. Mercado secundario al 18-dic: 6.45% (SIE SF45470, vector 'on the run', 27 días por vencer)
+  m_bono_10y: 0.0922             # [D] 9.22% al 18-dic-2026: rendimiento a vencimiento calculado con el vector 'on the run' de Banxico (SIE CF300, Bonos 7 a 10 años: 3,352 días por vencer, cupón 8.00%, precio limpio 92.463174, precio sucio 94.818730; cupones de 182 días, base 360). Subasta primaria: 9.14% (SIE SF44071, fecha de la serie 17-dic); la anterior, 9.28% (19-nov). Referencia de mercado (NO es la rf del CAPM)
+  ust_10y: 0.0498                # [P] 4.979% cierre 18-dic-2026 (Cboe ^TNX vía Yahoo Finance); al 1-dic: 5.054%. El bloque damodaran usa 4.96% (1-dic)
+  embi_mexico_pb: 228            # NO ES DATO AL CORTE: EMBIG México (JPMorgan) al 2-nov-2026, último dato hallado en fuente pública. Dato al 18-dic-2026: [DATO PENDIENTE]. Informativo (el CAPM de referencia usa el diferencial de Damodaran)
+  eurusd_spot: 1.0713            # [D] dólares por euro, 18-dic-2026 = EURMXN 21.5263 (SIE SF46410) / USDMXN 20.0927 (SIE SF46405, FIX) del mismo día. Yahoo (EURUSD=X) 18-dic: 1.0731. Al 1-dic: 1.0920
+  # Rango de fondos federales (EUA) al corte: 4.00%-4.25% tras el alza de 25 pb del 9-dic-2026 (no hay clave en este archivo; ver mercado_al_corte.md).
+
+damodaran:           # REFERENCIA CON FECHA 1-dic-2026, SIN ACTUALIZAR AL CORTE. Costo de capital, convención de Damodaran (fuente primaria):
+                     #   Ke_USD = rf_usd_ajustada + beta*erp_madura + lambda*prima_riesgo_pais_mexico
+                     #   Ke_MXN = (1+Ke_USD)*(1+inflacion LP MX)/(1+inflacion LP EUA) - 1
+                     # rf_usd_ajustada y erp_madura son de la MISMA fecha y se actualizan juntas cada mes.
+  tbond_fecha_erp: 0.0496             # T-bond 10a usado por Damodaran el 1-dic-2026
+  diferencial_incumplimiento_eua: 0.0022   # Aa1; Damodaran lo resta del T-bond para la rf en dólares
+  rf_usd_ajustada: 0.0474             # 4.96% - 0.22% (Damodaran: "adjusted dollar riskfree rate"), 1-dic-2026
+  erp_madura: 0.0462                  # ERP implícita S&P 500 al 1-dic-2026 (TTM, payout ajustado); nov: 4.41%
+  fecha_erp_madura: 2026-12-01
+  diferencial_incumplimiento_mexico: 0.0175   # 0.017499 por calificación Moody's Baa3 (ctrypremJuly26.xlsx); CDS neto de Suiza: 1.46%
+  ratio_volatilidad_acciones_bonos: 1.554     # implícito en la tabla (2.7202% / 1.7499%)
+  prima_riesgo_pais_mexico: 0.0272    # 0.027202 (ctrypremJuly26.xlsx, hoja "ERPs by country"); ERP total México 6.92%
+  calificacion_base: "Moody's Baa3 (rebaja desde Baa2 el 20-may-2026); S&P BBB; Fitch BBB-"
+  fecha_tabla_pais: 2026-07-01        # siguiente actualización de Damodaran: enero 2027
+  fuente: "Verificado en fuente primaria: https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm (Implied ERP on December 1, 2026 = 4.62%, T-bond 4.96%, diferencial EUA 0.22%; nov: 4.41%/4.94%) y https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx"
+
+pronosticos:         # ESCENARIO DE REFERENCIA CON FECHA 2-dic-2026, SIN ACTUALIZAR AL CORTE. Un bloque por año
+  # 2026 = observado (ene-oct) + estimado de cierre del escenario. 2027-2031 = pronóstico del escenario.
+  # Desfases frente a lo observado al 18-dic-2026: ver mercado_al_corte.md, sección 6 (aquí no se corrigieron).
+  # deficit_fiscal_pib = RFSP (Requerimientos Financieros del Sector Público, % del PIB).
+  # remesas_usd_mmd = miles de millones de USD (base: cifras revisadas de Banxico SIE SE27803; 2025 = 62.47).
+  # salario_minimo_aumento = aumento nominal del salario mínimo general (zona general) vigente desde el 1-ene de ese año.
+  # eurusd = dólares por euro (promedio del año y cierre de diciembre). 2026 promedio = 230 obs. SIE (1.1523) + dic a 1.09.
+  # usdmxn_promedio 2026 = (17.6340 x 230 obs. FIX al 1-dic + 19.65 x 21 días hábiles restantes de dic) / 251 = 17.80.
+  2026: {pib_real: 0.020, inflacion_dic: 0.040, inflacion_promedio: 0.038, tasa_banxico_dic: 0.0625,
+         usdmxn_dic: 19.70, usdmxn_promedio: 17.80, m_bono_10y_dic: 0.0930, consumo_privado_real: 0.014,
+         inversion_fija_real: 0.025, remesas_usd_mmd: 64.2, salario_minimo_aumento: 0.13,
+         pib_eua_real: 0.024, deficit_fiscal_pib: 0.041, eurusd_promedio: 1.147, eurusd_dic: 1.090}
+  2027: {pib_real: 0.018, inflacion_dic: 0.038, inflacion_promedio: 0.0395, tasa_banxico_dic: 0.0625,
+         usdmxn_dic: 20.10, usdmxn_promedio: 19.95, m_bono_10y_dic: 0.0920, consumo_privado_real: 0.018,
+         inversion_fija_real: 0.010, remesas_usd_mmd: 65.2, salario_minimo_aumento: 0.12,
+         pib_eua_real: 0.021, deficit_fiscal_pib: 0.042, eurusd_promedio: 1.095, eurusd_dic: 1.100}
+  2028: {pib_real: 0.020, inflacion_dic: 0.036, inflacion_promedio: 0.037, tasa_banxico_dic: 0.0600,
+         usdmxn_dic: 20.30, usdmxn_promedio: 20.20, m_bono_10y_dic: 0.0900, consumo_privado_real: 0.020,
+         inversion_fija_real: 0.025, remesas_usd_mmd: 66.1, salario_minimo_aumento: 0.11,
+         pib_eua_real: 0.020, deficit_fiscal_pib: 0.038, eurusd_promedio: 1.105, eurusd_dic: 1.110}
+  2029: {pib_real: 0.021, inflacion_dic: 0.035, inflacion_promedio: 0.0355, tasa_banxico_dic: 0.0575,
+         usdmxn_dic: 20.50, usdmxn_promedio: 20.40, m_bono_10y_dic: 0.0880, consumo_privado_real: 0.021,
+         inversion_fija_real: 0.030, remesas_usd_mmd: 67.1, salario_minimo_aumento: 0.10,
+         pib_eua_real: 0.020, deficit_fiscal_pib: 0.036, eurusd_promedio: 1.113, eurusd_dic: 1.115}
+  2030: {pib_real: 0.020, inflacion_dic: 0.035, inflacion_promedio: 0.035, tasa_banxico_dic: 0.0575,
+         usdmxn_dic: 20.70, usdmxn_promedio: 20.60, m_bono_10y_dic: 0.0875, consumo_privado_real: 0.020,
+         inversion_fija_real: 0.025, remesas_usd_mmd: 68.1, salario_minimo_aumento: 0.09,
+         pib_eua_real: 0.019, deficit_fiscal_pib: 0.035, eurusd_promedio: 1.118, eurusd_dic: 1.120}
+  2031: {pib_real: 0.020, inflacion_dic: 0.035, inflacion_promedio: 0.035, tasa_banxico_dic: 0.0575,
+         usdmxn_dic: 20.90, usdmxn_promedio: 20.80, m_bono_10y_dic: 0.0875, consumo_privado_real: 0.020,
+         inversion_fija_real: 0.025, remesas_usd_mmd: 69.2, salario_minimo_aumento: 0.06,
+         pib_eua_real: 0.019, deficit_fiscal_pib: 0.035, eurusd_promedio: 1.123, eurusd_dic: 1.125}
+
+largo_plazo:         # ESCENARIO DE REFERENCIA CON FECHA 2-dic-2026, sin cambio
+  inflacion_eua: 0.025          # CPI 10 años 2026-2035 = 2.49% (SPF 4T26, Philadelphia Fed). CPI y no PCE: comparable con el INPC. Breakeven 10a 2.15%-2.27% (nov-2026) como cota inferior.
+  crecimiento_pib_real: 0.020
+  inflacion: 0.035
+  crecimiento_nominal: 0.0557    # (1.020 x 1.035) - 1 = 5.57%; tope de referencia para g terminal en MXN
+
+temas_clave: []      # vacío a propósito: los temas clave son opinión de cada casa

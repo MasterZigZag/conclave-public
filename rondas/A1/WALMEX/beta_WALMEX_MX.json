@@ -1,0 +1,33 @@
+{
+  "simbolo": "WALMEX.MX",
+  "fecha_calculo": "2026-12-21",
+  "fuente": "Yahoo Finance (query1 chart API)",
+  "metodo": "Regresiones de rendimientos semanales de la acción contra el índice, sin ajustar y con ajuste de Blume (0.67 x beta + 0.33). Son estadísticas observadas, no una recomendación: qué beta usar, o si usar alguna, es juicio de cada casa.",
+  "ipc_2y": {
+    "beta": 0.7417029164896988,
+    "beta_blume": 0.8269409540480982,
+    "error_estandar": 0.13112875349631387,
+    "r2": 0.2387700301476211,
+    "semanas": 104,
+    "desde": "2024-S52",
+    "hasta": "2026-S51"
+  },
+  "ipc_5y": {
+    "beta": 0.8015979339023332,
+    "beta_blume": 0.8670706157145633,
+    "error_estandar": 0.07770032936825665,
+    "r2": 0.2920467285737677,
+    "semanas": 260,
+    "desde": "2021-S52",
+    "hasta": "2026-S51"
+  },
+  "referencia_eem_usd_2y": {
+    "beta": 0.08705480224280804,
+    "beta_blume": 0.3883267175026814,
+    "error_estandar": 0.11834131313955965,
+    "r2": 0.005491551990482568,
+    "semanas": 100,
+    "desde": "2024-S52",
+    "hasta": "2026-S51"
+  }
+}

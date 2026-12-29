@@ -1,0 +1,199 @@
+# Modelo corporativo WALMEX (Wal-Mart de México y Centroamérica, serie *) - BASE COMÚN DEL PAQUETE DE INSUMOS (fecha de corte 2026-12-18)
+# Cifras en millones de MXN (salvo por acción). Los bloques `meta`, `market` (salvo los null) e `historical` son DATOS
+# REPORTADOS, iguales para todas las casas: no los cambies. Los null y los bloques `assumptions` y `valuation` son tu juicio.
+# Detalle y fuentes de cada cifra: datos_walmex.md (misma carpeta del paquete).
+# NOVEDAD DEL MOTOR: `valuation.net_debt_adjustment` (opcional; si no lo agregas vale 0; monto positivo resta valor; en null el motor se detiene). LEEME.md de la ronda, convención 12(d).
+#
+# CONVENCIÓN COMÚN DE ARRENDAMIENTOS (IFRS 16), para que los estimados de todas las casas sean comparables:
+#   * "ebitda" = EBITDA REPORTADO, post-IFRS 16: las rentas fijas NO están en el EBITDA (bajan como depreciación de derechos
+#     de uso e intereses de arrendamientos). La renta variable sí es gasto operativo y ya está restada.
+#   * "d_and_a" = D&A reportada del estado de flujos; INCLUYE la depreciación de derechos de uso (5,858 en 2025).
+#   * "net_interest_expense" = gastos financieros - ingresos financieros reportados; INCLUYE los intereses de arrendamientos
+#     (9,115 de 9,617 en 2025).
+#   * "capex" = activos de larga duración pagados en efectivo. NO incluye las altas de derechos de uso (no son flujo de efectivo;
+#     serie en datos_walmex.md, sección 3). Cómo tratas las altas de derechos de uso en tus proyecciones es tu juicio: decláralo en notas.md.
+#   * Deuda = PASIVOS POR ARRENDAMIENTO (corto + largo plazo). WALMEX no tiene deuda bancaria ni bursátil al 3T26.
+#   * Cualquier múltiplo objetivo VE/EBITDA debe estar en esta misma base: VE con pasivos por arrendamiento / EBITDA post-IFRS 16.
+#
+# QUÉ HACE EL MOTOR CON LOS ARRENDAMIENTOS EN ESTA CONVENCIÓN. Son hechos del motor (tools/modelo/corporativo.py), comprobados
+# corriéndolo sobre copias llenas de este archivo; tabla de efectos por campo en datos_walmex.md, sección 3:
+#   * El motor no tiene campos de arrendamientos: el pasivo por arrendamiento es su "deuda" y los derechos de uso van dentro
+#     de su "activo fijo neto". Parte de dic-2025: deuda 80,848; activo fijo neto 262,759 (de ellos, derechos de uso 63,545).
+#   * Flujo descontado: FCFF = EBIT x (1 - tax_rate) + D&A - capex - aumento del capital de trabajo, con EBIT = EBITDA - D&A.
+#     Ninguna renta fija, interés ni pago de principal de arrendamientos se resta en el FCFF. `cost_of_debt`, `debt_change` y
+#     `acquisitions` no mueven el FCFF; tampoco el precio objetivo del método dcf cuando `market.dividends_ntm_per_share` es
+#     un número (en null, el motor resta ahí el DPA proyectado prorrateado, que depende de la utilidad neta). Al valor empresa
+#     se le resta `market.net_debt` (78,619, que trae dentro el pasivo por arrendamiento de 84,020). El WACC usa
+#     `valuation.cost_of_debt_pre_tax` y `valuation.target_debt_to_capital`, no `assumptions.cost_of_debt`.
+#   * Gasto financiero proyectado = cost_of_debt x deuda al inicio del año - cash_yield x caja al inicio del año. Entra a la
+#     utilidad neta, a la UPA y a la caja proyectada.
+#   * Deuda proyectada = deuda del año anterior + debt_change; nada más la mueve (con debt_change = 0 queda en 80,848 los 10
+#     años). `debt_change` mueve la deuda y la caja por el mismo monto en ese año; no mueve el activo fijo neto.
+#   * Activo fijo neto proyectado = el del año anterior + capex - D&A + acquisitions. El capex (`capex_pct_revenue` x ingresos)
+#     siempre sale de la caja y siempre se resta en el FCFF. La D&A proyectada es `d_and_a_pct_revenue` x ingresos: un monto
+#     que se suma al activo fijo neto (por capex o por `acquisitions`) no la cambia.
+#   * `assumptions.acquisitions` es un campo opcional que NO viene en la plantilla (monto por año: escalar o lista de 10
+#     valores; si no lo agregas o va en null vale 0 SIN avisar): suma al activo fijo neto y resta de la caja; no entra al FCFF.
+#   * NO existen: un campo para altas de derechos de uso, uno para pagos de arrendamiento, uno que separe la depreciación de
+#     derechos de uso del resto de la D&A, ni un modo pre-IFRS 16. Un renglón con un nombre que el motor no conoce se ignora
+#     SIN avisar.
+#   * El método de múltiplos VE/EBITDA resta la deuda neta PROYECTADA (deuda - caja, interpolada a la fecha objetivo entre
+#     dic-2026E y dic-2027E), no `market.net_debt`. `valuation.net_debt_adjustment` se resta en el flujo descontado y en
+#     VE/EBITDA; no en P/U.
+#
+# CONVENCIÓN COMÚN DE DEUDA NETA (una sola fecha de corte para precio, acciones y caja distribuida):
+#   * El precio del 2026-12-18 es EX-DERECHO de las dos exhibiciones del dividendo 2026 (pagadas el 18-nov y el 9-dic) y las
+#     acciones en circulación ya descuentan las recompras de oct-nov. Por eso `market.net_debt` es la deuda neta reportada al
+#     30-sep-2026 MÁS esas dos salidas de caja ya ocurridas (cálculo con sus componentes en el comentario del campo).
+#   * No incluye el flujo generado por la operación entre el 30-sep y el corte: no se ha reportado.
+#   * Ningún dividendo decretado queda pendiente de pago al corte: no restes ni sumes otra vez los de 2026.
+
+meta:
+  ticker: WALMEX
+  serie: "*"
+  name: "Wal-Mart de México, S.A.B. de C.V. (Walmart de México y Centroamérica)"
+  sector: consumo
+  model_type: corporativo
+  currency: MXN
+  units: millones
+  analyst: null               # el id de tu casa
+  last_update: 2026-12-21
+  projection_years: 10        # 2026E (ya se conocen 9M26) + 9 años completos 2027E-2035E. No lo cambies
+
+market:
+  price: 49.23                # cierre 2026-12-18 (Yahoo Finance chart API, WALMEX.MX, barra diaria). Ex-derecho del dividendo 2026
+  price_currency: MXN
+  price_date: 2026-12-18
+  shares_outstanding: 17099.92  # acciones en circulación al 26-nov-2026 (aviso de recompra BMV recompra_1607762: 17,099,920,906); fondo de recompra 2026 agotado ese día
+  balance_date: 2026-09-30
+  # Deuda neta reportada 3T26 (XBRL BMV): arrendamientos CP 5,676 + LP 78,344 = 84,020 - efectivo 27,065 = 56,955.
+  # + recompras del 1-oct al 26-nov-2026: 2,000 (remanente del fondo: 2,000.0 mn al 14-sep y al 30-sep; MXN 9 al 26-nov)
+  # + dividendo ordinario 2026 de 1.16 por acción, decretado y por pagar al 30-sep: 19,664 (XBRL 3T26), pagado el 18-nov y el 9-dic
+  # = 78,619 [cálculo]. Ver "CONVENCIÓN COMÚN DE DEUDA NETA" arriba y datos_walmex.md, sección 5.
+  # No hay deuda en moneda extranjera que revaluar: sin deuda bancaria ni bursátil; el pasivo por arrendamiento va como en el balance del 30-sep.
+  net_debt: 78619
+  minority_interest: 0        # dato: WALMEX no tiene participación no controladora (2021-2025 y 9M26)
+  investments_associates: 0   # dato: sin inversiones en asociadas en el balance
+  dividends_ntm_per_share: null   # TU JUICIO: dividendo por acción que esperas del 2026-12-18 al 2027-12-18. Al corte no hay ninguno decretado pendiente de pago (las dos exhibiciones de 0.58 de 2026 ya se pagaron y están fuera del precio). Historia de dividendos en datos_walmex.md, sección 7. DEBE SER UN NÚMERO: con null el motor corre (prorratea el dividendo de tu payout, sin avisar), pero el verificador de la ronda lo rechaza
+
+historical:
+  source: "Comunicados de resultados 4T21, 4T22, 4T23, 4T24, 4T25 y 3T26 (BMV, eventemi_1165270/1255209/1347235/1441178/1534519/1598123), XBRL 3T26 (BMV ifrsxbrl_1598127) y Reporte Anual 2025 (BMV anexon_1553220). Paquete de insumos común WALMEX, corte 2026-12-18; detalle en datos_walmex.md"
+  years: [2021, 2022, 2023, 2024, 2025]
+  # --- estado de resultados (ingresos totales = ventas netas + otros ingresos)
+  revenue: [736044, 819169, 886523, 958507, 1011598]
+  ebitda: [81214, 87370, 93853, 99998, 103447]          # post-IFRS 16, reportado. 2023 incluye dos efectos no recurrentes (sin ellos, 94,315)
+  d_and_a: [18306, 19359, 20577, 22639, 24953]          # estado de flujos (depreciación y amortización); incluye derechos de uso
+  net_interest_expense: [5612, 4645, 4669, 8428, 9617]  # utilidad de operación - utilidad antes de impuestos (gastos - ingresos financieros); incluye intereses de arrendamientos
+  other_income: [null, null, null, null, null]
+  tax: [13158, 14392, 17017, 15104, 18986]
+  minority_net_income: [0, 0, 0, 0, 0]
+  net_income: [44138, 48974, 51590, 53827, 49891]       # utilidad neta controladora (= consolidada)
+  dps: [1.63, 1.71, 2.69, 2.17, 1.69]                    # ordinario + extraordinario pagado en el año
+  # --- flujo
+  capex: [20466, 21304, 28792, 34764, 38982]             # "activos de larga duración" en efectivo (no incluye altas de derechos de uso)
+  # --- balance al cierre
+  cash: [42817, 47427, 40669, 36514, 28591]
+  total_debt: [null, 69839, 75254, 79730, 80848]         # pasivos por arrendamiento, corto + largo plazo (estados financieros auditados): 2022 3,512 + 66,327; 2023 4,312 + 70,942; 2024 4,735 + 74,995; 2025 5,187 + 75,661. 2021: el largo plazo no está desglosado [DATO PENDIENTE]
+  net_working_capital: [506, 7225, 3618, 13586, 10182]   # cuentas por cobrar - neto + inventarios - cuentas por pagar (comunicados 4T)
+  net_ppe: [200219, 208634, 222606, 249025, 262759]      # inmuebles y equipo + derechos de uso + propiedades de inversión. Intangibles y crédito mercantil quedan fuera (el motor los lleva en "otros activos netos")
+  minority_equity: [0, 0, 0, 0, 0]
+  equity: [185882, 202468, 199086, 232875, 235580]
+  shares: [null, 17461.40, 17446.32, 17446.32, 17292.21] # acciones al 31-dic (notas de capital social, estados financieros auditados): 2022 17,461,402,631; 2023 y 2024 17,446,322,177; 2025 17,292,211,803. 2021: sin documento en el paquete [DATO PENDIENTE]
+
+# ------------------------------------------------------------------ DE AQUÍ PARA ABAJO, TODO ES TU JUICIO
+# Supuestos: escalar (se repite cada año) o lista con un valor por año proyectado (10 valores: 2026E-2035E).
+# 2026E = 9M26 reportado + tu estimado del 4T26 (los nueve meses y el 4T25 están en datos_walmex.md, sección 4).
+#
+# DE DÓNDE PARTE 2026E (LEEME.md de la ronda, convención 7): las proyecciones arrancan del balance de dic-2025 (17,292.21 mn
+# de acciones, caja 28,591), no de `market`. Las recompras de 2026 (10,000; -192.29 mn de acciones) y el dividendo de 2026
+# (1.16 por acción; 19,664 decretados) ya ocurrieron y están en datos_walmex.md, sección 7. Captúralos en el primer valor de
+# `buybacks`, `share_change` y `payout_ratio` si quieres que 2026E cierre con las acciones y la caja observadas.
+#
+# QUÉ HACE EL MOTOR CON UN NULL O UN RENGLÓN BORRADO (el paquete no trae ningún valor por defecto; el motor sí).
+# Comprobado campo por campo con copias rellenadas de este archivo, con Ke directo y con CAPM:
+#   * assumptions.d_and_a_pct_revenue, capex_pct_revenue, nwc_pct_revenue en null o borrados -> usa la razón del último
+#     año histórico (2025), con alerta.
+#   * assumptions.other_income, debt_change, buybacks, share_change, minority_pct_net_income en null o borrados -> usa 0
+#     SIN avisar. (WALMEX sí recompra acciones: un 0 en buybacks y share_change es una decisión, no un dato.)
+#   * assumptions.revenue_growth, ebitda_margin, tax_rate, cost_of_debt, cash_yield, payout_ratio en null o borrados -> el
+#     motor se detiene. Un null DENTRO de una lista detiene el motor en cualquier supuesto, y una lista que no tenga
+#     exactamente 10 valores también.
+#   * valuation.beta, cost_of_debt_pre_tax, target_debt_to_capital, terminal_growth en null o borrados -> el motor se
+#     detiene (beta también con Ke directo, aunque ahí no entre al precio objetivo).
+#   * valuation.marginal_tax_rate, country_risk_lambda, specific_risk_premium: en null el motor se detiene; si BORRAS el
+#     renglón toma 0.30, "beta" (lambda = beta) y 0, respectivamente, SIN avisar. Con Ke directo, lambda no entra al
+#     precio objetivo y la prima específica sí se suma a tu Ke.
+#   * valuation.risk_free_usd, mature_erp, country_risk_premium: en null el motor se detiene; si BORRAS el renglón toma el
+#     valor del macro de referencia (igual que "macro").
+#   * valuation.mid_year: en null se toma como false SIN avisar; si BORRAS el renglón se toma como true.
+#   * valuation.multiples.ev_ebitda_target / pe_target en null o borrados -> ese método no se calcula; si le das peso, el
+#     motor se detiene.
+#   * valuation.weights: en null, borrado o con todos los pesos en null -> el motor se detiene. Un peso individual en null
+#     o en 0 equivale a no usar ese método, SIN avisar; los demás deben sumar 1.
+#   * valuation.rationale y assumptions.rationale en null -> el motor corre; el verificador de la ronda los rechaza.
+#   * market.dividends_ntm_per_share: en null o borrado el motor NO se detiene: prorratea por tiempo el dividendo por acción
+#     que proyecta tu modelo (payout) SIN avisar. DEBE SER UN NÚMERO: el verificador de la ronda no acepta null.
+#   * market.net_debt: en null el motor se detiene; si BORRAS el renglón usa la deuda neta de dic-25 (52,257), con alerta.
+#   * market.shares_outstanding: en null el motor se detiene; si BORRAS el renglón usa las acciones de dic-25 (17,292.21)
+#     SIN avisar.
+#   * market.minority_interest, investments_associates: en null el motor se detiene; si BORRAS el renglón toma el capital
+#     minoritario en libros de dic-25 (0 en WALMEX) y 0, SIN avisar.
+#   * meta.projection_years borrado -> el motor proyecta 5 años en lugar de 10, SIN avisar (con supuestos escalares corre).
+# Llena todos de forma explícita (aunque tu decisión sea 0) y justifícalos.
+#
+# SOBRE QUÉ APLICA `payout_ratio` Y CON QUÉ ACCIONES SE CALCULAN LA UPA Y EL DIVIDENDO POR ACCIÓN (hechos del motor, comprobados
+# corriéndolo; LEEME.md de la ronda, convención 12(e); detalle en datos_walmex.md, sección 7):
+#   * Dividendo del año = payout_ratio x utilidad neta controladora PROYECTADA DE ESE MISMO AÑO (el de 2026E, sobre la utilidad
+#     de 2026E, no sobre la de 2025). Si esa utilidad es negativa, el dividendo es 0. Sale de la caja en ese mismo año.
+#   * DPA = dividendo del año / promedio simple de las acciones al inicio y al cierre del año. UPA = utilidad neta controladora
+#     del año / ese mismo promedio.
+#   * Acciones al cierre = acciones al cierre del año anterior + share_change. El inicio de 2026E son las 17,292.21 mn de
+#     `historical` (dic-2025). `buybacks` resta caja y capital contable y NO cambia el número de acciones.
+#   * `market.shares_outstanding` (17,099.92) no entra a la UPA ni al DPA: en el precio objetivo solo entra dividiendo el valor
+#     del capital del flujo descontado; en las salidas también fija la capitalización, el VE/EBITDA a precio actual y el
+#     rendimiento FCF de la hoja Ratios (el P/U a precio actual no la usa). El método VE/EBITDA divide entre las acciones
+#     proyectadas, interpoladas a la fecha objetivo.
+#   * La UPA histórica que muestra el motor es net_income / shares de cierre (2025: 49,891 / 17,292.21 = 2.885), no la
+#     reportada (2.873); el crecimiento de la UPA de 2026E en las salidas se mide contra 2.885.
+assumptions:
+  revenue_growth: [null, null, null, null, null, null, null, null, null, null]
+  ebitda_margin: [null, null, null, null, null, null, null, null, null, null]   # margen EBITDA post-IFRS 16
+  d_and_a_pct_revenue: null
+  capex_pct_revenue: null
+  nwc_pct_revenue: null
+  tax_rate: null
+  cost_of_debt: null          # tasa sobre deuda inicial (aquí: pasivos por arrendamiento) para el gasto financiero
+  cash_yield: null            # rendimiento sobre caja inicial
+  minority_pct_net_income: 0  # dato: sin participación no controladora
+  payout_ratio: null
+  other_income: null          # otros resultados debajo del EBIT, por año (0 si no proyectas ninguno)
+  debt_change: null           # aumento (+) / disminución (-) neta de la deuda por año (aquí: del pasivo por arrendamiento)
+  buybacks: null              # monto de recompras por año, 2026E incluido (ver "DE DÓNDE PARTE 2026E" arriba)
+  share_change: null          # cambio en número de acciones por año, en millones, 2026E incluido (ver "DE DÓNDE PARTE 2026E" arriba)
+  rationale:
+    revenue: null
+    margins: null
+    capex: null
+
+valuation:
+  # Costo de capital: lo decide tu casa. Dos caminos (LEEME.md del paquete y docs/consenso_a_ciegas.md, sección 3):
+  #  (a) Ke directo: tu Ke nominal en MXN en research/config.yaml -> costo_capital.ke_mxn_fijo (una tasa en decimales);
+  #  (b) CAPM de Damodaran: ke_mxn_fijo: null y captura aquí beta, lambda y prima específica.
+  # En ambos casos el motor se detiene si `beta`, `country_risk_lambda` o `specific_risk_premium` están en null. Con (a),
+  # beta y lambda son solo referencia; la prima específica sí se suma a tu Ke.
+  risk_free_usd: macro        # "macro" = toma el valor del macro de referencia (research/macro/supuestos_macro.yaml)
+  mature_erp: macro
+  country_risk_premium: macro
+  country_risk_lambda: null   # "beta" (lambda = beta) o un número; tu decisión
+  beta: null
+  specific_risk_premium: null # 0 si no aplicas ninguna
+  cost_of_debt_pre_tax: null
+  marginal_tax_rate: null     # tasas de ley por país en datos_walmex.md, sección 2
+  target_debt_to_capital: null
+  terminal_growth: null       # nominal en MXN
+  mid_year: true              # convención del motor: flujos a mitad de año
+  multiples:
+    ev_ebitda_target: null    # VE (con arrendamientos) / EBITDA post-IFRS 16 de los próximos 12 meses a la fecha objetivo
+    pe_target: null           # opcional: si no usas P/U, borra esta línea y no le des peso
+  weights: {dcf: null, ev_ebitda: null}   # tu decisión, con justificación; deben sumar 1 (agrega `pe` solo si usas pe_target)
+  rationale: null

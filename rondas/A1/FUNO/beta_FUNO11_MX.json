@@ -1,0 +1,33 @@
+{
+  "simbolo": "FUNO11.MX",
+  "fecha_calculo": "2026-12-21",
+  "fuente": "Yahoo Finance (query1 chart API)",
+  "metodo": "Regresiones de rendimientos semanales de la acción contra el índice, sin ajustar y con ajuste de Blume (0.67 x beta + 0.33). Son estadísticas observadas, no una recomendación: qué beta usar, o si usar alguna, es juicio de cada casa.",
+  "ipc_2y": {
+    "beta": 0.8316369889016295,
+    "beta_blume": 0.8871967825640918,
+    "error_estandar": 0.11318400039594857,
+    "r2": 0.3461036902949961,
+    "semanas": 104,
+    "desde": "2024-S52",
+    "hasta": "2026-S51"
+  },
+  "ipc_5y": {
+    "beta": 0.6870867763018388,
+    "beta_blume": 0.7903481401222321,
+    "error_estandar": 0.08788525063163213,
+    "r2": 0.19152949500986305,
+    "semanas": 260,
+    "desde": "2021-S52",
+    "hasta": "2026-S51"
+  },
+  "referencia_eem_usd_2y": {
+    "beta": 0.20330057517256991,
+    "beta_blume": 0.4662113853656219,
+    "error_estandar": 0.11290826218521849,
+    "r2": 0.0320231938326464,
+    "semanas": 100,
+    "desde": "2024-S52",
+    "hasta": "2026-S51"
+  }
+}

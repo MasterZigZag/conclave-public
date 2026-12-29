@@ -1,0 +1,33 @@
+{
+  "simbolo": "AMXB.MX",
+  "fecha_calculo": "2026-12-21",
+  "fuente": "Yahoo Finance (query1 chart API)",
+  "metodo": "Regresiones de rendimientos semanales de la acción contra el índice, sin ajustar y con ajuste de Blume (0.67 x beta + 0.33). Son estadísticas observadas, no una recomendación: qué beta usar, o si usar alguna, es juicio de cada casa.",
+  "ipc_2y": {
+    "beta": 0.7992895783769125,
+    "beta_blume": 0.8655240175125314,
+    "error_estandar": 0.13457247538996792,
+    "r2": 0.2569786045159579,
+    "semanas": 104,
+    "desde": "2024-S52",
+    "hasta": "2026-S51"
+  },
+  "ipc_5y": {
+    "beta": 0.5823328493573021,
+    "beta_blume": 0.7201630090693925,
+    "error_estandar": 0.08854596246844781,
+    "r2": 0.1435738273315026,
+    "semanas": 260,
+    "desde": "2021-S52",
+    "hasta": "2026-S51"
+  },
+  "referencia_eem_usd_2y": {
+    "beta": 0.22895709051805394,
+    "beta_blume": 0.48340125064709616,
+    "error_estandar": 0.10956488005943826,
+    "r2": 0.0426585648498462,
+    "semanas": 100,
+    "desde": "2024-S52",
+    "hasta": "2026-S51"
+  }
+}

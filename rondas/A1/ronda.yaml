@@ -1,0 +1,15 @@
+# Ronda de consenso a ciegas (instructivo: docs/consenso_a_ciegas.md).
+# Un paquete de insumos por emisora en rondas/<id>/<TICKER>/; el macro de referencia es común a la ronda.
+id: A1
+nombre: "Fase A, ronda 1 (por invitación)"
+estado: abierta               # en_preparacion | abierta | cerrada | calificada
+fecha_corte: 2026-12-18       # precios, tipos de cambio y acciones a esta fecha
+cierre: 2027-01-16            # último día para enviar (cuenta el último commit con envío de ese día o anterior)
+macro_referencia: supuestos_macro.yaml
+calificaciones: {compra_min_rendimiento: 0.15, venta_max_rendimiento: 0.0}   # umbrales comunes: COMPRA >= 15% de rendimiento total esperado; VENTA < 0%
+emisoras:
+  - {ticker: AMX,     simbolo: AMXB.MX,     sector: telecom_medios, tipo: corporativo, moneda: MXN}
+  - {ticker: WALMEX,  simbolo: WALMEX.MX,   sector: consumo,        tipo: corporativo, moneda: MXN}
+  - {ticker: GFNORTE, simbolo: GFNORTEO.MX, sector: financiero,     tipo: banco,       moneda: MXN}
+  - {ticker: CEMEX,   simbolo: CEMEXCPO.MX, sector: materiales,     tipo: corporativo, moneda: USD}
+  - {ticker: FUNO,    simbolo: FUNO11.MX,   sector: fibras,         tipo: fibra,       moneda: MXN}

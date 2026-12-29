@@ -1,0 +1,33 @@
+{
+  "simbolo": "GFNORTEO.MX",
+  "fecha_calculo": "2026-12-21",
+  "fuente": "Yahoo Finance (query1 chart API)",
+  "metodo": "Regresiones de rendimientos semanales de la acción contra el índice, sin ajustar y con ajuste de Blume (0.67 x beta + 0.33). Son estadísticas observadas, no una recomendación: qué beta usar, o si usar alguna, es juicio de cada casa.",
+  "ipc_2y": {
+    "beta": 1.0396367111661087,
+    "beta_blume": 1.0265565964812928,
+    "error_estandar": 0.11479371077861013,
+    "r2": 0.4457165516674748,
+    "semanas": 104,
+    "desde": "2024-S52",
+    "hasta": "2026-S51"
+  },
+  "ipc_5y": {
+    "beta": 1.1301699834777565,
+    "beta_blume": 1.0872138889300969,
+    "error_estandar": 0.09129836311421129,
+    "r2": 0.3726234220101823,
+    "semanas": 260,
+    "desde": "2021-S52",
+    "hasta": "2026-S51"
+  },
+  "referencia_eem_usd_2y": {
+    "beta": 0.47033834961301446,
+    "beta_blume": 0.6451266942407197,
+    "error_estandar": 0.11172262180385689,
+    "r2": 0.15315058512269897,
+    "semanas": 100,
+    "desde": "2024-S52",
+    "hasta": "2026-S51"
+  }
+}
